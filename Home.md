@@ -1,6 +1,10 @@
 Python für Naturwissenschaftler
 ===============================
 
+![xkcd](http://imgs.xkcd.com/comics/python.png)
+
+Quelle: [xkcd](https://xkcd.com/353)
+
 
 Kurs-Beschreibung
 -----------------
