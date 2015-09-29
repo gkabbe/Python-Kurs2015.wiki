@@ -19,3 +19,7 @@ print("Hello World")
 ~~~
 Das "Hello World" Programm zeigt schon gut, worin Pythons große Stärke liegt: die gute Lesbarkeit des Quellcodes!
 In nur einer Zeile steht alles, was nötig ist, um das Programm auszuführen.
+
+Was passiert hier genau? In dem Programm wird die print Funktion aufgerufen. Als Argument bekommt sie eine Zeichenkette (einen sogenannten String) geliefert. Dieser String wird dann schließlich beim Ausführen des Programms ausgegeben.
+
+### Datentypen und Variablen ###
