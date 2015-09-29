@@ -3,9 +3,19 @@
 Python ist im Gegensatz zu Programmiersprachen wie C, C++ oder Fortran eine _Interpretersprache_.
 Das bedeutet, dass geschriebener Python-Code nicht kompiliert werden muss. Stattdessen wird der Code zur Laufzeit des Programmes vom Python Interpreter abgearbeitet.
 
-Wenn wir ein Programm starten möchten, müssen wir in der Konsole daher einfach nur
+Wenn wir ein Programm  starten möchten, müssen wir in der Konsole daher einfach nur
 ~~~bash
 python3 <programmname>
 ~~~
 eingeben.
 
+
+### Hello World ###
+
+Um einen ersten Eindruck einer Programmiersprache zu geben, beginnen die meisten Tutorials mit einem simplen Programm, das nur die Worte "Hello World" ausgibt. Auch dieses Tutorium macht da keinen Unterschied:
+
+~~~python
+print("Hello World")
+~~~
+Das "Hello World" Programm zeigt schon gut, worin Pythons große Stärke liegt: die gute Lesbarkeit des Quellcodes!
+In nur einer Zeile steht alles, was nötig ist, um das Programm auszuführen.
