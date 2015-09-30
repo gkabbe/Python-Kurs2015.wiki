@@ -76,3 +76,5 @@ Grundsätzlich ist es möglich, seine Variablen zu nennen, wie man möchte, sola
 
 Bisher ist in unseren Programmen noch nicht viel passiert. Das wird sich nun ändern!
 Mit Operatoren ist es uns nun möglich, Werte in unseren Programmen miteinander zu vergleichen, Variablen neue Werte zuzuweisen, oder mathematische Ausdrücke zu berechnen.
+
+Einen Operator haben wir schon im vorherigen Abschnitt kennengelernt: den _Zuweisungsoperator_.
