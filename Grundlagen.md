@@ -129,4 +129,14 @@ Mit Operatoren ist es uns nun möglich, Werte in unseren Programmen miteinander 
   True
   False
   ~~~
+  **and** ergibt _True_ wenn beide Eingabewerte True sind, ansonsten _False_
+  ~~~python
+  print(1+2==3 and 4*4==16)
+  print(1+2==3 and False)
+  ~~~
+  Ausgabe
+  ~~~
+  True
+  False
+  ~~~
  
