@@ -164,3 +164,8 @@ Mit Operatoren ist es uns nun möglich, Werte in unseren Programmen miteinander 
   True
   False
   ```
+
+### Schleifen ###
+
+In Python gibt es zwei Arten von Schleifen:
+* Die for-Schleife
