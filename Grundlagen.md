@@ -77,4 +77,29 @@ Grundsätzlich ist es möglich, seine Variablen zu nennen, wie man möchte, sola
 Bisher ist in unseren Programmen noch nicht viel passiert. Das wird sich nun ändern!
 Mit Operatoren ist es uns nun möglich, Werte in unseren Programmen miteinander zu vergleichen, Variablen neue Werte zuzuweisen, oder mathematische Ausdrücke zu berechnen.
 
-Einen Operator haben wir schon im vorherigen Abschnitt kennengelernt: den _Zuweisungsoperator_.
+* Zuweisungsoperator =
+  
+  Diesen Operator haben wir schon im vorherigen Abschnitt kennengelernt.
+  ~~~python
+  x = 3
+  ~~~
+  Dieser Operator weist einer Variablen einen Wert zu.
+
+* Arithmetische Operatoren +, -, *, /
+  Mit diesen Operatoren können wir einfache arithmetische Ausdrücke berechnen.
+  ~~~python
+  print(4*3)
+  ~~~
+  Ausgabe:
+  ~~~
+  12
+  ~~~
+  Wir können diese natürlich auch mit dem Zuweisungs Operator kombinieren:
+  ~~~python
+  x = 4*3 + 13/5
+  print(x)
+  ~~~
+  Ausgabe:
+  ~~~
+  14.6
+  ~~~
