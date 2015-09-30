@@ -68,6 +68,7 @@ mit den Resultaten
 <class 'bool'>
 
 ~~~  
-In unserem Beispiel ist _x_ also vom Typ Integer.
+Ein kleiner Hinweis zu Variablennamen:
+Grundsätzlich ist es möglich, seine Variablen zu nennen, wie man möchte, solange sie mit einem Buchstaben beginnen. Sonderzeichen oder Zahlen am Anfang sind nicht erlaubt. Darüberhinaus ist es Konvention, Variablennamen klein zu schreiben und mit Unterstrich zu trennen.
 
 ### Operatoren ###
