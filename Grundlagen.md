@@ -12,8 +12,9 @@ eingeben.
 
 ### Hello World ###
 
-Um einen ersten Eindruck einer Programmiersprache zu geben, beginnen die meisten Tutorials mit einem simplen Programm, das nur die Worte "Hello World" ausgibt. Auch dieses Tutorium macht da keinen Unterschied:
+Um einen ersten Eindruck einer Programmiersprache zu geben, beginnen die meisten Tutorials mit einem simplen Programm, das nur die Worte "Hello World" ausgibt. Auch dieses Tutorium macht da keinen Unterschied.
 
+Wir legen eine Textdatei **hello_world.py** mit folgendem Inhalt an:
 ~~~python
 print("Hello World")
 ~~~
@@ -35,10 +36,10 @@ class Main{
 
 In Python können wir mit folgenden grundlegenden Datentypen arbeiten:
 
-* Integer: ganzzahlige Zahlen
-* Float: Gleitkomma-Zahlen
-* String: Zeichenketten
-* Boolean: Logische Werte, können True oder False sein
+* **Integer**: ganzzahlige Zahlen
+* **Float**: Gleitkomma-Zahlen
+* **String**: Zeichenketten
+* **Boolean**: Logische Werte, können True oder False sein
 
 Jeder dieser Datentypen kann nun in einer Variablen gespeichert werden.
 Dies funktioniert mit einer einfachen Zuweisung wie in folgendem Beispiel:
@@ -72,3 +73,6 @@ Ein kleiner Hinweis zu Variablennamen:
 Grundsätzlich ist es möglich, seine Variablen zu nennen, wie man möchte, solange sie mit einem Buchstaben beginnen. Sonderzeichen oder Zahlen am Anfang sind nicht erlaubt. Darüberhinaus ist es Konvention, Variablennamen klein zu schreiben und mit Unterstrich zu trennen.
 
 ### Operatoren ###
+
+Bisher ist in unseren Programmen noch nicht viel passiert. Das wird sich nun ändern!
+Mit Operatoren ist es uns nun möglich, Werte in unseren Programmen miteinander zu vergleichen, Variablen neue Werte zuzuweisen, oder mathematische Ausdrücke zu berechnen.
