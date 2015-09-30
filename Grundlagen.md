@@ -98,6 +98,12 @@ Mit Operatoren ist es uns nun möglich, Werte in unseren Programmen miteinander 
   Ausgabe:
   ~~~
   12
+  2.0
+  2.5
+  2
+  2
+  100
+
   ~~~
   Wir können diese natürlich auch mit dem Zuweisungs-Operator kombinieren:
   ~~~python
