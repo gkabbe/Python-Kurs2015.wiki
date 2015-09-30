@@ -60,9 +60,13 @@ print(type(komma_zahl))
 print(type(string_variable))
 print(type(boolsche_variable))
 ~~~
-mit dem Resultat
+mit den Resultaten
 ~~~
 <class 'int'>
+<class 'float'>
+<class 'str'>
+<class 'bool'>
+
 ~~~  
 In unserem Beispiel ist _x_ also vom Typ Integer.
 
