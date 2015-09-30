@@ -3,9 +3,9 @@
 Python ist im Gegensatz zu Programmiersprachen wie C, C++ oder Fortran eine _Interpretersprache_.
 Das bedeutet, dass geschriebener Python-Code nicht kompiliert werden muss. Stattdessen wird der Code zur Laufzeit des Programmes vom Python Interpreter abgearbeitet.
 
-Wenn wir ein Programm  starten möchten, müssen wir in der Konsole daher einfach nur
+Wenn wir ein Programm mit dem Namen hello_world.py starten möchten, müssen wir in der Konsole daher einfach nur
 ~~~bash
-python3 <programmname>
+python3 hello_world.py
 ~~~
 eingeben.
 
@@ -32,3 +32,14 @@ class Main{
 }
 ~~~
 ### Datentypen und Variablen ###
+
+In Python können wir mit folgenden grundlegenden Datentypen arbeiten:
+
+* Integer: ganzzahlige Zahlen
+* Float: Gleitkomma-Zahlen
+* String: Zeichenketten
+* Boolean: Logische Werte, können True oder False sein
+
+
+
+### Operatoren ###
