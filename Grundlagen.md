@@ -44,15 +44,21 @@ Jeder dieser Datentypen kann nun in einer Variablen gespeichert werden.
 Dies funktioniert mit einer einfachen Zuweisung wie in folgendem Beispiel:
 
 ~~~python
-x = 10
+ganze_zahl = 10
+komma_zahl = 1.234
+string_variable = "Hallo Welt"
+boolsche_variable = True
 ~~~
 
-Hier weisen wir der Variablen _x_ den Wert 10 zu.
+Hier haben wir vier Variablen mit den Namen _ganze_zahl_, _komma_zahl_, _string_variable_ und _boolsche_variable_ initialisiert.
 Im Gegensatz zu anderen Programmiersprachen erkennt der Interpreter von alleine, um was für einen Datentyp es sich handelt.
-Um zu sehen, welchen Datentyp _x_ nun hat, schreiben wir
+Um zu sehen, welchen Datentyp unsere Variablen nun haben, schreiben wir
 
 ~~~python
-print(type(x))
+print(type(ganze_zahl))
+print(type(komma_zahl))
+print(type(string_variable))
+print(type(boolsche_variable))
 ~~~
 mit dem Resultat
 ~~~
