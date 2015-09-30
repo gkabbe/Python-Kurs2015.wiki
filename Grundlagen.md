@@ -108,8 +108,11 @@ Mit Operatoren ist es uns nun möglich, Werte in unseren Programmen miteinander 
   Diese Operatoren vergleichen zwei Werte miteinander und geben einen booleschen Wert zurück.
   ~~~python
   print(4 + 3 == 7)
+  print(-11 < -13)
   ~~~
   Ausgabe:
   ~~~
   True
+  False
+  
   ~~~
