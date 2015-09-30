@@ -74,7 +74,7 @@ Grundsätzlich ist es möglich, seine Variablen zu nennen, wie man möchte, sola
 
 ### Operatoren ###
 
-Bisher ist in unseren Programmen noch nicht viel passiert. Das wird sich nun ändern!
+Bisher ist in unseren Programmen noch nicht viel passiert. Das wird sich nun ändern!  
 Mit Operatoren ist es uns nun möglich, Werte in unseren Programmen miteinander zu vergleichen, Variablen neue Werte zuzuweisen, oder mathematische Ausdrücke zu berechnen.
 
 * Zuweisungsoperator =
@@ -94,7 +94,7 @@ Mit Operatoren ist es uns nun möglich, Werte in unseren Programmen miteinander 
   ~~~
   12
   ~~~
-  Wir können diese natürlich auch mit dem Zuweisungs Operator kombinieren:
+  Wir können diese natürlich auch mit dem Zuweisungs-Operator kombinieren:
   ~~~python
   x = 4*3 + 13/5
   print(x)
@@ -102,4 +102,14 @@ Mit Operatoren ist es uns nun möglich, Werte in unseren Programmen miteinander 
   Ausgabe:
   ~~~
   14.6
+  ~~~
+
+* Vergleichsoperatoren ==, <, <=, >, >=
+  Diese Operatoren vergleichen zwei Werte miteinander und geben einen booleschen Wert zurück.
+  ~~~python
+  print(4 + 3 == 7)
+  ~~~
+  Ausgabe:
+  ~~~
+  True
   ~~~
