@@ -40,6 +40,24 @@ In Python können wir mit folgenden grundlegenden Datentypen arbeiten:
 * String: Zeichenketten
 * Boolean: Logische Werte, können True oder False sein
 
+Jeder dieser Datentypen kann nun in einer Variablen gespeichert werden.
+Dies funktioniert mit einer einfachen Zuweisung wie in folgendem Beispiel:
 
+~~~python
+x = 10
+~~~
+
+Hier weisen wir der Variablen _x_ den Wert 10 zu.
+Im Gegensatz zu anderen Programmiersprachen erkennt der Interpreter von alleine, um was für einen Datentyp es sich handelt.
+Um zu sehen, welchen Datentyp _x_ nun hat, schreiben wir
+
+~~~python
+print(type(x))
+~~~
+mit dem Resultat
+~~~
+<class 'int'>
+~~~  
+In unserem Beispiel ist _x_ also vom Typ Integer.
 
 ### Operatoren ###
