@@ -115,7 +115,7 @@ Mit Operatoren ist es uns nun möglich, Werte in unseren Programmen miteinander 
   14.6
   ~~~
 
-* Vergleichsoperatoren ==, <, <=, >, >=
+* Vergleichsoperatoren ==, <, <=, >, >=  
   Diese Operatoren vergleichen zwei Werte miteinander und geben einen booleschen Wert zurück.
   ~~~python
   print(4 + 3 == 7)
