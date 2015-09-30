@@ -116,3 +116,17 @@ Mit Operatoren ist es uns nun möglich, Werte in unseren Programmen miteinander 
   False
   
   ~~~
+
+* Logische Operatoren not, and, or
+  Diese Operatoren akzeptieren als Eingabe boolesche Werte und geben einen booleschen Wert zurück.  
+  **not** negiert einen booleschen Wert:
+  ~~~python
+  print(not False)
+  print(not True)
+  ~~~
+  Ausgabe:
+  ~~~
+  True
+  False
+  ~~~
+ 
