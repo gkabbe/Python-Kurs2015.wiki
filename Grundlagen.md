@@ -85,10 +85,15 @@ Mit Operatoren ist es uns nun möglich, Werte in unseren Programmen miteinander 
   ~~~
   Dieser Operator weist einer Variablen einen Wert zu.
 
-* Arithmetische Operatoren +, -, *, /
+* Arithmetische Operatoren +, -, *, /, %, **
   Mit diesen Operatoren können wir einfache arithmetische Ausdrücke berechnen.
   ~~~python
   print(4*3)
+  print(10/5)
+  print(10/4)
+  print(10+3-11)
+  print(14%3)
+  print(10**2)
   ~~~
   Ausgabe:
   ~~~
@@ -129,7 +134,7 @@ Mit Operatoren ist es uns nun möglich, Werte in unseren Programmen miteinander 
   True
   False
   ~~~
-  **and** ergibt _True_ wenn beide Eingabewerte True sind, ansonsten _False_
+  **and** ergibt _True_ wenn beide Eingabewerte _True_ sind, ansonsten _False_
   ~~~python
   print(1+2==3 and 4*4==16)
   print(1+2==3 and False)
