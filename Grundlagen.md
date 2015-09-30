@@ -85,7 +85,7 @@ Mit Operatoren ist es uns nun möglich, Werte in unseren Programmen miteinander 
   ~~~
   Dieser Operator weist einer Variablen einen Wert zu.
 
-* Arithmetische Operatoren +, -, *, /, %, **
+* Arithmetische Operatoren +, -, *, /, %, **  
   Mit diesen Operatoren können wir einfache arithmetische Ausdrücke berechnen.
   ~~~python
   print(4*3)
