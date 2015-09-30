@@ -22,4 +22,13 @@ In nur einer Zeile steht alles, was nötig ist, um das Programm auszuführen.
 
 Was passiert hier genau? In dem Programm wird die print Funktion aufgerufen. Als Argument bekommt sie eine Zeichenkette (einen sogenannten String) geliefert. Dieser String wird dann schließlich beim Ausführen des Programms ausgegeben.
 
+
+Zum Vergleich "Hello World" in Java:
+~~~java
+class Main{
+    public static void main(String[] args){
+        System.out.println("Hello World");
+    }
+}
+~~~
 ### Datentypen und Variablen ###
