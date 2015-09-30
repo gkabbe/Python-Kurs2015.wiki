@@ -159,3 +159,8 @@ Mit Operatoren ist es uns nun möglich, Werte in unseren Programmen miteinander 
   print(True or False)
   print(x<5 or x>5)
   ~~~
+  Ausgabe:
+  ~~~
+  True
+  False
+  ~~~
