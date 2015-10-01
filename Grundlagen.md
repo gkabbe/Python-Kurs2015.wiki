@@ -168,4 +168,38 @@ Mit Operatoren ist es uns nun möglich, Werte in unseren Programmen miteinander 
 ### Schleifen ###
 
 In Python gibt es zwei Arten von Schleifen:
-* Die for-Schleife
+* Die for-Schleife wird verwendet, wenn man einen Code-Teil eine bestimmte Anzahl von Malen wiederholen möchte.
+
+  Z.B.
+  
+  ```python
+  for i in range(10):
+    print(i)
+  ```
+
+  Ausgabe:
+
+  ```
+  0
+  1
+  2
+  3
+  4
+  5
+  6
+  7
+  8
+  9
+  ```
+
+* Die While-Schleife wird benutzt, um eine Bedingung zu prüfen, und wenn diese erfüllt ist, den nachfolgenden Code auszuführen
+
+  Beispiel:
+  
+  ```python
+  summe = 0
+  i = 0
+  while summe < 20:
+    i = i + 1
+    summe = summe + i
+  ```
