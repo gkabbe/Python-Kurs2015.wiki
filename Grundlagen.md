@@ -227,10 +227,12 @@ x = 7
 
 if 0 <= x <= 5:
     print("x lässt sich an einer Hand abzählen")
-elif x <= 10:
+elif 0 <= x <= 10:
     print("x lässt sich an zwei Händen abzählen")
-else:
+elif x > 10:
     print("Dieses x ist mir zu groß...")
+else:
+    print("Dieses x ist mir zu klein...")
 ```
 
 Was passiert in diesem Beispiel? Zuallererst wird in x der Wert 7 gespeichert.  
