@@ -203,3 +203,38 @@ In Python gibt es zwei Arten von Schleifen:
     i = i + 1
     summe = summe + i
   ```
+
+### Bedingte Anweisungen (if-statements) ###
+
+Um ein richtiges Programm schreiben zu können, müssen wir dem Computer mitteilen können, wie er auf bestimmte Situationen reagieren soll. Dafür sind **bedingte Anweisungen** nötig.
+Die Form dieser **if statements** ist wie folgt:
+
+```python
+if <Bedingung>:
+    <Anweisung 1>
+elif <Bedingung 2>:
+    <Anweisung 2>
+else:
+    <Anweisung 3>
+```
+
+*<Bedingung>* ist dabei ein Ausdruck, der einen boolschen Wert zurückgibt. Die Anweisungen sind beliebiger Python-Code.
+
+Beispiel:
+
+```python
+x = 7
+
+if 0 <= x <= 5:
+    print("x lässt sich an einer Hand abzählen")
+elif x <= 10:
+    print("x lässt sich an zwei Händen abzählen")
+else:
+    print("Dieses x ist mir zu groß...")
+```
+
+Was passiert in diesem Beispiel? Zuallererst wird in x der Wert 7 gespeichert.  
+Nun beginnt das if-Statement: die erste boolsche Funktion wird ausgewertet. Da x größer als 7 ist, 
+ergibt der gesamte Ausdruck False. Daher wird der darauf folgende Code nicht ausgewertet. Das Programm springt weiter zum elif-Statement. Da 7 <= 10 True ergibt, gibt das Programm den Satz ""x lässt sich an zwei Händen abzählen" aus. Der else-Teil wird daher übersprungen.
+
+ 
