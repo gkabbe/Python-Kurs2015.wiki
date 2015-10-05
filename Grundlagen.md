@@ -230,7 +230,7 @@ x = 7
 
 if 0 <= x <= 5:
     print("x lässt sich an einer Hand abzählen")
-elif 0 <= x <= 10:
+elif 6 <= x <= 10:
     print("x lässt sich an zwei Händen abzählen")
 elif x > 10:
     print("Dieses x ist mir zu groß...")
