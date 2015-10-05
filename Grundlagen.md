@@ -47,17 +47,19 @@ Dies funktioniert mit einer einfachen Zuweisung wie in folgendem Beispiel:
 ```python
 ganze_zahl = 10
 komma_zahl = 1.234
+komplexe_zahl = 3.123 + 2j
 string_variable = "Hallo Welt"
 boolsche_variable = True
 ```
 
-Hier haben wir vier Variablen mit den Namen _ganze_zahl_, _komma_zahl_, _string_variable_ und _boolsche_variable_ initialisiert.
+Hier haben wir vier Variablen mit den Namen _ganze_zahl_, _komma_zahl_, _komplexe_zahl_, _string_variable_ und _boolsche_variable_ initialisiert.
 Im Gegensatz zu anderen Programmiersprachen erkennt der Interpreter von alleine, um was für einen Datentyp es sich handelt.
 Um zu sehen, welchen Datentyp unsere Variablen nun haben, schreiben wir
 
 ```python
 print(type(ganze_zahl))
 print(type(komma_zahl))
+print(type(komplexe_zahl))
 print(type(string_variable))
 print(type(boolsche_variable))
 ```
@@ -65,6 +67,7 @@ mit den Resultaten
 ```
 <class 'int'>
 <class 'float'>
+<class 'complex'>
 <class 'str'>
 <class 'bool'>
 
