@@ -278,4 +278,4 @@ Die sichere Variante sieht wie folgt aus:
 with open("meine_datei", "w") as datei:
     print("Dieser Satz steht in der ersten Zeile", file=datei)
     print("Und der hier in der zweiten", file=datei)
-´´´
+```
