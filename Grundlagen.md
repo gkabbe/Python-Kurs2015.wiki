@@ -248,3 +248,11 @@ In diesem Kapitel beschäftigen wir uns mit verschiedenen Arten der Ein- und Aus
 
 * Einlesen und Schreiben von Dateien
 * Einlesen von Tastatureingaben
+
+Um eine Datei zu öffnen, benötigen wir den Befehl __open__:
+
+```python
+datei = open("irgendein_dateiname", "w")
+```
+
+Das __"w"__ steht dabei für _writeable_. Möchte man eine (schon existierende) Datei nur auslesen, benutzt man __"r"__ für _readable_.
