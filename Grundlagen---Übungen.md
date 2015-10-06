@@ -9,7 +9,9 @@
 
 * Schreiben Sie das Hello World Programm so um, dass es eine Datei _hello_world_ öffnet, und in diese "Hello World!" schreibt.
 
-* Als letztes, lesen Sie ihre neu erstellte Datei _hello_world_ wieder aus!
+* Schreiben Sie ein Programm, das ihre neu erstellte Datei _hello_world_ wieder ausliest!
+
+* Schreiben Sie ein Programm, das die Datei _hello_world_ öffnet und eine weitere Zeile "How are you?" anhängt. (hierfür ist etwas Internet-Recherche notwendig)
 
 ### Aufgabe 2 - Datentypen ###
 
