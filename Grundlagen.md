@@ -249,6 +249,8 @@ In diesem Kapitel beschäftigen wir uns mit verschiedenen Arten der Ein- und Aus
 * Einlesen und Schreiben von Dateien
 * Einlesen von Tastatureingaben
 
+__Schreiben__:
+
 Um eine Datei zu öffnen, benötigen wir den Befehl __open__:
 
 ```python
@@ -279,6 +281,8 @@ with open("meine_datei", "w") as datei:
     print("Dieser Satz steht in der ersten Zeile", file=datei)
     print("Und der hier in der zweiten", file=datei)
 ```
+
+_Einlesen_:
 
 Das Einlesen einer Datei funktioniert ähnlich. Hier können wir zum Einlesen aller Zeilen einen schönen Trick verwenden:
 
