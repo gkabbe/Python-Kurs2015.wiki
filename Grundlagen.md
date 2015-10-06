@@ -304,3 +304,5 @@ Die Syntax dafür ist wie folgt:
 user_input = input("Bitte geben Sie etwas ein: ")
 print("Sie gaben ein:", user_input)
 ```
+
+Zugegeben, das ist noch nicht sonderlich spannend, aber wir können nun in Kombination mit if-else Anweisungen Programme schreiben, die auf verschiedene User-Eingaben reagieren können.
