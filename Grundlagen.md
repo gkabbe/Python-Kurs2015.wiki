@@ -286,3 +286,4 @@ Das Einlesen einer Datei funktioniert ähnlich. Hier können wir zum Einlesen al
 with open("meine_datei", "r") as datei:
     for line in datei:
         print(line)
+```
