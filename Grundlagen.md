@@ -242,4 +242,9 @@ Was passiert in diesem Beispiel? Zuallererst wird in x der Wert 7 gespeichert.
 Nun beginnt das if-Statement: die erste boolsche Funktion wird ausgewertet. Da x größer als 5 ist, 
 ergibt der gesamte Ausdruck False. Daher wird der darauf folgende Code nicht ausgewertet. Das Programm springt weiter zum elif-Statement. Da 6 <= 7 <= 10 True ergibt, gibt das Programm den Satz ""x lässt sich an zwei Händen abzählen" aus. Die letzten beiden Bedingungen werden übersprungen da die zweite Bedingung True ergab).
 
- 
+### Ein- und Ausgabe ###
+
+In diesem Kapitel beschäftigen wir uns mit verschiedenen Arten der Ein- und Ausgabe, nämlich:
+
+* Einlesen und Schreiben von Dateien
+* Einlesen von Tastatureingaben
