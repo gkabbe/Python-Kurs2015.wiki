@@ -282,7 +282,7 @@ with open("meine_datei", "w") as datei:
     print("Und der hier in der zweiten", file=datei)
 ```
 
-_Einlesen_:
+__Einlesen__:
 
 Das Einlesen einer Datei funktioniert ähnlich. Hier können wir zum Einlesen aller Zeilen einen schönen Trick verwenden:
 
@@ -294,3 +294,13 @@ with open("meine_datei", "r") as datei:
 
 Hier benutzen wir eine for-Schleife, die über alle Zeilen in unserer Datei iteriert.
 Tatsächlich kann man in Python for-Schleifen sehr vielfältig anwenden. Mehr dazu beim nächsten Mal!
+
+__Tastatureingabe__:
+
+Mit dem Handling von Tastatureingaben können wir unsere Programme endlich etwas interaktiver gestalten!
+Die Syntax dafür ist wie folgt:
+
+```python
+user_input = input("Bitte geben Sie etwas ein: ")
+print("Sie gaben ein:", user_input)
+```
