@@ -287,3 +287,6 @@ with open("meine_datei", "r") as datei:
     for line in datei:
         print(line)
 ```
+
+Hier benutzen wir eine for-Schleife, die über alle Zeilen in unserer Datei iteriert.
+Tatsächlich kann man in Python for-Schleifen sehr vielfältig anwenden. Mehr dazu beim nächsten Mal!
