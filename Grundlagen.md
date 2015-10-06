@@ -252,7 +252,30 @@ In diesem Kapitel beschäftigen wir uns mit verschiedenen Arten der Ein- und Aus
 Um eine Datei zu öffnen, benötigen wir den Befehl __open__:
 
 ```python
-datei = open("irgendein_dateiname", "w")
+datei = open("meine_datei", "w")
 ```
 
 Das __"w"__ steht dabei für _writeable_. Möchte man eine (schon existierende) Datei nur auslesen, benutzt man __"r"__ für _readable_.
+
+Als nächstes möchten wir etwas in unsere gerade geöffnete Datei schreiben.
+Dazu benutzen wir, wie schon im Hello World Programm die print-Funktion:
+
+```python
+print("Dieser Satz steht in der ersten Zeile", file=datei)
+print("Und der hier in der zweiten", file=datei)
+```
+
+Anschließend müssen wir die Datei noch schließen.
+
+```python
+datei.close()
+```
+In diesem Beispiel gibt es allerdings ein Problem. Angenommen, etwas unvorhergesehenes geschieht, bevor das Programm die Datei schließen kann. In diesem Fall wird f.close() nie ausgeführt. Als Resultat können Speicherprobleme auftreten, oder die Datei wird unlesbar.
+
+Die sichere Variante sieht wie folgt aus:
+
+```python
+with open("meine_datei", "w") as datei:
+    print("Dieser Satz steht in der ersten Zeile", file=datei)
+    print("Und der hier in der zweiten", file=datei)
+´´´
