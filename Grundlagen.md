@@ -279,3 +279,10 @@ with open("meine_datei", "w") as datei:
     print("Dieser Satz steht in der ersten Zeile", file=datei)
     print("Und der hier in der zweiten", file=datei)
 ```
+
+Das Einlesen einer Datei funktioniert ähnlich. Hier können wir zum Einlesen aller Zeilen einen schönen Trick verwenden:
+
+```python
+with open("meine_datei", "r") as datei:
+    for line in datei:
+        print(line)
