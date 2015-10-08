@@ -228,6 +228,15 @@ nachname, vorname, note = l
 
 Da in l drei Werte gespeichert sind, bekommt jede Variable einen davon zugewiesen.
 
+Wir können das auch ausnutzen, um in einer Zeile gleich mehrere neue Variablen zu definieren:
+
+```python
+name, vorname = "Müller", "Heinz"
+```
+Hier ist es auch gar nicht notwendig, die runden Klammern auf der rechten Seite der Zuweisung zu setzen. "Müller", "Heinz" wird auch so als Tupel erkannt.
+Das Definieren von mehreren Variablen in einer Zeile ist immer dann empfehlenswert, wenn es sich um Variablen handelt, die in einen ähnlichen Zweck erfüllen.
+
+
 ## Listen zippen (der Reißverschluss) ##
 
 Möchte man über mehrere Listen gleichzeitig iterieren, ist die zip Funktion hilfreich. 
