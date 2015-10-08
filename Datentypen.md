@@ -1,6 +1,6 @@
-## Listen ##
+# Listen #
 
-### Erstellen einer Liste ###
+## Erstellen einer Liste ##
 
 Oftmals haben wir es mit einer Sammlung von Daten zu tun und wollen diese speichern, z.B. Messdaten. Eine Datenstruktur, die sich dafür anbietet, ist die Liste.
 In Python lässt sich eine Liste leicht erstellen:
@@ -27,7 +27,7 @@ meine_liste.append("b")
 meine_liste.append("c")
 ```
 
-### Zugreifen auf ein Element ###
+## Zugreifen auf ein Element ##
 
 Um auf das ite Element einer Liste l zuzugreifen, schreiben wir 
 
@@ -46,7 +46,7 @@ vorletztes_element = l[-2]
 ```
 
 
-### Entfernen von Elementen ###
+## Entfernen von Elementen ##
 
 Ebenso können wir Elemente entfernen, wenn wir sie nicht mehr brauchen. Dafür rufen wir die Methode _pop_ auf:
 
@@ -269,3 +269,23 @@ Jeder Dreier-Tupel wird nun beim Iterieren in die drei Variablen _vn_, _nn_ und 
 
 
 ## List comprehensions ##
+
+# Mengen (Sets) #
+
+Mengenoperationen, wie man sie aus der Mathematik kennt, lassen sich in Python mit dem Datentyp _set_ leicht ausführen.
+
+Eine Menge kann mittels zweier Schreibweisen erstellt werden:
+
+```python
+menge = set([1, 2, 3, 4, 1, 2])
+```
+
+oder 
+
+```python
+menge = {1, 2, 3, 4, 1, 2}
+```
+
+
+
+
