@@ -278,14 +278,21 @@ Eine Menge kann mittels zweier Schreibweisen erstellt werden:
 
 ```python
 menge = set([1, 2, 3, 4, 1, 2])
+print(menge)
 ```
 
 oder 
 
 ```python
 menge = {1, 2, 3, 4, 1, 2}
+print(menge)
 ```
 
+Da eine Menge jedes Element nur einmal enthält, ist die Ausgabe:
+
+```
+{1, 2, 3, 4}
+```
 
 
 
