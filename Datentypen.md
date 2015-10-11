@@ -333,4 +333,13 @@ Mengenoperationen lassen sich folgendermaßen ausführen:
   {2, 3}
   {6, 7, 8}
   ````
+* Symmetrische Differenz
+  ````python
+  a = {1, 2, 3, 4}
+  b = {1, 4, 6, 7, 8}
+  
+  print(a ^ b)
 
+  Ausgabe:
+  ````
+  {2, 3, 6, 7, 8}
