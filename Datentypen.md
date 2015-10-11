@@ -294,5 +294,20 @@ Da eine Menge jedes Element nur einmal enthält, ist die Ausgabe:
 {1, 2, 3, 4}
 ```
 
+## Mengenoperationen ##
+
+Mengenoperationen lassen sich folgendermaßen ausführen:
+
+* Schnitt:
+  ````python
+  a = {1, 2, 3, 4}
+  b = {1, 4, 6, 7, 8}
+  
+  print(a & b)
+  ````
+  Ausgabe:
+  ````
+  {1, 4}
+  ````
 
 
