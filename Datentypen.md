@@ -309,5 +309,28 @@ Mengenoperationen lassen sich folgendermaßen ausführen:
   ````
   {1, 4}
   ````
-
+* Vereinigung:
+  ````python
+  a = {1, 2, 3, 4}
+  b = {1, 4, 6, 7, 8}
+  
+  print(a | b)
+  ````
+  Ausgabe:
+  ````
+  {1, 2, 3, 4, 6, 7, 8}
+  ````
+* Differenz:
+  ````python
+  a = {1, 2, 3, 4}
+  b = {1, 4, 6, 7, 8}
+  
+  print(a - b)
+  print(b - a)
+  ````
+  Ausgabe:
+  ````
+  {2, 3}
+  {6, 7, 8}
+  ````
 
