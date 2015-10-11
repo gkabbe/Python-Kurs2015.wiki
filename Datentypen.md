@@ -339,6 +339,7 @@ Mengenoperationen lassen sich folgendermaßen ausführen:
   b = {1, 4, 6, 7, 8}
   
   print(a ^ b)
+  ````
 
   Ausgabe:
   ````
