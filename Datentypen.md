@@ -343,3 +343,4 @@ Mengenoperationen lassen sich folgendermaßen ausführen:
   Ausgabe:
   ````
   {2, 3, 6, 7, 8}
+  ````
