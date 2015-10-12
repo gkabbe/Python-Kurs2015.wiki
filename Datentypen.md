@@ -345,3 +345,14 @@ Mengenoperationen lassen sich folgendermaßen ausführen:
   ````
   {2, 3, 6, 7, 8}
   ````
+
+* Wenn wir testen möchten, ob ein Element in der Menge enthalten ist, schreiben wir
+  ```python
+  print(1 in {1, 2, 3})
+  print("a" in {1, 2, 3})
+  ```
+  Ausgabe:
+  ```
+  True
+  False
+  ```
