@@ -356,3 +356,30 @@ Mengenoperationen lassen sich folgendermaßen ausführen:
   True
   False
   ```
+
+# Assoziatives Datenfeld bzw. Wörterbücher (Dictionaries) #
+
+Ein weiterer nützlicher Datentyp ist das sogenannte assoziative Datenfeld, oder, einfacher ausgedrückt, Wörterbuch. Es speichert jeweils ein Paar aus Schlüsselwort und Wert. Über das Schlüsselwort kann man sich den gespeicherten Wert ausgeben lassen.
+
+## Erstellen eines Dictionaries ##
+
+Auch hier gibt es wieder zwei Wege:
+
+```python
+my_dict = dict(a=1, b=2, c=3)
+my_dict_2 = {"a":1, "b":2, "c":3}
+```
+In beiden Fällen wird ein Wörterbuch mit den Schlüsselwörtern "a", "b" und "c" und den dazugehörigen Werten 1, 2 und 3 erstellt. 
+
+Schreiben wir nun in eckigen Klammern eines der gespeicherten Keywords hinter den Variablennamen, können wir auf den zugehörigen Wert zugreifen.
+
+```python
+print(my_dict["a"])
+```
+Ausgabe:
+```
+1
+```
+
+
+ 
