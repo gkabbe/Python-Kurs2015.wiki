@@ -1,6 +1,6 @@
 ### Listen ###
 
-* Quadratzahlen korrigieren
+* Quadratzahlen korrigieren  
   Gegeben sei folgende Liste:
   ```python
   quadrat_zahlen = [1, 4, 9, 16, 26, 36, 49, 64, 81, 100]
