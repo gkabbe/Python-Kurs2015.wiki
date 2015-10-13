@@ -267,8 +267,40 @@ Die Ausgabe ist dann:
 Hier sehen wir, was die zip-Funktion gemacht hat: Sie hat aus den ersten Elementen der drei Listen ("Müller", "Daniel" und 1.0) einen Tupel gemacht,  ebenso aus den zweiten Elementen und aus den dritten Elementen, und diese in einer neuen Liste gespeichert.
 Jeder Dreier-Tupel wird nun beim Iterieren in die drei Variablen _vn_, _nn_ und _note_ entpackt.
 
+Noch ein wichtiger Hinweis:
+
+Möchten wir nur über gezippte Listen iterieren (wie im obigen Beispiel mit den Namen und Noten), reicht
+```python
+for el1, el2, el3, ... in zip(liste1, liste2, liste3, ...):
+    ...
+```
+
+Möchten wir jedoch explizit eine Liste erhalten, müssen wir schreiben:
+```python
+liste_gezippt = list(zip(liste1, liste2, liste3, ...))
+```
 
 ## List comprehensions ##
+
+Manchmal möchten wir aus einer vorhandenen Liste eine neue Liste erstellen, die nur bestimmte Elemente enthält.
+Z.B. könnten wir folgende Liste haben
+```python
+tiere = ["Affe, "Löwe", "Giraffe", "Schlange", "Nashorn"]
+```
+und wir möchten eine Liste mit den Tieren erstellen, deren Namen mindestens 5 Buchstaben lang sind.
+
+Dann schreiben wir:
+
+```python
+tiere_2 = [tier for tier in tiere if len(tier) >= 5]
+```
+
+Das können wir natürlich auch mit anderen Listen, oder generell mit Objekten machen, über die wir iterieren können.
+
+Folgender Code speichert nur die ungeraden Zahlen von 1 bis 20 in einer Liste:
+```python
+ungerade_zahlen = [zahl for zahl in range(1, 20) if zahl % 2 != 0]
+```
 
 # Mengen (Sets) #
 
