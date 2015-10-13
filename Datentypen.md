@@ -285,7 +285,7 @@ liste_gezippt = list(zip(liste1, liste2, liste3, ...))
 Manchmal möchten wir aus einer vorhandenen Liste eine neue Liste erstellen, die nur bestimmte Elemente enthält.
 Z.B. könnten wir folgende Liste haben
 ```python
-tiere = ["Affe, "Löwe", "Giraffe", "Schlange", "Nashorn"]
+tiere = ["Affe", "Löwe", "Giraffe", "Schlange", "Nashorn"]
 ```
 und wir möchten eine Liste mit den Tieren erstellen, deren Namen mindestens 5 Buchstaben lang sind.
 
