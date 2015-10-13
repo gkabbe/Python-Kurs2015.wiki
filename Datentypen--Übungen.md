@@ -1,5 +1,12 @@
 ### Listen ###
 
+* Quadratzahlen korrigieren
+  Gegeben sei folgende Liste:
+  ```python
+  quadrat_zahlen = [1, 4, 9, 16, 26, 36, 49, 64, 81, 100]
+  ```
+  Finden Sie die fehlerhafte Quadratzahl und ersetzen Sie sie mit der korrekten Zahl.
+
 * Einkaufliste:
   * Erstellen Sie eine Einkaufsliste bestehend aus 10 Produkten, sowie eine Liste mit den dazugehörigen Preisen
 
