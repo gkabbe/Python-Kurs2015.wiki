@@ -1,4 +1,22 @@
-### Aufgabe 1 Wortzähler ###
+### Listen ###
+
+* Einkaufliste:
+  * Erstellen Sie eine Einkaufsliste bestehend aus 10 Produkten, sowie eine Liste mit den dazugehörigen Preisen
+
+  * Iterieren Sie nun über Gegenstand und Preis, so dass Sie als Ausgabe bekommen:
+    ```
+    Gegenstand_1, Preis_1
+    Gegenstand_2, Preis_2
+    ...
+    Gegenstand_10, Preis_10
+    ```
+
+  * Lassen Sie sich nun nur jeden zweiten Gegenstand ausgeben
+
+* Erstellen Sie eine Liste der Quadratzahlen von 1 bis 400
+
+
+### Wortzähler ###
 
 The Zen of Python, by Tim Peters
 
@@ -35,3 +53,5 @@ Namespaces are one honking great idea  let us do more of those
   eine Liste der einzelnen Wörter erstellen.
 
   * Zum Zählen der Wörter ist ein Dictionary sehr hilfreich! 
+
+* Schreiben Sie das Programm nun so um, dass es die Häufigkeit der einzelnen Buchstaben zählt.
