@@ -410,3 +410,18 @@ a
 b
 c
 ```
+
+Möchten wir nicht nur auf die Keys, sondern auch auf die Werte zurückgreifen, können wir die Items-Methode unseres Dictionaries benutzen:
+
+```python
+for key, value in my_dict.items():
+    print(key, ":", value)
+```
+
+Ausgabe:
+
+```
+a : 1
+c : 3
+b : 2
+```
