@@ -384,15 +384,29 @@ Ausgabe:
 
 Wie bei Listen können wir auch bei Dictionaries eine for-Schleife benutzen, um über die enthaltenen Elemente zu iterieren.
 
-````python
+```python
 my_dict = dict(a=1, b=2, c=3)
 for key in my_dict:
     print(key)
-````
+```
 
 Ausgabe:
-````
+```
 a
 c
 b
-````
+```
+
+Die Ausgabe zeigt zwei Dinge: erstens wird hier nur über die Keys unseres Dictionaries iteriert, und zweitens muss die Reihenfolge der Keys nicht erhalten bleiben. Falls wir die Keys noch sortieren wollen, können wir jedoch wieder die sorted Funktion verwenden.
+
+```python
+for key in sorted(my_dict):
+    print(key)
+```
+
+Ausgabe:
+```
+a
+b
+c
+```
