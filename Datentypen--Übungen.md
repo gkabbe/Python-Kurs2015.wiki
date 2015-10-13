@@ -59,8 +59,15 @@ Namespaces are one honking great idea  let us do more of those
   ```
   eine Liste der einzelnen Wörter erstellen.
 
+  * Um ungewünschte Zeichen aus dem Text zu entfernen, benutzen Sie:
+    ```python
+    text.replace(zu_ersetzendes_zeichen, "")
+    ```
+
   * Zum Zählen der Wörter ist ein Dictionary sehr hilfreich! 
 
 * Schreiben Sie das Programm nun so um, dass es die Häufigkeit der einzelnen Buchstaben zählt.
 
 * Benutzen Sie Sets (Mengen), um herauszufinden, welche Wörter in jeder der ersten 6 Zeilen vorkommen.
+
+* Erstellen Sie mithilfe von Sets eine Liste aller Buchstaben, die in dem Text vorkommen
