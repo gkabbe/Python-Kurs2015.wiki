@@ -359,7 +359,7 @@ Mengenoperationen lassen sich folgendermaßen ausführen:
 
 # Assoziatives Datenfeld bzw. Wörterbücher (Dictionaries) #
 
-Ein weiterer nützlicher Datentyp ist das sogenannte assoziative Datenfeld, oder, einfacher ausgedrückt, Wörterbuch. Es speichert jeweils ein Paar aus Schlüsselwort und Wert. Über das Schlüsselwort kann man sich den gespeicherten Wert ausgeben lassen.
+Ein weiterer nützlicher Datentyp ist das sogenannte assoziative Datenfeld, oder, einfacher ausgedrückt, Wörterbuch. Es speichert jeweils ein Paar aus Schlüsselwort (Key) und Wert (Value). Über das Schlüsselwort kann man sich den gespeicherten Wert ausgeben lassen.
 
 ## Erstellen eines Dictionaries ##
 
@@ -380,6 +380,19 @@ Ausgabe:
 ```
 1
 ```
+## Iterieren über alle Key, Value Paare ##
 
+Wie bei Listen können wir auch bei Dictionaries eine for-Schleife benutzen, um über die enthaltenen Elemente zu iterieren.
 
- 
+````python
+my_dict = dict(a=1, b=2, c=3)
+for key in my_dict:
+    print(key)
+````
+
+Ausgabe:
+````
+a
+c
+b
+````
