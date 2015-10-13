@@ -1,0 +1,29 @@
+### Aufgabe 1 Wortzähler ###
+
+The Zen of Python, by Tim Peters
+
+Beautiful is better than ugly  
+Explicit is better than implicit  
+Simple is better than complex  
+Complex is better than complicated  
+Flat is better than nested  
+Sparse is better than dense  
+Readability counts  
+Special cases are not special enough to break the rules  
+Although practicality beats purity  
+Errors should never pass silently  
+Unless explicitly silenced  
+In the face of ambiguity refuse the temptation to guess  
+There should be one and preferably only one obvious way to do it  
+Although that way may not be obvious at first unless you are Dutch  
+Now is better than never  
+Although never is often better than right now  
+If the implementation is hard to explain it is a bad idea  
+If the implementation is easy to explain it may be a good idea  
+Namespaces are one honking great idea  let us do more of those
+
+
+* Schreiben Sie ein Programm, das die Wörter im obigen Text zählt.
+  
+  Hilfestellungen:
+  * Speichern Sie den Text entweder als String mit 3 Anführungszeichen am Anfang und am Ende (dann kann er sich auch über mehrere Zeilen erstrecken), oder lesen Sie ihn aus einer Datei aus, in Sie ihn vorher geschrieben haben.
