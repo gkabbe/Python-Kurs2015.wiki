@@ -23,7 +23,7 @@ If the implementation is easy to explain it may be a good idea
 Namespaces are one honking great idea  let us do more of those
 
 
-* Schreiben Sie ein Programm, das die Wörter im obigen Text zählt.
+* Schreiben Sie ein Programm, das die Häufigkeit jedes Wortes im obigen Text zählt.
   
   Hilfestellungen:
   * Speichern Sie den Text entweder als String mit 3 Anführungszeichen am Anfang und am Ende (dann kann er sich auch über mehrere Zeilen erstrecken), oder lesen Sie ihn aus einer Datei aus, in die Sie ihn vorher geschrieben haben.
