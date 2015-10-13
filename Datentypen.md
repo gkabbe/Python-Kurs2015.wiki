@@ -302,6 +302,29 @@ Folgender Code speichert nur die ungeraden Zahlen von 1 bis 20 in einer Liste:
 ungerade_zahlen = [zahl for zahl in range(1, 20) if zahl % 2 != 0]
 ```
 
+# Nochmal kurz Strings #
+
+Jetzt, wo wir gesehen haben, was man alles mit Listen anstellen kann, könnte sich einem die Frage stellen, ob das nicht auch auf Strings anwendbar ist? Tatsächlich haben Strings ganz ähnliche Eigenschaften wie Listen.
+Wir können sie addieren:
+```python
+s1 = "Guten "
+s2 = "Tag"
+s3 = s1 + s2
+print(s3)
+```
+Ausgabe:
+```
+Guten Tag
+```
+Wir können sie _slicen_:
+```python
+text = "Einen schönen guten Tag"
+print(text[::2]) # gibt jeden zweiten Buchstaben aus
+```
+Ausgabe:
+```
+EnnshnngtnTg
+```
 # Mengen (Sets) #
 
 Mengenoperationen, wie man sie aus der Mathematik kennt, lassen sich in Python mit dem Datentyp _set_ leicht ausführen.
