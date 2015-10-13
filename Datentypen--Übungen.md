@@ -26,4 +26,12 @@ Namespaces are one honking great idea  let us do more of those
 * Schreiben Sie ein Programm, das die Wörter im obigen Text zählt.
   
   Hilfestellungen:
-  * Speichern Sie den Text entweder als String mit 3 Anführungszeichen am Anfang und am Ende (dann kann er sich auch über mehrere Zeilen erstrecken), oder lesen Sie ihn aus einer Datei aus, in Sie ihn vorher geschrieben haben.
+  * Speichern Sie den Text entweder als String mit 3 Anführungszeichen am Anfang und am Ende (dann kann er sich auch über mehrere Zeilen erstrecken), oder lesen Sie ihn aus einer Datei aus, in die Sie ihn vorher geschrieben haben.
+
+  * Angenommen, Sie haben den gesamten Text in der Variablen _text_ gespeichert. Dann können Sie mit 
+  ```python
+  wortliste = text.split()
+  ```
+  eine Liste der einzelnen Wörter erstellen.
+
+  * Zum Zählen der Wörter ist ein Dictionary sehr hilfreich! 
