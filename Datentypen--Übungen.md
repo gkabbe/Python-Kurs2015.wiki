@@ -55,3 +55,5 @@ Namespaces are one honking great idea  let us do more of those
   * Zum Zählen der Wörter ist ein Dictionary sehr hilfreich! 
 
 * Schreiben Sie das Programm nun so um, dass es die Häufigkeit der einzelnen Buchstaben zählt.
+
+* Benutzen Sie Sets (Mengen), um herauszufinden, welche Wörter in jeder der ersten 6 Zeilen vorkommen.
