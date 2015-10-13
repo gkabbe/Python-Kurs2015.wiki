@@ -1,4 +1,4 @@
-### Python als Interpreter Sprache ###
+# Python als Interpreter Sprache #
 
 Python ist im Gegensatz zu Programmiersprachen wie C, C++ oder Fortran eine _Interpretersprache_.
 Das bedeutet, dass geschriebener Python-Code nicht kompiliert werden muss. Stattdessen wird der Code zur Laufzeit des Programmes vom Python Interpreter abgearbeitet.
@@ -10,7 +10,7 @@ python3 hello_world.py
 eingeben.
 
 
-### Hello World ###
+# Hello World #
 
 Um einen ersten Eindruck einer Programmiersprache zu geben, beginnen die meisten Tutorials mit einem simplen Programm, das nur die Worte "Hello World" ausgibt. Auch dieses Tutorium macht da keinen Unterschied.
 
@@ -32,7 +32,7 @@ class Main{
     }
 }
 ```
-### Datentypen und Variablen ###
+# Datentypen und Variablen #
 
 In Python können wir mit folgenden grundlegenden Datentypen arbeiten:
 
@@ -75,7 +75,7 @@ mit den Resultaten
 Ein kleiner Hinweis zu Variablennamen:
 Grundsätzlich ist es möglich, seine Variablen zu nennen, wie man möchte, solange sie mit einem Buchstaben beginnen. Sonderzeichen oder Zahlen am Anfang sind nicht erlaubt. Darüberhinaus ist es Konvention, Variablennamen klein zu schreiben und mit Unterstrich zu trennen.
 
-### Operatoren ###
+# Operatoren #
 
 Bisher ist in unseren Programmen noch nicht viel passiert. Das wird sich nun ändern!  
 Mit Operatoren ist es uns nun möglich, Werte in unseren Programmen miteinander zu vergleichen, Variablen neue Werte zuzuweisen, oder mathematische Ausdrücke zu berechnen.
@@ -168,7 +168,7 @@ Mit Operatoren ist es uns nun möglich, Werte in unseren Programmen miteinander 
   False
   ```
 
-### Schleifen ###
+# Schleifen #
 
 In Python gibt es zwei Arten von Schleifen:
 * Die for-Schleife wird verwendet, wenn man einen Code-Teil eine bestimmte Anzahl von Malen wiederholen möchte.
@@ -207,7 +207,7 @@ In Python gibt es zwei Arten von Schleifen:
     summe = summe + i
   ```
 
-### Bedingte Anweisungen (if-statements) ###
+# Bedingte Anweisungen (if-statements) #
 
 Um ein richtiges Programm schreiben zu können, müssen wir dem Computer mitteilen können, wie er auf bestimmte Situationen reagieren soll. Dafür sind **bedingte Anweisungen** nötig.
 Die Form dieser **if statements** ist wie folgt:
@@ -242,7 +242,7 @@ Was passiert in diesem Beispiel? Zuallererst wird in x der Wert 7 gespeichert.
 Nun beginnt das if-Statement: die erste boolsche Funktion wird ausgewertet. Da x größer als 5 ist, 
 ergibt der gesamte Ausdruck False. Daher wird der darauf folgende Code nicht ausgewertet. Das Programm springt weiter zum elif-Statement. Da 6 <= 7 <= 10 True ergibt, gibt das Programm den Satz ""x lässt sich an zwei Händen abzählen" aus. Die letzten beiden Bedingungen werden übersprungen da die zweite Bedingung True ergab).
 
-### Ein- und Ausgabe ###
+# Ein- und Ausgabe #
 
 In diesem Kapitel beschäftigen wir uns mit verschiedenen Arten der Ein- und Ausgabe, nämlich:
 
