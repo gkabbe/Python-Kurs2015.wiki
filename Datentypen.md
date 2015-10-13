@@ -325,6 +325,9 @@ Ausgabe:
 ```
 EnnshnngtnTg
 ```
+
+Ebenso können wir über die einzelnen Buchstaben eines Strings __iterieren__, und sogar sortieren lassen sich Strings.
+
 # Mengen (Sets) #
 
 Mengenoperationen, wie man sie aus der Mathematik kennt, lassen sich in Python mit dem Datentyp _set_ leicht ausführen.
