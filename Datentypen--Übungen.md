@@ -54,9 +54,9 @@ Namespaces are one honking great idea  let us do more of those
   * Speichern Sie den Text entweder als String mit 3 Anführungszeichen am Anfang und am Ende (dann kann er sich auch über mehrere Zeilen erstrecken), oder lesen Sie ihn aus einer Datei aus, in die Sie ihn vorher geschrieben haben.
 
   * Angenommen, Sie haben den gesamten Text in der Variablen _text_ gespeichert. Dann können Sie mit 
-  ```python
-  wortliste = text.split()
-  ```
+    ```python
+    wortliste = text.split()
+    ```
   eine Liste der einzelnen Wörter erstellen.
 
   * Um ungewünschte Zeichen aus dem Text zu entfernen, benutzen Sie:
