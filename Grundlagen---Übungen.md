@@ -11,14 +11,20 @@
 
 * Schreiben Sie ein Programm, das ihre neu erstellte Datei _hello_world_ wieder ausliest!
 
-* Schreiben Sie ein Programm, das die Datei _hello_world_ öffnet und eine weitere Zeile "How are you?" anhängt. (hierfür ist etwas Internet-Recherche notwendig)
+* Schreiben Sie ein Programm, das die Datei _hello_world_ öffnet und eine weitere Zeile "How are you?" anhängt. 
+
+* Schreiben Sie ein interaktives Hello World Programm! Beim Start soll es den Benutzer nach seinem Namen fragen, und ihn anschließend mit seinem Namen grüßen.
 
 ### Aufgabe 2 - Datentypen ###
 
-* Erstellen Sie eine Variable mit dem Namen var1, die den Wert 10 enthält
-* Nun erstellen Sie eine Variable var2, die den String ":-)" enthält
-* Welchen Datentyp hat die Variable 
+* Erstellen Sie eine Variable mit dem Namen _var1_, die den Wert 10 enthält
+* Nun erstellen Sie eine Variable _var2_, die den String ":-)" enthält
+* Welchen Datentyp hat die Variable _var3_, die folgendermaßen erstellt wird: 
     
     ```python
     var3 = var1 * var2 ?
+
     ```
+
+
+

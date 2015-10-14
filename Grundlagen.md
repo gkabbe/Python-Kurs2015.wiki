@@ -156,7 +156,7 @@ Mit Operatoren ist es uns nun möglich, Werte in unseren Programmen miteinander 
   False
   True
   ```
-  **or** ergibt _True_ wenn einer der beiden Eingabewerte _True_ ist, ansonsten _False_
+  **or** ergibt _True_ wenn mindestens einer der beiden Eingabewerte _True_ ist.
   ```python
   x = 5
   print(True or False)
@@ -194,6 +194,8 @@ In Python gibt es zwei Arten von Schleifen:
   8
   9
   ```
+
+Wichtig ist hierbei die Einrückung nach der for-Anweisung (Konvention sind 4 Leerzeichen pro Einrückung). Alles, was nach der for-Anweisung eingerückt geschrieben wird, wird so oft ausgeführt, wie die for-Schleife durchlaufen wird.
 
 * Die While-Schleife wird benutzt, um eine Bedingung zu prüfen, und wenn diese erfüllt ist, den nachfolgenden Code auszuführen
 
@@ -258,6 +260,7 @@ datei = open("meine_datei", "w")
 ```
 
 Das __"w"__ steht dabei für _writeable_. Möchte man eine (schon existierende) Datei nur auslesen, benutzt man __"r"__ für _readable_.
+Möchte man an eine bestehende Datei weiteren Text anhängen, muss man __"a"__ (für _append_) benutzen.
 
 Als nächstes möchten wir etwas in unsere gerade geöffnete Datei schreiben.
 Dazu benutzen wir, wie schon im Hello World Programm die print-Funktion:
