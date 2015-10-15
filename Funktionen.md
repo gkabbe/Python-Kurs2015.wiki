@@ -50,3 +50,7 @@ def summe(*args):
     return total
 ```
 
+# Klassen und Objekte #
+
+
+
