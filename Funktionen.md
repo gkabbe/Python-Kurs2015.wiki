@@ -50,10 +50,3 @@ def summe(*args):
     return total
 ```
 
-
-
-
-## Besonderheiten in Python ##
-
-## Funktionen als Objekte ##
-
