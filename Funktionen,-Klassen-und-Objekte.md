@@ -86,8 +86,8 @@ class Particle:
         self.x, self.y = x, y # hier wird die x, y Position des Teilchens festgelegt
         self.v_x, self.v_y = v_x, v_y # hier wird die Geschwindigkeit festgelegt
     def move(self, delta_t):
-        x += self.v_x * delta_t # Teilchen wird in x-Richtung bewegt
-        y += self.v_y * delta_t # Teilchen wird in y-Richtung bewegt
+        self.x += self.v_x * delta_t # Teilchen wird in x-Richtung bewegt
+        self.y += self.v_y * delta_t # Teilchen wird in y-Richtung bewegt
 ```
 
 Wir können nun folgendermaßen ein Objekt erstellen:
