@@ -52,5 +52,28 @@ def summe(*args):
 
 # Klassen und Objekte #
 
+Aus Zeitgründen wird dieses Thema nur kurz angeschnitten werden, auch wenn man eigentlich sehr viel mehr Zeit damit verbringen könnte.
 
+Wir hatten zuvor gesehen, dass wir mit Funktionen gewissermaßen unseren Code etwas aufräumen können. Code der häufiger verwendet wird, wird als Funktion definiert, und später nur noch über den Funktionsnamen aufgerufen.
+
+Ebenso können wir nun Variablen __und__ Funktionen zusammenfassen. Das geht über ein Objekt.
+Die Klasse ist dabei die Blaupause, aus der ein Objekt erstellt wird. Aus einer Klasse können beliebig viele Objekte erstellt werden.
+
+Eine Klasse wird folgendermaßen in Python definiert:
+
+```python
+class MeineKlasse:
+    var1 = ...
+    var2 = ...
+    ...
+    def __init__(self, p1, p2, p3, ...):
+        ...
+    def methode1(self, q1, q2, ...)
+        ...
+    def methode2(self, ...)
+        ...
+    ...
+```
+
+Beispielsweise könnten wir ein freies Teilchen simulieren wollen, das durch den Raum fliegt. Wir können es über 
 
