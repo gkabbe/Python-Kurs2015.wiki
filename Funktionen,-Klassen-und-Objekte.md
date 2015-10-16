@@ -82,7 +82,7 @@ Ein Beispiel aus der Physik: wir wollen ein freies Teilchen in zwei Dimensionen 
 
 ```python
 class Particle:
-    def __init__(x, y, v_x, v_y):
+    def __init__(self, x, y, v_x, v_y):
         self.x, self.y = x, y
         self.v_x, self.v_y = v_x, v_y
     def move(self, delta_t):
