@@ -76,12 +76,20 @@ class MeineKlasse:
 ```
 
 _var1_ und _var2_ sind hier Objektvariablen, _methode1_ und _methode2_ Methoden, d.h. Funktionen, die jedes Objekt dieser Klasse besitzen wird.  
-Die Methode *\_\_init\_\_*
-
+Die Methode *\_\_init\_\_* ist eine besondere Methode. Sie wird beim Erstellen eines Objekts aufgerufen.
 
 Ein Beispiel aus der Physik: wir wollen ein freies Teilchen in zwei Dimensionen simulieren, das durch den Raum fliegt. Wir können es über Position und Geschwindigkeit beschreiben. Darüberhinaus wollen wir ihm eine _move_ Methode geben, die als Parameter einen Zeitschritt akzeptiert, und das Teilchen in dieser Zeit weiterbewegt.
 
 ```python
 class Particle:
+    def __init__(x, y, v_x, v_y):
+        self.x, self.y = x, y
+        self.v_x, self.v_y = v_x, v_y
+    def move(self, delta_t):
+        x += self.v_x * delta_t
+        y += self.v_y * delta_t
+```
+
+
 
 
