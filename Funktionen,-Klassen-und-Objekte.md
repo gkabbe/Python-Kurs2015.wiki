@@ -89,3 +89,12 @@ class Particle:
         x += self.v_x * delta_t # Teilchen wird in x-Richtung bewegt
         y += self.v_y * delta_t # Teilchen wird in y-Richtung bewegt
 ```
+
+Wir können nun folgendermaßen ein Objekt erstellen:
+
+```python
+mein_teilchen = Particle(0, 0, 1, 3)  # die Parameter, die wir hier angeben, werden an die __init__ Funktion weitergereicht
+print(mein_teilchen.x, mein_teilchen.y)
+for i in range(10):
+    mein_teilchen.move(0.1) # ruft die move Methode mit delta_t = 0.1 auf
+    print(mein_teilchen.x, mein_teilchen.y)
