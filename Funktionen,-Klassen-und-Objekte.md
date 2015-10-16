@@ -75,5 +75,13 @@ class MeineKlasse:
     ...
 ```
 
-Beispielsweise könnten wir ein freies Teilchen simulieren wollen, das durch den Raum fliegt. Wir können es über 
+_var1_ und _var2_ sind hier Objektvariablen, _methode1_ und _methode2_ Methoden, d.h. Funktionen, die jedes Objekt dieser Klasse besitzen wird.  
+Die Methode *\_\_init\_\_*
+
+
+Ein Beispiel aus der Physik: wir wollen ein freies Teilchen in zwei Dimensionen simulieren, das durch den Raum fliegt. Wir können es über Position und Geschwindigkeit beschreiben. Darüberhinaus wollen wir ihm eine _move_ Methode geben, die als Parameter einen Zeitschritt akzeptiert, und das Teilchen in dieser Zeit weiterbewegt.
+
+```python
+class Particle:
+
 
