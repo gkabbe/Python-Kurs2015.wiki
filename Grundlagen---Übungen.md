@@ -13,7 +13,7 @@
 
 * Schreiben Sie ein Programm, das die Datei _hello_world_ öffnet und eine weitere Zeile "How are you?" anhängt. 
 
-* Schreiben Sie ein interaktives Hello World Programm! Beim Start soll es den Benutzer nach seinem Namen fragen, und ihn anschließend mit seinem Namen grüßen.
+* Schreiben Sie ein interaktives "Hello User"-Programm! Beim Start soll es den Benutzer nach seinem Namen fragen, und ihn anschließend mit seinem Namen grüßen.
 
 ### Aufgabe 2 - Datentypen ###
 
