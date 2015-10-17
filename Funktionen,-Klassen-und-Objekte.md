@@ -90,6 +90,8 @@ class Particle:
         self.y += self.v_y * delta_t # Teilchen wird in y-Richtung bewegt
 ```
 
+Wann immer wir auf eine Objektvariable zugreifen möchten, müssen wir dies mit einem vorangestellten _self._ kenntlich machen. 
+
 Wir können nun folgendermaßen ein Objekt erstellen:
 
 ```python
@@ -98,3 +100,7 @@ print(mein_teilchen.x, mein_teilchen.y)
 for i in range(10):
     mein_teilchen.move(0.1) # ruft die move Methode mit delta_t = 0.1 auf
     print(mein_teilchen.x, mein_teilchen.y)
+```
+
+In der ersten Zeile haben wir nun ein Objekt der Klasse _Particle_ erstellt und es _mein_teilchen_ genannt. Wir können nun auf die Methoden und Objektvariablen unseres Objekts zugreifen, indem wir hinter dem Objektnamen einen Punkt und dann den Objektvariablennamen bzw. Methodennamen schreiben.  
+Es ist so sogar möglich, neue Objektvariablen auf diese Weise hinzuzufügen nachdem das Objekt schon erstellt wurde.
