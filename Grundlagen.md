@@ -40,6 +40,7 @@ In Python können wir mit folgenden grundlegenden Datentypen arbeiten:
 * **Float**: Gleitkomma-Zahlen
 * **String**: Zeichenketten
 * **Boolean**: Logische Werte, können True oder False sein
+* **NoneType**: Spezieller Datentyp, der z.B. als Default-Argument in Funktionen verwendet wird (kommt später)
 
 Jeder dieser Datentypen kann nun in einer Variablen gespeichert werden.
 Dies funktioniert mit einer einfachen Zuweisung wie in folgendem Beispiel:
@@ -50,6 +51,7 @@ komma_zahl = 1.234
 komplexe_zahl = 3.123 + 2j
 string_variable = "Hallo Welt"
 boolsche_variable = True
+none_variable = None
 ```
 
 Hier haben wir vier Variablen mit den Namen _ganze_zahl_, _komma_zahl_, _komplexe_zahl_, _string_variable_ und _boolsche_variable_ initialisiert.
@@ -62,6 +64,7 @@ print(type(komma_zahl))
 print(type(komplexe_zahl))
 print(type(string_variable))
 print(type(boolsche_variable))
+print(type(none_variable))
 ```
 mit den Resultaten
 ```
@@ -70,7 +73,7 @@ mit den Resultaten
 <class 'complex'>
 <class 'str'>
 <class 'bool'>
-
+<class 'NoneType'>
 ```  
 Ein kleiner Hinweis zu Variablennamen:
 Grundsätzlich ist es möglich, seine Variablen zu nennen, wie man möchte, solange sie mit einem Buchstaben beginnen. Sonderzeichen oder Zahlen am Anfang sind nicht erlaubt. Darüberhinaus ist es Konvention, Variablennamen klein zu schreiben und mit Unterstrich zu trennen.
