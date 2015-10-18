@@ -1,3 +1,10 @@
+### Aufgabe 0 - Mit dem Python Interpreter spielen ###
+
+* Machen Sie sich mit dem Python Interpreter vertraut. 
+  * Führen Sie ein paar Rechenaufgaben durch
+  * Benutzen Sie den print-Befehl, um beliebigen Text in der Kommandozeile auszugeben
+
+
 ### Aufgabe 1 - Hello World ###
 
 * Schreiben Sie das Hello World Programm in einer Datei hello_world.py und führen Sie es mit dem Befehl
