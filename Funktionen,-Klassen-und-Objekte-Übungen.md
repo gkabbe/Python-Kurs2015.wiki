@@ -36,6 +36,7 @@ Ausgabe:
     alphabet = 'abcdefghijklmnopqrstuvwxyz'
     ```
 
+* Wie sieht die Funktion aus, die verschlüsselten Text wieder entschlüsselt?
 
 ### Aufgabe 2 - Student ###
 
