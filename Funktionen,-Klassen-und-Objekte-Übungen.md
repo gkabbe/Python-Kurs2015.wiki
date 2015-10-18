@@ -7,6 +7,26 @@
 
 Schreiben Sie eine Funktion _palindrom_, die überprüft, ob ein String ein Palindrom ist (also vorwärts und rückwärts gelesen das gleiche ergibt).
 
+### Aufgabe Cäsar Verschlüsselung ###
+
+Die _Cäsar Verschlüsselung_ ist eine Verschlüsselung, bei der jeder Buchstabe des zu verschlüsselnden Textes mit einem anderen Buchstaben ersetzt wird, dessen Position im Alphabet um _n_ verschoben ist.  
+Beispielsweise könnte man jeden Buchstaben um 4 Positionen verschieben:  
+```
+a -> e
+b -> f
+...
+z -> d 
+```
+
+* Schreiben Sie eine Funktion, die für Wörter, die aus Kleinbuchstaben bestehen, die sogenannte _ROT13_ Verschlüsselung implementiert (also die Cäsar Verschlüsselung für n=13).  
+  * Hierfür ist es hilfreich, ein Dictionary zu erstellen, das jedem Buchstaben seinen "verschlüsselten" Buchstaben zuweist
+  * Kleine Hilfe:
+   
+    ```python
+    alphabet = 'abcdefghijklmnopqrstuvwxyz'
+    ```
+
+
 ### Aufgabe 2 - Student ###
 
 Schreiben Sie eine Klasse Student mit folgenden Eigenschaften:
