@@ -18,7 +18,17 @@ b -> f
 z -> d 
 ```
 
-* Schreiben Sie eine Funktion, die für Wörter, die aus Kleinbuchstaben bestehen, die sogenannte _ROT13_ Verschlüsselung implementiert (also die Cäsar Verschlüsselung für n=13).  
+* Schreiben Sie eine Funktion, die für Wörter, die aus Kleinbuchstaben bestehen, die sogenannte _ROT13_ Verschlüsselung implementiert (also die Cäsar Verschlüsselung für n=13).
+
+```python
+rot13("hallo welt")
+```
+Ausgabe:
+
+```
+'unyyb jryg'
+```
+  
   * Hierfür ist es hilfreich, ein Dictionary zu erstellen, das jedem Buchstaben seinen "verschlüsselten" Buchstaben zuweist
   * Kleine Hilfe:
    
