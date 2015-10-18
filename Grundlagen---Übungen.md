@@ -25,6 +25,5 @@
     var3 = var1 * var2 ?
 
     ```
-
-
-
+* Erhöhen Sie den Wert der Variablen _var1_ um 0.3. Welchen Datentyp hat sie jetzt?
+* Addieren Sie nun eine komplexe Zahl hinzu. Wie ändert sich der Datentyp?
