@@ -61,4 +61,4 @@ usw.
 
 Schreiben Sie ein passwortgeschütztes Hello World Programm.
 
-Beim Start fragt es nach einem Passwort. Wenn der User das korrekte Passwort eingegeben hat, wird "Hello World" ausgegeben.
+Beim Start fragt es nach einem Passwort. Erst wenn der User das korrekte Passwort eingegeben hat, wird "Hello World" ausgegeben.
