@@ -174,7 +174,10 @@ Mit Operatoren ist es uns nun möglich, Werte in unseren Programmen miteinander 
 # Schleifen #
 
 In Python gibt es zwei Arten von Schleifen:
-* Die for-Schleife wird verwendet, wenn man einen Code-Teil eine bestimmte Anzahl von Malen wiederholen möchte.
+
+## For-Schleife ##
+
+Die for-Schleife wird verwendet, wenn man einen Code-Teil eine bestimmte Anzahl von Malen wiederholen möchte.
 
   Z.B.
   
@@ -200,7 +203,9 @@ In Python gibt es zwei Arten von Schleifen:
 
 Wichtig ist hierbei die Einrückung nach der for-Anweisung (Konvention sind 4 Leerzeichen pro Einrückung). Alles, was nach der for-Anweisung eingerückt geschrieben wird, wird so oft ausgeführt, wie die for-Schleife durchlaufen wird.
 
-* Die While-Schleife wird benutzt, um eine Bedingung zu prüfen, und wenn diese erfüllt ist, den nachfolgenden Code auszuführen
+## While-Schleife ##
+
+Die While-Schleife wird benutzt, um eine Bedingung zu prüfen, und wenn diese erfüllt ist, den nachfolgenden Code auszuführen
 
   Beispiel:
   
@@ -211,6 +216,31 @@ Wichtig ist hierbei die Einrückung nach der for-Anweisung (Konvention sind 4 Le
     i = i + 1
     summe = summe + i
   ```
+
+## Mit _break_ aus einer Schleife ausbrechen ##
+
+Manchmal gibt es Fälle, in denen wir vorzeitig aus einer Schleife ausbrechen wollen. In diesen Fällen hilft uns das Statement _break_
+
+Beispiel:
+
+```python
+for i in range(10):
+    print(i)
+    if i == 4:
+        break
+```
+
+Ausgabe:
+
+```
+0
+1
+2
+3
+4
+```
+
+Anstatt die komplette Schleife zu durchlaufen, bricht das Programm die Schleife ab, sobald es die break-Anweisung erreicht.
 
 # Bedingte Anweisungen (if-statements) #
 
