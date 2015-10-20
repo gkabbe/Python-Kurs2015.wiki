@@ -308,7 +308,15 @@ Anschließend müssen wir die Datei noch schließen.
 ```python
 datei.close()
 ```
-In diesem Beispiel gibt es allerdings ein Problem. Angenommen, etwas unvorhergesehenes geschieht, bevor das Programm die Datei schließen kann. In diesem Fall wird f.close() nie ausgeführt. Als Resultat können Speicherprobleme auftreten, oder die Datei wird unlesbar.
+In diesem Beispiel gibt es allerdings ein Problem. Angenommen, etwas unvorhergesehenes geschieht, bevor das Programm die Datei schließen kann:
+
+```python
+datei = open("meine_datei", "w")
+print(1/0) # Das wird mit einer Fehlermeldung abbrechen...
+datei.close() # diese Zeile wird nie ausgeführt werden
+```
+
+In diesem Fall wird f.close() nie ausgeführt. Als Resultat können Speicherprobleme auftreten, oder die Datei wird unlesbar.
 
 Die sichere Variante sieht wie folgt aus:
 
