@@ -34,3 +34,27 @@
     ```
 * Erhöhen Sie den Wert der Variablen _var1_ um 0.3. Welchen Datentyp hat sie jetzt?
 * Addieren Sie nun eine komplexe Zahl hinzu. Wie ändert sich der Datentyp?
+
+### Aufgabe 3 - Casten von Datentypen ###
+
+In manchen Fällen ist es sinnvoll oder notwendig, von einem gegebenen Datentyp zu einem anderen zu wechseln.
+Z.B. lässt sich ein Integer folgendermaßen zu einem Float konvertieren:
+
+```python
+x = 3
+x_float = float(x)
+```
+
+Konvertieren Sie nun:
+
+* float -> int
+* float -> complex
+* float -> str
+* str -> int
+* str -> float
+* str -> complex
+
+usw.
+
+
+ 
