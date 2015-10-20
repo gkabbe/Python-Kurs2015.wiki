@@ -57,4 +57,8 @@ Konvertieren Sie nun:
 usw.
 
 
- 
+### Aufgabe 4 - Passwortabfrage ###
+
+Schreiben Sie ein passwortgeschütztes Hello World Programm.
+
+Beim Start fragt es nach einem Passwort. Wenn der User das korrekte Passwort eingegeben hat, wird "Hello World" ausgegeben.
