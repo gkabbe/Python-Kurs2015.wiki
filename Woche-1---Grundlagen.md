@@ -78,6 +78,17 @@ mit den Resultaten
 Ein kleiner Hinweis zu Variablennamen:
 Grundsätzlich ist es möglich, seine Variablen zu nennen, wie man möchte, solange sie mit einem Buchstaben beginnen. Sonderzeichen oder Zahlen am Anfang sind nicht erlaubt. Darüberhinaus ist es Konvention, Variablennamen klein zu schreiben und mit Unterstrich zu trennen.
 
+# Kommentare #
+Ein weiterer __wichtiger__ Punkt für Programmiersprachen generell, der sich zwar nicht auf die Ausführung des Codes auswirkt, aber dafür auf das Verständnis des Lesers, sind Kommentare. 
+
+Kommentare lassen sich mithilfe des Raute-Zeichens in ein Python-Skript einfügen. Alles was in derselben Zeile hinter der Raute steht, wird nicht vom Python-Interpreter abgearbeitet
+
+```python
+print(1, 2, 3) # wird ausgeführt, denn die Raute kommt erst nach dem Befehl
+# print(4, 5, 6) wird nicht ausgeführt, da zu Beginn der Zeile eine Raute steht
+```
+
+
 # Operatoren #
 
 Bisher ist in unseren Programmen noch nicht viel passiert. Das wird sich nun ändern!  
