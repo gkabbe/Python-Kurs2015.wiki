@@ -295,6 +295,19 @@ Dann schreiben wir:
 tiere_2 = [tier for tier in tiere if len(tier) >= 5]
 ```
 
+Alternativ könnte man natürlich auch so vorgehen:
+
+```python
+tiere_2 = []
+for tier in tiere:
+    if len(tier) >= 5:
+        tiere_2.append(tier)
+```
+
+Verglichen mit der List-Comprehension ist diese Variante jedoch deutlich länger. Das Ergebnis ist aber das selbe.
+
+
+
 Das können wir natürlich auch mit anderen Listen, oder generell mit Objekten machen, über die wir iterieren können.
 
 Folgender Code speichert nur die ungeraden Zahlen von 1 bis 20 in einer Liste:
