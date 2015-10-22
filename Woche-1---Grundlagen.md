@@ -125,8 +125,8 @@ Mit Operatoren ist es uns nun möglich, Werte in unseren Programmen miteinander 
   Ausgabe:
   ```
   12
-  2.0
-  2.5
+  2.0 # in Python 2: 2
+  2.5 # in Python 2: 2
   2
   2
   100
