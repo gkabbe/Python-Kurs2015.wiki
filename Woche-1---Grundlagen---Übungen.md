@@ -10,7 +10,7 @@
 * Schreiben Sie das Hello World Programm in einer Datei hello_world.py und führen Sie es mit dem Befehl
     
     ```
-    python3 hello_world.py
+    python hello_world.py
     ```
     aus.
 
