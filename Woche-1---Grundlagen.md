@@ -384,7 +384,7 @@ Mit dem Handling von Tastatureingaben können wir unsere Programme endlich etwas
 Die Syntax dafür ist wie folgt:
 
 ```python
-user_input = input("Bitte geben Sie etwas ein: ")
+user_input = input("Bitte geben Sie etwas ein: ") # Python 2: raw_input statt input
 print("Sie gaben ein:", user_input)
 ```
 
