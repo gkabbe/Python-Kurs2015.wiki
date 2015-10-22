@@ -176,26 +176,37 @@ Mit Operatoren ist es uns nun möglich, Werte in unseren Programmen miteinander 
   ```
   **and** ergibt _True_ wenn beide Eingabewerte _True_ sind, ansonsten _False_
   ```python
-  x = 7
+  print(True and True)
+  print(True and False)
+  print(False and False)
+
   print(1+2==3 and 4*4==16)
   print(1+2==3 and False)
+  x = 7
   print(x == 7 and x+3 == 10 and True)
   ```
   Ausgabe
   ```
   True
   False
+  False
+  True
+  False
   True
   ```
   **or** ergibt _True_ wenn mindestens einer der beiden Eingabewerte _True_ ist.
   ```python
-  x = 5
+  print(True or True)
   print(True or False)
+  print(False or False)
+  x = 5
   print(x<5 or x>5)
   ```
   Ausgabe:
   ```
   True
+  True
+  False
   False
   ```
 
