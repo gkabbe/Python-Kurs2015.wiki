@@ -137,10 +137,17 @@ Mit Operatoren ist es uns nun möglich, Werte in unseren Programmen miteinander 
   x = 4*3 + 13/5
   print(x)
   ```
-  Ausgabe:
+  Ausgabe in Python 3:
   ```
   14.6
   ```
+
+  Aber in Python 2:
+  ```
+  14
+  ```
+  Was ist hier passiert? Während Python 3 uns das erwartete Ergebnis liefert, wendet Python 2 bei 13/5 die sogenannte Integer-Division an. Das Ergebnis ist also auch wieder ein Integer (13 durch 5 ist 2 Rest 3).
+
 
 * Vergleichsoperatoren ==, <, <=, >, >=  
   Diese Operatoren vergleichen zwei Werte miteinander und geben einen booleschen Wert zurück.
