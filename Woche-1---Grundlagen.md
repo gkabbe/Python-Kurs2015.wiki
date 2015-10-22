@@ -15,6 +15,10 @@ python3 hello_world.py
 ```
 eingeben.
 
+(Für Python 2, die Vorgängerversion, ist der Befehl
+```bash
+python hello_world.py
+```
 
 # Hello World #
 
@@ -22,7 +26,7 @@ Um einen ersten Eindruck einer Programmiersprache zu geben, beginnen die meisten
 
 Wir legen eine Textdatei **hello_world.py** mit folgendem Inhalt an:
 ```python
-print("Hello World")
+print("Hello World") # für Python 2: print "Hello World" (ohne Klammern!)
 ```
 Das "Hello World" Programm zeigt schon gut, worin Pythons große Stärke liegt: die gute Lesbarkeit des Quellcodes!
 In nur einer Zeile steht alles, was nötig ist, um das Programm auszuführen.
