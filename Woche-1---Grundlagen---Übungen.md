@@ -36,7 +36,7 @@
 
 1. Casten von Datentypen
 
-  In manchen Fällen ist es sinnvoll oder notwendig, von einem gegebenen Datentyp zu einem anderen zu wechseln.
+  In manchen Fällen ist es sinnvoll, von einem gegebenen Datentyp zu einem anderen zu wechseln.
   Z.B. lässt sich ein Integer folgendermaßen zu einem Float konvertieren:
 
   ```python
@@ -54,6 +54,8 @@
   * str -> complex
 
   usw.
+
+  Schreiben Sie nun eine for-Schleife, in der die Zahlen 0.0, 0.1, ..., 0.9 ausgegeben werden
 
 1. Boolesche Variablen
   
