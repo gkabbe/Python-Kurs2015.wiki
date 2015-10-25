@@ -260,7 +260,7 @@ vornamen_liste = ["Daniel", "Dieter", "Elise"]
 noten_liste = [1.0, 2.3, 3.7]
 
 for vn, nn, note in zip(vornamen_liste, nachnamen_liste, noten_liste):
-    print(vn, nn, note)
+    print vn, nn, note
 ```
 
 Um zu sehen, was da genau passiert, schreiben wir
@@ -277,6 +277,14 @@ Die Ausgabe ist dann:
 
 Hier sehen wir, was die zip-Funktion gemacht hat: Sie hat aus den ersten Elementen der drei Listen ("Müller", "Daniel" und 1.0) einen Tupel gemacht,  ebenso aus den zweiten Elementen und aus den dritten Elementen, und diese in einer neuen Liste gespeichert.
 Jeder Dreier-Tupel wird nun beim Iterieren in die drei Variablen _vn_, _nn_ und _note_ entpackt.
+
+Eine etwas ausführlichere Schreibweise wäre:
+
+```python
+for dreier_tupel in zip(vornamen_liste, nachnamen_liste, noten_liste):
+    vn, nn, note = dreier_tupel
+    print vn, nn, note
+```
 
 <!-- Noch ein wichtiger Hinweis:
 
