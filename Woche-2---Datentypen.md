@@ -368,14 +368,14 @@ Eine Menge kann mittels zweier Schreibweisen erstellt werden:
 
 ```python
 menge = set([1, 2, 3, 4, 1, 2])
-print(menge)
+print menge
 ```
 
 oder 
 
 ```python
 menge = {1, 2, 3, 4, 1, 2}
-print(menge)
+print menge
 ```
 
 Da eine Menge jedes Element nur einmal enthält, ist die Ausgabe:
@@ -393,7 +393,7 @@ Mengenoperationen lassen sich folgendermaßen ausführen:
   a = {1, 2, 3, 4}
   b = {1, 4, 6, 7, 8}
   
-  print(a & b)
+  print a & b
   ````
   Ausgabe:
   ````
@@ -404,7 +404,7 @@ Mengenoperationen lassen sich folgendermaßen ausführen:
   a = {1, 2, 3, 4}
   b = {1, 4, 6, 7, 8}
   
-  print(a | b)
+  print a | b
   ````
   Ausgabe:
   ````
@@ -415,8 +415,8 @@ Mengenoperationen lassen sich folgendermaßen ausführen:
   a = {1, 2, 3, 4}
   b = {1, 4, 6, 7, 8}
   
-  print(a - b)
-  print(b - a)
+  print a - b
+  print b - a
   ````
   Ausgabe:
   ````
@@ -428,7 +428,7 @@ Mengenoperationen lassen sich folgendermaßen ausführen:
   a = {1, 2, 3, 4}
   b = {1, 4, 6, 7, 8}
   
-  print(a ^ b)
+  print a ^ b
   ````
 
   Ausgabe:
@@ -438,8 +438,8 @@ Mengenoperationen lassen sich folgendermaßen ausführen:
 
 * Wenn wir testen möchten, ob ein Element in der Menge enthalten ist, schreiben wir
   ```python
-  print(1 in {1, 2, 3})
-  print("a" in {1, 2, 3})
+  print 1 in {1, 2, 3}
+  print "a" in {1, 2, 3}
   ```
   Ausgabe:
   ```
@@ -464,7 +464,7 @@ In beiden Fällen wird ein Wörterbuch mit den Schlüsselwörtern "a", "b" und "
 Schreiben wir nun in eckigen Klammern eines der gespeicherten Keywords hinter den Variablennamen, können wir auf den zugehörigen Wert zugreifen.
 
 ```python
-print(my_dict["a"])
+print my_dict["a"]
 ```
 Ausgabe:
 ```
@@ -477,7 +477,7 @@ Wie bei Listen können wir auch bei Dictionaries eine for-Schleife benutzen, um 
 ```python
 my_dict = dict(a=1, b=2, c=3)
 for key in my_dict:
-    print(key)
+    print key
 ```
 
 Ausgabe:
@@ -491,7 +491,7 @@ Die Ausgabe zeigt zwei Dinge: erstens wird hier nur über die Keys unseres Dicti
 
 ```python
 for key in sorted(my_dict):
-    print(key)
+    print key
 ```
 
 Ausgabe:
