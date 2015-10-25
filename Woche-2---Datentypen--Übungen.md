@@ -9,7 +9,7 @@
   * Fügen Sie noch eine weitere Quadratzahl hinzu
 
 * Einkaufliste:
-  * Erstellen Sie eine Einkaufsliste bestehend aus 10 Produkten, sowie eine Liste mit den dazugehörigen Preisen
+  * Erstellen Sie eine Einkaufsliste bestehend aus (maximal) 10 Produkten, sowie eine Liste mit den dazugehörigen Preisen
 
   * Iterieren Sie nun über Gegenstand und Preis, so dass Sie als Ausgabe bekommen:
     ```
