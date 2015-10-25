@@ -5,7 +5,8 @@
   ```python
   quadrat_zahlen = [1, 4, 9, 16, 26, 36, 49, 64, 81, 100]
   ```
-  Finden Sie die fehlerhafte Quadratzahl und ersetzen Sie sie mit der korrekten Zahl.
+  * Finden Sie die fehlerhafte Quadratzahl und ersetzen Sie sie mit der korrekten Zahl.
+  * Fügen Sie noch eine weitere Quadratzahl hinzu
 
 * Einkaufliste:
   * Erstellen Sie eine Einkaufsliste bestehend aus 10 Produkten, sowie eine Liste mit den dazugehörigen Preisen
@@ -21,6 +22,12 @@
   * Lassen Sie sich nun nur jeden zweiten Gegenstand ausgeben
 
 * Erstellen Sie eine Liste der Quadratzahlen von 1 bis 400
+
+* Gegeben ist eine Liste von Strings
+  ```python
+  string_liste = ["1", "2", "3", "4", "5", "6", "7", "8", "9", "10"]
+  ```
+  Machen Sie daraus eine Liste von Integers!
 
 
 ### Wortzähler ###
