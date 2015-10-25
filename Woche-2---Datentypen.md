@@ -32,8 +32,8 @@ meine_liste.append("c")
 Um auf das ite Element einer Liste l zuzugreifen, schreiben wir 
 
 ```python
-l = ["bla", "bli", "Blub"]
-element = l[0]
+dreier_liste = ["bla", "bli", "Blub"]
+element = dreier_liste[0]
 ```
 
 Achtung, wir fangen bei Null an zu zählen! element hat also den Wert "bla".
@@ -41,8 +41,8 @@ Achtung, wir fangen bei Null an zu zählen! element hat also den Wert "bla".
 Möchten wir auf eines der hinteren Elemente zugreifen, können wir auch rückwärts zählen, indem wir negative ganze Zahlen benutzen:
 
 ```python
-letztes_element = l[-1]
-vorletztes_element = l[-2]
+letztes_element = dreier_liste[-1]
+vorletztes_element = dreier_liste[-2]
 ```
 
 
@@ -65,7 +65,7 @@ Möchten wir zwei Teillisten zu einer großen Liste machen, so schreiben wir ein
 l1 = [1, 2, 3]
 l2 = ["a", "b", "c"]
 liste_gesamt = l1 + l2
-print(liste_gesamt)
+print liste_gesamt
 ```
 
 mit dem Resultat
@@ -91,15 +91,17 @@ Möchten wir mit den Elementen einer Liste arbeiten, können wir eine for-Schlei
 
 ```python
 for element in bunt_gemischt:
-    print(element)
+    print element
 ```
 
 Möchten wir zusätzlich noch den Index jedes Elements benutzen, bietet sich das _enumerate_ keyword an:
 
 ```python
 for i, element in enumerate(bunt_gemischt):
-    print("Das", i, "te Element meiner Liste ist:", element)
+    print "Das", i, "te Element meiner Liste ist:", element
 ```
+
+Anstatt nur über jedes Element zu iterieren, iterieren wir nun über Wertepaare (genauer gesagt Tupel) von Indices und Elementen.
 
 ### Ein praktisches Beispiel ###
 
@@ -133,9 +135,9 @@ konzentrationen = [1.000,
 Um nun sowohl Zeit, als auch Konzentration zu bekommen, schreiben wir folgenden Code:
 
 ```python
-print("Zeit in Sekunden,  Konzentration")
-for i, messwert in enumerate(konzentrationen):
-    print(i*20, messwert)
+print "Zeit in Sekunden,  Konzentration"
+for index, messwert in enumerate(konzentrationen):
+    print index*20, messwert
 ```
 
 
@@ -211,31 +213,40 @@ meine_liste = [1, 2, 3]
 mein_tupel = tuple(meine_liste)
 ```
 
+Der Unterschied zur normalen Liste ist nur, dass wir weder Elemente zum Tupel hinzufügen noch entfernen können.
+
 ### Listen/Tupel entpacken ###
 
 Manchmal möchten wir mehrere Elemente einer Liste Variablen zuordnen.
 Als Beispiel haben wir einen Tupel, in dem Name, Vorname und Note eines Studenten steht:
 
 ```python
-l = ("Müller", "Daniel", 1.0)
+dreier_tupel = ("Müller", "Daniel", 1.0)
 ```
 
 Um nun die drei Werte in dem Tupel in die Variablen vorname, nachname, note zu speichern, schreiben wir:
 
 ```python
-nachname, vorname, note = l
+(nachname, vorname, note) = dreier_tupel
 ```
 
-Da in l drei Werte gespeichert sind, bekommt jede Variable einen davon zugewiesen.
+Da in dreier_tupel drei Werte gespeichert sind, bekommt jede Variable einen davon zugewiesen.
+Das Entpacken funktioniert immer dann, wenn wir auf der linken Seite und der rechten Seite Tupel mit der selben Schachtelung haben. 
 
 Wir können das auch ausnutzen, um in einer Zeile gleich mehrere neue Variablen zu definieren:
 
 ```python
 name, vorname = "Müller", "Heinz"
 ```
-Hier ist es auch gar nicht notwendig, die runden Klammern auf der rechten Seite der Zuweisung zu setzen. "Müller", "Heinz" wird auch so als Tupel erkannt.
-Das Definieren von mehreren Variablen in einer Zeile ist immer dann empfehlenswert, wenn es sich um Variablen handelt, die in einen ähnlichen Zweck erfüllen.
+Tatsächlich ist es auch gar nicht notwendig, die äußeren runden Klammern zu setzen. 
 
+Das Definieren von mehreren Variablen in einer Zeile ist immer dann empfehlenswert, wenn es sich um Variablen handelt, die einen ähnlichen Zweck erfüllen.
+
+Die Schachtelung darf übrigens beliebig komplex werden:
+
+```python
+(a, (b, (c, d, e), f), g, h) = (1, (2, (3, 4, 5), 6), 7, 8)
+```
 
 ## Listen zippen (der Reißverschluss) ##
 
@@ -255,7 +266,7 @@ for vn, nn, note in zip(vornamen_liste, nachnamen_liste, noten_liste):
 Um zu sehen, was da genau passiert, schreiben wir
 
 ```python
-print(list(zip(nachnamen_liste, vornamen_liste, noten_liste)))
+print zip(nachnamen_liste, vornamen_liste, noten_liste)
 ```
 
 Die Ausgabe ist dann:
@@ -267,7 +278,7 @@ Die Ausgabe ist dann:
 Hier sehen wir, was die zip-Funktion gemacht hat: Sie hat aus den ersten Elementen der drei Listen ("Müller", "Daniel" und 1.0) einen Tupel gemacht,  ebenso aus den zweiten Elementen und aus den dritten Elementen, und diese in einer neuen Liste gespeichert.
 Jeder Dreier-Tupel wird nun beim Iterieren in die drei Variablen _vn_, _nn_ und _note_ entpackt.
 
-Noch ein wichtiger Hinweis:
+<!-- Noch ein wichtiger Hinweis:
 
 Möchten wir nur über gezippte Listen iterieren (wie im obigen Beispiel mit den Namen und Noten), reicht
 ```python
@@ -279,7 +290,7 @@ Möchten wir jedoch explizit eine Liste erhalten, müssen wir schreiben:
 ```python
 liste_gezippt = list(zip(liste1, liste2, liste3, ...))
 ```
-
+-->
 ## List comprehensions ##
 
 Manchmal möchten wir aus einer vorhandenen Liste eine neue Liste erstellen, die nur bestimmte Elemente enthält.
