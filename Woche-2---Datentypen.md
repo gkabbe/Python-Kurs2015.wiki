@@ -505,7 +505,7 @@ Möchten wir nicht nur auf die Keys, sondern auch auf die Werte zurückgreifen, 
 
 ```python
 for key, value in my_dict.items():
-    print(key, ":", value)
+    print key, ":", value
 ```
 
 Ausgabe:
