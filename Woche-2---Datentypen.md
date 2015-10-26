@@ -461,6 +461,15 @@ Mengenoperationen lassen sich folgendermaßen ausführen:
   False
   ```
 
+## Set Comprehensions ##
+
+Ganz ähnlich wie bei Listen können wir Sets mithilfe von Set Comprehensions erstellen.
+Die Syntax ist fast identisch, nur statt eckiger benutzen wir hier geschweifte Klammern:
+
+```python
+gerade_zahlen = {i for i in range(0, 200, 2)}
+```
+
 # Assoziatives Datenfeld bzw. Wörterbücher (Dictionaries) #
 
 Ein weiterer nützlicher Datentyp ist das sogenannte assoziative Datenfeld, oder, einfacher ausgedrückt, Wörterbuch. Es speichert jeweils ein Paar aus Schlüsselwort (Key) und Wert (Value). Über das Schlüsselwort kann man sich den gespeicherten Wert ausgeben lassen.
@@ -529,3 +538,12 @@ a : 1
 c : 3
 b : 2
 ```
+
+## Dictionary Comprehensions ##
+
+Und auch hier gibt es wieder Comprehensions:
+
+```python
+quadrat_zahlen_dict = {i: i*i for i in range(10)}
+```
+Die Schreibweise ist ähnlich wie bei den Sets, jedoch müssen wir nun mit einem Doppelpunkt getrennte Key-Value Paare angeben.
