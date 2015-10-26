@@ -172,6 +172,20 @@ Das liegt daran, dass _start_ und _stop_ automatisch auf 0 und Länge der Liste 
 Tatsächlich hat die "Slicing" Syntax eine starke Ähnlichkeit mit der range-Funktion.
 Übungsaufgabe: Teilliste erstellen, _ohne_ die Slicing Syntax zu benutzen.
 
+### Merkhilfe für die Index-Benutzung beim Slicen ###
+
+Folgendes Schaubild ([Quelle](https://docs.python.org/2/tutorial/introduction.html#strings)) macht anschaulich klar, wie die Indizes beim Slicen zu verstehen sind.
+
+```
+ +---+---+---+---+---+---+
+ | P | y | t | h | o | n |
+ +---+---+---+---+---+---+
+ 0   1   2   3   4   5   6
+-6  -5  -4  -3  -2  -1
+```
+
+Anstatt die Elemente zu nummerieren, werden vielmehr die Trennlinien zwischen den Elementen gezählt. Wollen wir zum Beispiel die Teilliste, die alle Elemente vom nullten bis zum dritten Element enthält, geben wir als linke Begrenzung die nullte Trennlinie, und als rechte Begrenzung die vierte Trennline an.
+
 
 
 ## Listen sortieren ##
