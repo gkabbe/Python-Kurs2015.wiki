@@ -1,3 +1,8 @@
+# Organisatorisches #
+* Hat es schon jemand geschafft, Python bei sich auf dem Laptop zu installieren?
+* Hat es jemand nicht geschafft und braucht Hilfe?
+* Vorschlag: nach Beendigung der Grundlagen Projektarbeit? Wahl zwischen physikalischen, chemischen, ... Problemstellungen und anschließende kurze Präsentation
+
 # Listen #
 
 ## Erstellen einer Liste ##
