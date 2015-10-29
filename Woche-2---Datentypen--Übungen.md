@@ -78,3 +78,11 @@ Namespaces are one honking great idea  let us do more of those
 * Benutzen Sie Sets (Mengen), um herauszufinden, welche Wörter in jeder der ersten 6 Zeilen vorkommen.
 
 * Erstellen Sie mithilfe von Sets eine Liste aller Buchstaben, die in dem Text vorkommen
+
+### Galgenmännchen ###
+
+Schreiben Sie ein Galgenmännchen-Spiel. Das Spiel soll folgendermaßen funktionieren:
+
+* Zu Beginn schreibt ein Spieler das Wort, das der andere Spieler raten soll, in die Konsole
+* Der zweite Spieler darf nun raten, welche Buchstaben in dem Wort vorkommen
+* Nach 11 Fehlern hat Spieler 2 verloren, wenn er vorher nicht alle Buchstaben, die in dem Wort vorkommen, gefunden hat
