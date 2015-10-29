@@ -79,10 +79,11 @@ Namespaces are one honking great idea  let us do more of those
 
 * Erstellen Sie mithilfe von Sets eine Liste aller Buchstaben, die in dem Text vorkommen
 
-### Galgenmännchen ###
+### Galgenmännchen (Vorbereitung) ###
 
-Schreiben Sie ein Galgenmännchen-Spiel. Das Spiel soll folgendermaßen funktionieren:
-
-* Zu Beginn schreibt ein Spieler das Wort, das der andere Spieler raten soll, in die Konsole
-* Der zweite Spieler darf nun raten, welche Buchstaben in dem Wort vorkommen
-* Nach 11 Fehlern hat Spieler 2 verloren, wenn er vorher nicht alle Buchstaben, die in dem Wort vorkommen, gefunden hat
+Schreiben Sie ein Programm, in dem ein String mit dem Namen _unbekanntes_wort_ gespeichert ist, sowie eine leere Menge mit dem Namen geratene_woerter.
+In einer ewigen while-Schleife (while True) soll nun folgendes geschehen:
+* Zuerst wird jeder Buchstabe von _unbekanntes_wort_ durchlaufen, und, wenn er in geratene_woerter_ enthalten ist, ausgegeben. 
+* Dann muss der User einen neuen Buchstaben eingeben (Achtung, genau einen!). Dieser wird in geratene_woerter gespeichert
+* Ergänzen Sie das Programm nun so, dass es mit einer Glückwunschsnachricht abbricht, sobald der User alle Buchstaben geraten hat.
+* Erlauben Sie nur maximal 11 Fehlversuche, bevor das Programm mit "Game Over" abbricht
