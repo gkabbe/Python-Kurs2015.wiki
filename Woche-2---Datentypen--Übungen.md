@@ -61,15 +61,16 @@ Namespaces are one honking great idea  let us do more of those
   * Speichern Sie den Text entweder als String mit 3 Anführungszeichen am Anfang und am Ende (dann kann er sich auch über mehrere Zeilen erstrecken), oder lesen Sie ihn aus einer Datei aus, in die Sie ihn vorher geschrieben haben.
 
   * Angenommen, Sie haben den gesamten Text in der Variablen _text_ gespeichert. Dann können Sie mit 
-    ```python
-    wortliste = text.split()
-    ```
+ 
+      ```python
+      wortliste = text.split()
+      ```
   eine Liste der einzelnen Wörter erstellen.
 
   * Um ungewünschte Zeichen aus dem Text zu entfernen, benutzen Sie:
-    ```python
-    text.replace(zu_ersetzendes_zeichen, "")
-    ```
+      ```python
+      text.replace(zu_ersetzendes_zeichen, "")
+      ```
 
   * Zum Zählen der Wörter ist ein Dictionary sehr hilfreich! 
 
@@ -79,11 +80,30 @@ Namespaces are one honking great idea  let us do more of those
 
 * Erstellen Sie mithilfe von Sets eine Liste aller Buchstaben, die in dem Text vorkommen
 
-### Galgenmännchen (Vorbereitung) ###
+### Galgenmännchen ###
 
 Schreiben Sie ein Programm, in dem ein String mit dem Namen _unbekanntes_wort_ gespeichert ist, sowie eine leere Menge mit dem Namen geratene_woerter.
 In einer ewigen while-Schleife (while True) soll nun folgendes geschehen:
+
 * Zuerst wird jeder Buchstabe von _unbekanntes_wort_ durchlaufen, und, wenn er in geratene_woerter_ enthalten ist, ausgegeben. 
+
 * Dann muss der User einen neuen Buchstaben eingeben (Achtung, genau einen!). Dieser wird in geratene_woerter gespeichert
+
 * Ergänzen Sie das Programm nun so, dass es mit einer Glückwunschsnachricht abbricht, sobald der User alle Buchstaben geraten hat.
+
 * Erlauben Sie nur maximal 11 Fehlversuche, bevor das Programm mit "Game Over" abbricht
+
+* Bonus: Anstatt das Wort in den Quellcode zu schreiben, lassen Sie es einen Mitspieler am Anfang eingeben. Wenn Sie
+  folgendes zu Beginn schreiben:
+  
+    ```python
+    from getpass import getpass
+    ```
+  können Sie mittels 
+  
+    ```python
+    unbekanntes_wort = getpass("Bitte zu ratendes Wort eingeben\n")
+    ```
+  das geheime Wort eingeben lassen, ohne dass es auf dem Bildschirm zu sehen ist.
+  
+* Spielen Sie eine Runde Galgenmännchen mit Ihrem Nachbarn  
