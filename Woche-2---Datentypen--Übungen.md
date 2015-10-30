@@ -85,9 +85,14 @@ Namespaces are one honking great idea  let us do more of those
 Schreiben Sie ein Programm, in dem ein String mit dem Namen _unbekanntes_wort_ gespeichert ist, sowie eine leere Menge mit dem Namen geratene_woerter.
 In einer ewigen while-Schleife (while True) soll nun folgendes geschehen:
 
-* Zuerst wird jeder Buchstabe von _unbekanntes_wort_ durchlaufen, und, wenn er in geratene_woerter_ enthalten ist, ausgegeben. 
+* Zuerst wird jeder Buchstabe von _unbekanntes_wort_ durchlaufen, und, wenn er in _geratene_woerter_ enthalten ist, ausgegeben. Ist er nicht enthalten, wird ein "-" ausgegeben.   
+  Beispiel:  
 
-* Dann muss der User einen neuen Buchstaben eingeben (Achtung, genau einen!). Dieser wird in geratene_woerter gespeichert
+    * Das geheime Wort ist _wochenende_
+    * _geratene_woerter_ enthält {"n", "e"}
+    * Ausgabe ist dann: "- - - - e n e n - e"
+
+* Dann muss der User einen neuen Buchstaben eingeben (Achtung, genau einen!). Dieser wird in _geratene_woerter_ gespeichert
 
 * Ergänzen Sie das Programm nun so, dass es mit einer Glückwunschsnachricht abbricht, sobald der User alle Buchstaben geraten hat.
 
