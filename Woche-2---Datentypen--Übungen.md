@@ -5,28 +5,41 @@
   ```python
   quadrat_zahlen = [1, 4, 9, 16, 26, 36, 49, 64, 81, 100]
   ```
-  * Finden Sie die fehlerhafte Quadratzahl und ersetzen Sie sie mit der korrekten Zahl.
-  * Fügen Sie noch eine weitere Quadratzahl hinzu
+    * Finden Sie die fehlerhafte Quadratzahl und ersetzen Sie sie mit der korrekten Zahl.
+    * Fügen Sie noch eine weitere Quadratzahl hinzu
 
 * Einkaufliste:
-  * Erstellen Sie eine Einkaufsliste bestehend aus (maximal) 10 Produkten, sowie eine Liste mit den dazugehörigen Preisen
+    * Erstellen Sie eine Einkaufsliste bestehend aus (maximal) 10 Produkten, sowie eine Liste mit den dazugehörigen Preisen   
+      (Oder benutzen Sie die hier:
+        
+        ```python
+        einkaufs_liste = ["apfel", "milch", "banane", "joghurt", "kaese"]
+        preise = [0.40, 0.59, 0.30, 1.20, 2.30]
+        ```
+      )
+      
+    * Iterieren Sie mithilfe einer for-Schleife über alle Elemente in _einkaufs_liste_
+    
+    * Benutzen Sie enumerate, um die Elemente in _einkaufs_liste_ durchzuzählen
 
-  * Iterieren Sie nun über Gegenstand und Preis, so dass Sie als Ausgabe bekommen:
-    ```
-    Gegenstand_1, Preis_1
-    Gegenstand_2, Preis_2
-    ...
-    Gegenstand_10, Preis_10
-    ```
+    * Iterieren Sie nun über Gegenstand und Preis, so dass Sie als Ausgabe bekommen:
+        ```
+        Gegenstand_1, Preis_1
+        Gegenstand_2, Preis_2
+        ...
+        Gegenstand_10, Preis_10
+        ```
+      (zip!)
 
-  * Lassen Sie sich nun nur jeden zweiten Gegenstand ausgeben
+    * Lassen Sie sich nun nur jeden zweiten Gegenstand ausgeben
 
 * Erstellen Sie eine Liste der Quadratzahlen von 1 bis 400
 
 * Gegeben ist eine Liste von Strings
-  ```python
-  string_liste = ["1", "2", "3", "4", "5", "6", "7", "8", "9", "10"]
-  ```
+
+    ```python
+    string_liste = ["1", "2", "3", "4", "5", "6", "7", "8", "9", "10"]
+    ```
   Machen Sie daraus eine Liste von Integers!
 
 
