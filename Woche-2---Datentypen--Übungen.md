@@ -67,6 +67,8 @@ Benutzen Sie Mengenoperationen um herauszufinden:
 
 * Was haben Sie gekauft, das Ihr Bekannter nicht gekauft hat?
 
+* Welche Dinge haben Sie nicht beide gekauft?
+
 
 
 
