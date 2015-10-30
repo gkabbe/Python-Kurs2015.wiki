@@ -42,6 +42,34 @@
     ```
   Machen Sie daraus eine Liste von Integers!
 
+### Mengen ###
+
+Sie und ein(e) Bekannte(r) waren shoppen. 
+Sie haben gekauft:
+
+```python
+meine_einkaeufe = {"hose", "jacke", "schuhe", "schokoriegel", "schal", "flatscreen"}
+```
+
+Ihr Bekannter hat gekauft:
+
+```python
+seine_einkaeufe = {"buch", "schuhe", "muetze", "jacke", "softdrink"}
+```
+
+Benutzen Sie Mengenoperationen um herauszufinden:
+
+* Was ist die Gesamtmenge, die Sie beide eingekauft haben?
+
+* Was hat Ihr Bekannter gekauft, was Sie auch gekauft haben?
+
+* Was hat Ihr Bekannter gekauft, das Sie nicht gekauft haben?
+
+* Was haben Sie gekauft, das Ihr Bekannter nicht gekauft hat?
+
+
+
+
 
 ### Wortzähler ###
 
