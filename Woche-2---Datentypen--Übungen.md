@@ -42,6 +42,21 @@
     ```
   Machen Sie daraus eine Liste von Integers!
 
+* __split__: Mit der Split-Methode lässt sich ein String in eine Liste von Teilstrings aufteilen. Das Argument der split-Methode bestimmt dabei, an welchen Stellen gesplittet wird. 
+    ```python
+    datum = "2015-07-28"
+    print datum.split("-") # splittet bei jedem Bindestrich
+    text = "Hallo Welt       und der Rest"
+    print text.split() # trennt bei Leerzeichen
+    ```
+
+  Ausgabe:
+     ```
+     ['2015', '07', '28']
+     ['Hallo', 'Welt', 'und', 'der', 'Rest']
+     ```
+     
+
 ### Mengen ###
 
 Sie und ein(e) Bekannte(r) waren shoppen. 
