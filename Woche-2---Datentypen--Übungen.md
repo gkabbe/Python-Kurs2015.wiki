@@ -42,6 +42,10 @@
     ```
   Machen Sie daraus eine Liste von Integers!
 
+* In <https://github.com/gkabbe/Python-Kurs2015/wiki/Woche-2---Datentypen#ein-praktisches-beispiel-1> wurde eine xyz-Datei eingelesen und in eine Atomnamen-Liste und eine Positionsliste gespeichert. Benutzen Sie die beiden Listen um herauszufinden:
+    * Wieviel Wasserstoffatome (Buchstabe H) nicht weiter als 2.0 Angström (Längeneinheit, entspricht 10^-10 m) von einem Sauerstoffatom (O) entfernt sind.
+    * Wieviele Sauerstoffatome in der Nähe jedes Phosphoratoms (P) sitzen 
+
 
 ### Mengen ###
 
