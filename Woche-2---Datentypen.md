@@ -379,6 +379,36 @@ EnnshnngtnTg
 
 Ebenso können wir über die einzelnen Buchstaben eines Strings __iterieren__, und sogar sortieren lassen sich Strings.
 
+## Ein praktisches Beispiel ##
+
+[Hier](https://raw.githubusercontent.com/gkabbe/Python-Kurs2015/master/%C3%9Cbungen/molecule-example.xyz) finden Sie eine sogenannte xyz-Datei, in der die Struktur eines Systems aus Molekülen gespeichert ist. 
+Die Datei hat folgenden Aufbau:
+
+```
+<Anzahl Atome im System>
+<Kommentarzeile>
+<Atomname 1> <x-Position> <y-Position> <z-Position>
+<Atomname 2> <x-Position> <y-Position> <z-Position>
+<Atomname 3> <x-Position> <y-Position> <z-Position>
+...
+```
+
+Unser Ziel ist es nun, eine Liste aller Atomnamen, und eine Liste aller Positionen zu erhalten.
+
+```python
+atom_list = [] # hier werden die Atomnamen gespeichert...
+position_list = [] # und hier ihre Positionen
+with open("molecule-example.xyz", "r") as f:
+    for i, line in enumerate(f):
+        if i >= 2: # wir ignorieren die ersten beiden Zeilen
+            line_split = line.split() # jede Zeile wird gesplittet in eine Liste, die Atomname, x-, y- und z-Position enthält
+            atom_list.append(line_split[0]) # der Name kommt in atom_list
+            position_list.append([float(pos) for pos in line_split[1:]]) # die Liste der Atompositionen enthält noch Strings, und muss daher zu float gecastet werden
+```
+
+
+
+
 # Mengen (Sets) #
 
 Mengenoperationen, wie man sie aus der Mathematik kennt, lassen sich in Python mit dem Datentyp _set_ leicht ausführen.
