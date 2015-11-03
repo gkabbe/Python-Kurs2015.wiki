@@ -3,7 +3,7 @@
 * Schreiben Sie eine Funktion die für zwei gegebene Zahlen die größere zurückgibt
 * Schreiben Sie eine Funktion, die für eine Liste von Zahlen die größte zurückgibt
 
-### Aufgabe 1 - Palindrom ###
+### Aufgabe Palindrom ###
 
 Schreiben Sie eine Funktion _palindrom_, die überprüft, ob ein String ein Palindrom ist (also vorwärts und rückwärts gelesen das gleiche ergibt).
 
@@ -40,7 +40,7 @@ Ausgabe:
 
 * Wie sieht die Funktion aus, die verschlüsselten Text wieder entschlüsselt?
 
-### Aufgabe 2 - Student ###
+### Aufgabe  Student ###
 
 Schreiben Sie eine Klasse Student mit folgenden Eigenschaften:
 
