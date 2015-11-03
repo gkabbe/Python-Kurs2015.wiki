@@ -511,13 +511,14 @@ Ein weiterer nützlicher Datentyp ist das sogenannte assoziative Datenfeld, oder
 
 ## Erstellen eines Dictionaries ##
 
-Auch hier gibt es wieder zwei Wege:
+Auch hier gibt es wieder mehrere Wege:
 
 ```python
 my_dict = dict(a=1, b=2, c=3)
 my_dict_2 = {"a":1, "b":2, "c":3}
+my_dict_3 = dict([("a", 1), ("b", 2), ("c", 3)])
 ```
-In beiden Fällen wird ein Wörterbuch mit den Schlüsselwörtern "a", "b" und "c" und den dazugehörigen Werten 1, 2 und 3 erstellt. 
+In allen Fällen wird ein Wörterbuch mit den Schlüsselwörtern "a", "b" und "c" und den dazugehörigen Werten 1, 2 und 3 erstellt. 
 
 Schreiben wir nun in eckigen Klammern eines der gespeicherten Keywords hinter den Variablennamen, können wir auf den zugehörigen Wert zugreifen.
 
