@@ -7,6 +7,8 @@
 
 Schreiben Sie eine Funktion _palindrom_, die überprüft, ob ein String ein Palindrom ist (also vorwärts und rückwärts gelesen das gleiche ergibt).
 
+Implementieren Sie diese Funktion sowohl iterativ, als auch rekursiv!
+
 ### Aufgabe Cäsar Verschlüsselung ###
 
 Die _Cäsar Verschlüsselung_ ist eine Verschlüsselung, bei der jeder Buchstabe des zu verschlüsselnden Textes mit einem anderen Buchstaben ersetzt wird, dessen Position im Alphabet um _n_ verschoben ist.  
