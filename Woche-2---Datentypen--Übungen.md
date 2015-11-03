@@ -75,6 +75,15 @@ Benutzen Sie Mengenoperationen um herauszufinden:
 * Welche Dinge haben Sie nicht beide gekauft?
 
 
+### Dictionary ###
+
+Gegeben ist ein (zugegebenermaßen sehr knappes) Englisch-Deutsch-Wörterbuch:
+
+```python
+englisch_deutsch_dict = {"hello": "hallo", "world": "welt", "good bye": "auf wiedersehen"}
+```
+
+Machen Sie daraus ein Deutsch-Englisch-Wörterbuch!
 
 
 
