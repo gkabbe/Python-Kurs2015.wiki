@@ -50,6 +50,43 @@ def summe(*args):
     return total
 ```
 
+## Rekursive Funktionen ##
+
+_Falls Sie rekursive Funktionen nicht verstehen, lesen Sie diesen Satz bitte nochmal._
+
+
+Scherz beiseite, rekursive Funktionen sind Funktionen, die ein Problem lösen, indem sie sich selbst nochmal aufrufen.
+
+Das bekannsteste Beispiel ist vermutlich die Fakultätsfunktion:
+Wie die meisten vermutlich noch aus der Schulzeit (oder aus der Mathevorlesung) wissen, ist die Fakultät
+einer natürlichen Zahl n definiert als:
+
+```
+n! = n * (n-1) * (n-2) * ... * 1
+```
+
+Obige Formel können wir aber auch folgendermaßen schreiben:
+
+```
+n! = n * (n-1)!
+```
+
+In dieser Schreibweise sagt uns die Formel also, dass die Fakultät von n einfach n mal die Fakultät der Vorgängerzahl ist.
+
+Hier fehlt allerdings noch eine Kleinigkeit: wir brauchen einen Rekursionsanker, der uns sagt, wann wir aufhören können zu rechnen. In diesem Fall ist dieser Anker die Tatsache, dass 0! = 1.
+
+Als Programm geschrieben, sieht das ganze so aus:
+
+```python
+def fakultaet(n):
+    if n == 0:
+        return 1
+    else:
+        return n * fakultaet(n-1)
+```
+
+
+
 # Klassen und Objekte #
 
 Aus Zeitgründen wird dieses Thema nur kurz angeschnitten werden, auch wenn man eigentlich sehr viel mehr Zeit damit verbringen könnte.
