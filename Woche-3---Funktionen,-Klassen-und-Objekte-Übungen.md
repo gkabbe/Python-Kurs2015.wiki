@@ -9,6 +9,11 @@ Schreiben Sie eine Funktion _palindrom_, die überprüft, ob ein String ein Pali
 
 Implementieren Sie diese Funktion sowohl iterativ, als auch rekursiv!
 
+### Zahlen von 1 bis n ###
+
+Schreiben Sie eine Funktion, die bei Eingabe einer natürlichen Zahl n die Zahlen von 1 bis n ausgibt.
+Jedoch ohne eine Schleife zu benutzen!
+
 ### Aufgabe Cäsar Verschlüsselung ###
 
 Die _Cäsar Verschlüsselung_ ist eine Verschlüsselung, bei der jeder Buchstabe des zu verschlüsselnden Textes mit einem anderen Buchstaben ersetzt wird, dessen Position im Alphabet um _n_ verschoben ist.  
