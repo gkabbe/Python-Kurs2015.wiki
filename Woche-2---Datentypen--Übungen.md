@@ -158,14 +158,14 @@ In einer ewigen while-Schleife (while True) soll nun folgendes geschehen:
 * Bonus: Anstatt das Wort in den Quellcode zu schreiben, lassen Sie es einen Mitspieler am Anfang eingeben. Wenn Sie
   folgendes zu Beginn schreiben:
   
-    ```python
-    from getpass import getpass
-    ```
+  ```python
+  from getpass import getpass
+  ```
   können Sie mittels 
   
-    ```python
-    unbekanntes_wort = getpass("Bitte zu ratendes Wort eingeben\n")
-    ```
+  ```python
+  unbekanntes_wort = getpass("Bitte zu ratendes Wort eingeben\n")
+  ```
   das geheime Wort eingeben lassen, ohne dass es auf dem Bildschirm zu sehen ist.
   
 * Spielen Sie eine Runde Galgenmännchen mit Ihrem Nachbarn  
