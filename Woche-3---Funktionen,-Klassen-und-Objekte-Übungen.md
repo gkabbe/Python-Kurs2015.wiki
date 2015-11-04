@@ -14,6 +14,10 @@ Implementieren Sie diese Funktion sowohl iterativ, als auch rekursiv!
 Schreiben Sie eine Funktion, die bei Eingabe einer natürlichen Zahl n die Zahlen von 1 bis n ausgibt.
 Jedoch ohne eine Schleife zu benutzen!
 
+### Matrix Multiplikation ###
+
+Schreiben Sie eine Funktion mat_mul(matrix_a, matrix_b), die zwei Matrizen als Eingabe nimmt und ihr Produkt ausgibt.
+
 ### Aufgabe Cäsar Verschlüsselung ###
 
 Die _Cäsar Verschlüsselung_ ist eine Verschlüsselung, bei der jeder Buchstabe des zu verschlüsselnden Textes mit einem anderen Buchstaben ersetzt wird, dessen Position im Alphabet um _n_ verschoben ist.  
