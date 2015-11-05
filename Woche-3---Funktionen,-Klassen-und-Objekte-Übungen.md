@@ -1,3 +1,48 @@
+### Sichtbarkeit von Variablen in Funktionen ###
+
+* Was gibt folgender Code aus?
+    
+    ```python
+    x = 1
+    def f():
+        print x    
+    f()
+    ```
+
+* Was passiert jetzt?
+
+    ```python
+    x = 1
+    def f():
+        x = 5
+        print x
+    f()
+    print x
+    ```
+
+* Und hier?
+
+    ```python
+    def f():
+        x = 5
+    f()
+    print x
+    ```
+
+* Verschachtelt:
+
+    ```python
+    x = 1
+    def f_aussen():
+        x = 5
+        def f_innen():
+            print x
+        return f_innen
+    f_innen()
+    ```
+Versuchen Sie, die Resultate der einzelnen Code-Fragmente zu erklären!        
+
+
 ### Aufgabe max ###
 
 * Schreiben Sie eine Funktion die für zwei gegebene Zahlen die größere zurückgibt
