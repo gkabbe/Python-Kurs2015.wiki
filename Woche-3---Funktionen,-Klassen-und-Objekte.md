@@ -13,7 +13,7 @@ In dem oberen Beispiel hat die Funktion einen Rückgabewert. Das muss aber auch 
 
 ```python
 def hello_world():
-    print("Hello World")
+    print "Hello World"
 ```
 
 Man kann den Funktionsargumente Defaultwerte geben, die benutzt werden, falls die Funktion ohne Parameter aufgerufen wird:
@@ -133,11 +133,48 @@ Wir können nun folgendermaßen ein Objekt erstellen:
 
 ```python
 mein_teilchen = Particle(0, 0, 1, 3)  # die Parameter, die wir hier angeben, werden an die __init__ Funktion weitergereicht
-print(mein_teilchen.x, mein_teilchen.y)
+print mein_teilchen.x, mein_teilchen.y
 for i in range(10):
     mein_teilchen.move(0.1) # ruft die move Methode mit delta_t = 0.1 auf
-    print(mein_teilchen.x, mein_teilchen.y)
+    print mein_teilchen.x, mein_teilchen.y
 ```
 
 In der ersten Zeile haben wir nun ein Objekt der Klasse _Particle_ erstellt und es _mein_teilchen_ genannt. Wir können nun auf die Methoden und Objektvariablen unseres Objekts zugreifen, indem wir hinter dem Objektnamen einen Punkt und dann den Objektvariablennamen bzw. Methodennamen schreiben.  
 Es ist so sogar möglich, neue Objektvariablen auf diese Weise hinzuzufügen nachdem das Objekt schon erstellt wurde.
+
+## Funktionen als Objekte ##
+
+Diese Tatsache, mag etwas verwunderlich erscheinen, aber tatsächlich sind in Python auch Funktionen Objekte.
+
+So könnten wir z.B. eine Funktion schreiben, die eine andere Funktion als Argument bekommt, und diese dann aufruft:
+
+```python
+def f(x):
+    return x*x
+
+def werte_funktionen_aus(irgendeine_funktion):
+    for i in range(10):
+        print irgendeine_funktion(i)
+
+werte_funktionen_aus(f)
+```
+
+Dieser Code würde also die Funktion f(x) auswerten an den Stellen 0 bis 9.
+
+Andersherum können wir aber auch Funktionen definieren, die wiederum Funktionen zurückgeben:
+
+```python
+def polynom_creator(degree):
+    def polynom(x):
+        total = 0
+        for i in range(degree, -1, -1):
+            total += x**i
+        return total
+    return polynom
+```
+
+Diese Funktion gibt uns ein Polynom der Form
+```latex
+p(x) = x^n + x^{n-1} + ... + 1
+```
+zurück
