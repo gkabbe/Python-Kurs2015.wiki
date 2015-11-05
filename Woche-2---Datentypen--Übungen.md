@@ -75,6 +75,22 @@ Benutzen Sie Mengenoperationen um herauszufinden:
 * Welche Dinge haben Sie nicht beide gekauft?
 
 
+### Sieb des Eratosthenes
+
+Das Sieb des Eratosthenes ist ein Algorithmus, mit dem man Primzahlen bestimmen kann.
+Er lässt sich in Python gut mit Mengen lösen.
+
+Um die Primzahlen von 2 bis _n_max_ zu bestimmen, tun Sie folgendes:
+* Erstellen Sie eine Menge _numbers_ der Zahlen von 2 bis _n_max_
+
+* Erstellen Sie eine Variable _next_prime_ = 2
+
+* Solange _next_prime_ < _n_max_/2 ist (while-Schleife!), erstellen Sie eine weitere Menge _not_prime_, die alle Vielfachen von _next_prime_ enthält. Ziehen Sie diese von _numbers_ ab. Erhöhen Sie anschließend _next_prime_ um 1
+
+* Wenn die while-Schleife beendet, sollten sich in _numbers_ nur noch die Primzahlen zwischen 2 und _n_max_ befinden
+
+
+
 ### Dictionary ###
 
 Gegeben ist ein (zugegebenermaßen sehr knappes) Englisch-Deutsch-Wörterbuch:
