@@ -177,4 +177,4 @@ Diese Funktion gibt uns ein Polynom der Form
 ```latex
 p(x) = x^n + x^{n-1} + ... + 1
 ```
-zurück
+zurück.
