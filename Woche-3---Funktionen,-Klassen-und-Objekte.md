@@ -22,7 +22,7 @@ Man kann den Funktionsargumente Defaultwerte geben, die benutzt werden, falls di
 def summe(a=0, b=0, c=0):
     return a + b + c
     
-print(summe())
+print summe()
 ```
 
 Ausgabe:
