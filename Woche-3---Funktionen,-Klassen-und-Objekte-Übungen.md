@@ -1,4 +1,4 @@
-### Sichtbarkeit von Variablen in Funktionen ###
+### Sichtbarkeit und Lebensdauer von Variablen in Funktionen ###
 
 * Was gibt folgender Code aus?
     
@@ -40,6 +40,20 @@
         return f_innen
     f_innen()
     ```
+
+* ???
+
+    ```python
+    def f(liste=[]):
+        liste.append(1)
+        print liste
+    f()
+    f()
+    f()
+    f()
+    ```
+        
+
 Versuchen Sie, die Resultate der einzelnen Code-Fragmente zu erklären!        
 
 
