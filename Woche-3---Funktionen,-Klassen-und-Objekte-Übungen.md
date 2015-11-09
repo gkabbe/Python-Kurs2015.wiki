@@ -111,6 +111,7 @@ Ausgabe:
 ### Pascalsches Dreieck ###
 
 ![PascalschesDreieck](https://upload.wikimedia.org/wikipedia/commons/0/0d/PascalTriangleAnimated2.gif)
+
 (Quelle: https://de.wikipedia.org/wiki/Pascalsches_Dreieck)
 
 Das Pascalsche Dreieck ist ein Dreieck aus Zahlen. In jeder Zeile sind die erste und die letzte Zahl jeweils Einsen. Für die weiteren Zahlen gilt folgende rekursive Formel:
