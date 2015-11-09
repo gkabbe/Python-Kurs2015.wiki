@@ -110,6 +110,8 @@ Ausgabe:
 
 ### Pascalsches Dreieck ###
 
+![PascalschesDreieck](https://de.wikipedia.org/wiki/Pascalsches_Dreieck#/media/File:PascalTriangleAnimated2.gif)
+
 ```
               1              
              1 1             
