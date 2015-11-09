@@ -170,7 +170,7 @@ def polynom_creator(degree):
         for i in range(degree, -1, -1):
             total += x**i
         return total
-    return polynom
+    return polynom # hier wird das Funktionsobjekt zurückgegeben
 ```
 
 Diese Funktion gibt uns ein Polynom der Form
@@ -178,3 +178,16 @@ Diese Funktion gibt uns ein Polynom der Form
 p(x) = x^n + x^{n-1} + ... + 1
 ```
 zurück.
+
+```python
+polynom_dritten_grades = polynom_creator(3) # hier erstellen wir die funktion
+print (polynom_dritten_grades(5)) # hier benutzen wir sie
+```
+
+Ausgabe:
+
+```
+156
+```
+
+
