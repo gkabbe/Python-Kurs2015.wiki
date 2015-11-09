@@ -180,13 +180,16 @@ p(x) = x^n + x^{n-1} + ... + 1
 zurück.
 
 ```python
-polynom_dritten_grades = polynom_creator(3) # hier erstellen wir die funktion
-print (polynom_dritten_grades(5)) # hier benutzen wir sie
+polynom_dritten_grades = polynom_creator(2) # hier erstellen wir ein Polynom zweiten Grades
+polynom_zweiten_grades = polynom_creator(3) # und hier eins dritten Grades
+print polynom_zweiten_grades(5)
+print polynom_dritten_grades(5)
 ```
 
 Ausgabe:
 
 ```
+31
 156
 ```
 
