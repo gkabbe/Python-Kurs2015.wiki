@@ -110,20 +110,8 @@ Ausgabe:
 
 ### Pascalsches Dreieck ###
 
-![PascalschesDreieck](https://de.wikipedia.org/wiki/Pascalsches_Dreieck#/media/File:PascalTriangleAnimated2.gif)
-
-```
-              1              
-             1 1             
-            1 2 1            
-           1 3 3 1           
-          1 4 6 4 1          
-        1 5 10 10 5 1        
-      1 6 15 20 15 6 1      
-     1 7 21 35 35 21 7 1     
-   1 8 28 56 70 56 28 8 1   
- 1 9 36 84 126 126 84 36 9 1 
-```
+![PascalschesDreieck](https://upload.wikimedia.org/wikipedia/commons/0/0d/PascalTriangleAnimated2.gif)
+(Quelle: https://de.wikipedia.org/wiki/Pascalsches_Dreieck)
 
 Das Pascalsche Dreieck ist ein Dreieck aus Zahlen. In jeder Zeile sind die erste und die letzte Zahl jeweils Einsen. Für die weiteren Zahlen gilt folgende rekursive Formel:
 z(zeile, i) = z(zeile-1, i-1) + z(zeile-1, i).
