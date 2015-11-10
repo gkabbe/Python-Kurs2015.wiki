@@ -48,6 +48,18 @@ def summe(*args):
     for value in args:
         total += value
     return total
+
+
+print summe(1)
+print summe(1, 2, 3)
+print summe(1, 2, 3, 4, 5, 6, 7, 8, 9, 10)
+```
+
+Ausgabe:
+```
+1
+6
+55
 ```
 
 ## Rekursive Funktionen ##
