@@ -35,11 +35,11 @@ Ausgabe:
 Es ginge aber z.B. auch:
 
 ```python
-summe(1, 2) # a und b werden auf 1 und 2 gesetzt, c bleibt 0
+summe(1, 2) # a und b werden auf 1 und 2 gesetzt, c hat den Defaultwert 0
 
-summe(a=100) # a wird auf 100 gesetzt
+summe(a=100) # a wird auf 100 gesetzt, b und c haben den Defaultwert 0
 
-summe(3, c=99.912) # a wird auf 3 und c auf 99.912 gesetzt
+summe(3, c=99.912) # a wird auf 3 und c auf 99.912 gesetzt, b hat den Defaultwert 0
 ```
 
 Darüberhinaus ist es möglich, eine Funktion zu schreiben, die beliebig viele Argumente akzeptiert:
@@ -63,6 +63,8 @@ Ausgabe:
 6
 55
 ```
+Alle Argumente, die _summe_ übergeben werden, werden in einem Tupel namens _args_ gespeichert.
+Über diesen können wir dann iterieren.
 
 ## Rekursive Funktionen ##
 
