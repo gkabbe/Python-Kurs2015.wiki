@@ -68,6 +68,10 @@ Schreiben Sie eine Funktion _palindrom_, die überprüft, ob ein String ein Pali
 
 Implementieren Sie diese Funktion sowohl iterativ, als auch rekursiv!
 
+### file_reader ###
+
+Schreiben Sie eine Funktion _file_reader_, die einen Dateinamen als Argument erwartet und eine Liste mit den Zeilen der ausgelesenen Datei zurückgibt
+
 ### Zahlen von 1 bis n ###
 
 Schreiben Sie eine Funktion, die bei Eingabe einer natürlichen Zahl n die Zahlen von 1 bis n ausgibt.
