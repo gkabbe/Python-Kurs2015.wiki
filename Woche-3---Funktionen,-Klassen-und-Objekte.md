@@ -1,5 +1,7 @@
 # Funktionen #
 
+Funktionen sind ein wichtiger Baustein eines Computerprogramms. Sie erlauben eine bessere Gliederung des Codes und erleichtern die Wiederverwendung von Code-Stücken.
+
 ## Grundlagen ##
 
 Um eine Funktion zu erstellen wird das _def_ keyword benötigt, anschließend kommt der Funktionsname, und dahinter eine Klammer, in die die Funktionsargumente geschrieben werden (falls die Funktion welche benötigt).
