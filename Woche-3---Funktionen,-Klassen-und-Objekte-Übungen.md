@@ -123,6 +123,8 @@ Ausgabe:
     ```python
     alphabet = 'abcdefghijklmnopqrstuvwxyz'
     ```
+    
+    Erstellen Sie nun daraus einen String alphabet_verschoben (Slicing hilft!), der mit dem 13. Buchstaben beginnt.
 
 * Wie sieht die Funktion aus, die verschlüsselten Text wieder entschlüsselt?
 
