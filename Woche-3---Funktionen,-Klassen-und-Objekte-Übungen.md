@@ -85,6 +85,16 @@ Jedoch ohne eine Schleife zu benutzen!
 
 Schreiben Sie eine Funktion mat_mul(matrix_a, matrix_b), die zwei Matrizen als Eingabe nimmt und ihr Produkt ausgibt.
 
+Hinweis:
+
+Eine Matrix können Sie als Liste von Listen speichern:
+
+```python
+mat = [[1, 0, 0],
+       [0, 1, 0],
+       [0, 0, 1]]
+```
+
 ### Aufgabe Cäsar Verschlüsselung ###
 
 Die _Cäsar Verschlüsselung_ ist eine Verschlüsselung, bei der jeder Buchstabe des zu verschlüsselnden Textes mit einem anderen Buchstaben ersetzt wird, dessen Position im Alphabet um _n_ verschoben ist.  
