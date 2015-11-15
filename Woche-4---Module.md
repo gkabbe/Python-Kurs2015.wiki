@@ -2,6 +2,36 @@
 
 Nachdem wir in der letzten Woche gelernt haben, wie man den selbstgeschriebenen Code besser organisieren kann durch Einsatz von Funktionen und Klassen, wird heute gezeigt, wie man nun Dateien mit Code als sogenannte Module speichern kann.
 
+
+## Importieren aus anderer Python-Datei ##
+
+Um aus einer weiteren Pythondatei Klassen, Funktionen, oder Variablen zu laden benutzt man 
+
+```python
+import <Dateiname ohne .py>.<Klassen/Funktions/Variablenname>
+```
+
+Wichtig: damit das funktioniert, muss der Python-Interpreter im selben Ordner gestartet worden sein wie die Datei aus der importiert wurde!
+
+
+## Importieren aus Ordnerstruktur ##
+
+Um aus einer komplexeren Ordnerstruktur importieren zu können, geht man wie folgt vor:
+
+```python
+import <Ordner>.<Unterordner>.<Unterunterordner>.<...>.<Dateiname>.<Klassen/Funktions/Variablennamen>
+```
+
+## from ... import ... ##
+
+Möchten wir etwas direkt in den aktuellen Namespace importieren, benutzen wir _from ... import_ 
+
+
+## import ... as ... ##
+
+Mittels _import ... as ..._ können wir dem importierten Modul einen anderen (oft gekürzten) Namen geben.
+
+
 ## Beispiel ##
 
 Die aus der letzten Woche bekannten Funktionen _write_file_ und _read_file_ haben wir in einer Datei _input_output_file.py_ gespeichert, und sind so von ihnen überzeugt, dass wir sie in Zukunft öfters benutzen möchten.
@@ -21,10 +51,49 @@ data = input_output_file.read_file("dateiname")
 Wem es zu lästig ist, bei jedem Funktionsaufruf den Modulnamen zu schreiben, kann am Anfang folgendes tun:
 
 ```python
-from input_output_file import read_file
+from input_output_file import read_file, write_file # , ...
 
 data = read_file("dateiname")
 ```
 
-Auf diese Weise wird aber auch nur die Funktion _read_file_ importiert. Wir können sie dann aber benutzen, ohne _input_output_file._ voranzustellen.
+Auf diese Weise werden aber auch nur die Funktionen importiert, die wir explizit nach import auflisten. Wir können sie dann aber benutzen, ohne _input_output_file._ voranzustellen.
+
+
+Es geht aber noch eine Stufe höher:
+Angenommen, wir haben nicht nur eine Datei für Input und Output, sondern noch eine weitere (z.B. für das Einlesen von komprimierten Daten wie Zip-Files zuständig sein). In diesem Fall bietet es sich an einen eigenen Ordner _input_output_ anzulegen, und in diesen die beiden Python-Dateien zu legen.
+
+Ganz ähnlich wie zuvor wollen wir nun die Funktionen read_file und write_file importieren.
+Um das tun zu können, müssen wir es Python jedoch möglich machen, den Ordner _input_output_ als Modul zu erkennen.
+Das tun wir, indem wir eine leere Datei mit dem Namen *__init__.py* im Ordner _input_output_ anlegen. 
+
+Danach können wir, wenn wir uns außerhalb des Ordners befinden, per
+
+```python
+from input_output.input_output_file import read_file, write_file
+```
+
+die Funktionen _read_file_ und _write_file_ wieder importieren.
+
+Alternativ:
+
+```python
+import input_output.input_output_file
+```
+
+Oft ist es ratsam, die Funktionen/Klassen/Variablen nicht direkt in den globalen Namespace zu laden, da es dann zu Konflikten mit schon bestehenden Namen kommen kann.
+
+Um in diesem Fall zu viel Schreibarbeit aufgrund langer Modulnamen zu vermeiden, lässt sich folgender Trick anwenden:
+
+```python
+import input_output.input_output_file as iof # 'as' keyword gefolgt von Aliasnamen
+```
+
+Im weiteren Verlauf lässt sich dann per 
+
+```
+iof.read_file("bla")
+```
+
+auf die Funktionen zugreifen.
+
 
