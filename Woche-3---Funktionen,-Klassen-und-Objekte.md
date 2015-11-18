@@ -209,4 +209,8 @@ Ausgabe:
 156
 ```
 
+### Grundlegende Verständnisfragen: ###
+
+* Was gibt die Funktion _polynom_creator_ zurück?
+* Was gibt die Funktion _polynom_ zurück?
 
