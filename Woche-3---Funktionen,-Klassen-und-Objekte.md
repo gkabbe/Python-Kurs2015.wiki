@@ -214,3 +214,40 @@ Ausgabe:
 * Was gibt die Funktion _polynom_creator_ zurück?
 * Was gibt die Funktion _polynom_ zurück?
 
+## Funktions-Wrapper ##
+
+Dass wir Funktionen wie Objekte anderen Funktionen übergeben dürfen, eröffnet uns nun ganz neue Möglichkeiten.
+So können wir nun eine Funktion schreiben, die eine andere Funktion als Argument nimmt und daraus eine neue Funktion macht!
+
+Beispiel:
+
+```python
+def wrapper(f):
+    def f_enhanced():
+        print "Am Anfang..."
+        f()
+        print "und am Ende passiert was neues!"
+    return f_enhanced
+
+def f():
+    print "Hallo Welt"
+
+f()
+f_neu = wrapper(f)
+f_neu()
+```
+
+Die Funktion _wrapper_ nimmt also eine Funktion, und macht daraus eine neue Funktion mit erweiterter Funktionalität. Natürlich hätten wir im obigen Beispiel auch einfach die Funktion _f_ umschreiben können, allerdings wird das spätestens dann anstrengend, wenn wir das für mehrere Funktionen machen wollen.
+
+Ein weiteres Beispiel wäre z.B. ein wrapper, der Funktionen dahingehend erweitert, dass sie ihre Argumente auf bestimmte Kriterien prüfen:
+
+```python
+def check_args_larger_zero(f):
+    def f_enhanced(*args):
+        for arg in args:
+            if arg < 0:
+                raise ValueError # wenn ein Argument kleiner 0 ist, wird ein Error ausgelöst (wird später noch besprochen)
+        return f(*args)
+    return f_enhanced
+```
+
