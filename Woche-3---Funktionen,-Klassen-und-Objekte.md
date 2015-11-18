@@ -276,3 +276,6 @@ def fak(n):
         return n * fak(n-1)
 ```
 
+Die Funktion _fak_ hat dann automatisch die erweiterte Funktionalität.
+
+
