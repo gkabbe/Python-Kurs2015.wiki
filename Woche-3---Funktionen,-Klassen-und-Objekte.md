@@ -264,3 +264,15 @@ fak(3) # ok
 fak(0) # ok 
 fak(-1) # ValueError!
 ```
+
+Alternativ können wir anstelle von 'fak = check_args_nonnegative(fak)' auch einen sogenannten Decorator verwenden. Diesen müssen wir direkt über die Funktionsdefinition schreiben:
+
+```python
+@check_args_nonnegative
+def fak(n):
+    if n == 0:
+        return 1
+    else:
+        return n * fak(n-1)
+```
+
