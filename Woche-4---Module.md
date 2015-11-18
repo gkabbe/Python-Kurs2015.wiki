@@ -117,6 +117,12 @@ cd ~
 echo 'export PYTHONPATH="/Pfad/zu/meinem/Modul:$PYTHONPATH"' >> .bashrc
 ```
 
+Windows-User können folgendes ausprobieren:
+
+In die Datei autoexec.bat wird folgende Zeile geschrieben:
+
+set PYTHONPATH=%PYTHONPATH%;C:\Pfad/zu/meinem/Modul
+
 
 
 
