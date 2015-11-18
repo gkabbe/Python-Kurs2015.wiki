@@ -98,4 +98,27 @@ iof.read_file("bla")
 
 auf die Funktionen zugreifen.
 
+## Selbstgeschrieben Module für den Python-Interpreter sichtbar machen ##
+
+Haben wir nun ein selbsterstelltes Modul irgendwo auf unserer Festplatte liegen, müssen wir nun Python noch sagen, wo es sich befindet. Das machen wir, indem wir den Speicherort zum _Pythonpath_ hinzufügen.
+
+Die einfachste Variante ist vermutlich, den Pythonpfad direkt im Code zu setzen:
+
+```python
+import sys
+sys.path.append("/Pfad/zum/Ordner/in/dem/das/Modul/liegt")
+import mein_modul # ersetze mein_modul durch gewünschten Modulnamen
+```
+
+Möchte man den Pfad dauerhaft hinzufügen, tun Linux-User folgendes im Terminal:
+
+```bash
+cd ~
+echo 'export PYTHONPATH="/Pfad/zu/meinem/Modul:$PYTHONPATH"' >> .bashrc
+```
+
+
+
+
+
 
