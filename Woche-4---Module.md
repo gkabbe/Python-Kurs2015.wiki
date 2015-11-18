@@ -34,7 +34,7 @@ Mittels _import ... as ..._ können wir dem importierten Modul einen anderen (of
 
 ## Beispiel ##
 
-Die aus der letzten Woche bekannten Funktionen _write_file_ und _read_file_ haben wir in einer Datei _input_output_file.py_ gespeichert, und sind so von ihnen überzeugt, dass wir sie in Zukunft öfters benutzen möchten.
+Die aus einer Übung bekannten Funktionen _write_file_ und _read_file_ haben wir in einer Datei _input_output_file.py_ gespeichert, und sind so von ihnen überzeugt, dass wir sie in Zukunft öfters benutzen möchten.
 
 Sind wir im selben Ordner wie die Datei, ist es ganz einfach, von einer anderen Python-Datei aus auf den schon vorhandenen Code zuzugreifen: wir schreiben einfach
 
