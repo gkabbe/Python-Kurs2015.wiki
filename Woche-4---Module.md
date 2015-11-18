@@ -125,7 +125,9 @@ In die Datei autoexec.bat wird folgende Zeile geschrieben:
 set PYTHONPATH=%PYTHONPATH%;C:\Pfad/zu/meinem/Modul
 ```
 
+## Die Python Standard Library ##
 
+Netterweise kommt Python schon mit einer Menge [eigener Module](https://docs.python.org/2/library/index.html) daher. 
 
 
 
