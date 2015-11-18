@@ -242,12 +242,25 @@ Die Funktion _wrapper_ nimmt also eine Funktion, und macht daraus eine neue Funk
 Ein weiteres Beispiel wäre z.B. ein wrapper, der Funktionen dahingehend erweitert, dass sie ihre Argumente auf bestimmte Kriterien prüfen:
 
 ```python
-def check_args_larger_zero(f):
+def check_args_nonnegative(f):
     def f_enhanced(*args):
         for arg in args:
             if arg < 0:
-                raise ValueError # wenn ein Argument kleiner 0 ist, wird ein Error ausgelöst (wird später noch besprochen)
+                raise ValueError("Bitte nur Argumente größer Null eingeben!") 
         return f(*args)
     return f_enhanced
 ```
 
+Zu diesem Beispiel sind noch ein paar Worte zu sagen: wir sehen zum einen, dass f_enhanced mit *args als Argument definiert wurde. D.h. sie nimmt beliebig viele Argumente. Das ist notwendig, da f_enhanced ja mit vielen verschiedenen Funktionen soll, die unterschiedlich viele Funktionsargumente erwarten.
+
+Bevor nun die ursprüngliche Funktion _f_ aufgerufen wird, wird zuerst geprüft, ob eines der gegebenen Argumente kleiner Null ist. In diesem Fall wird ein Fehler ausgelöst und die Funktion beendet sich.
+
+Diesen 'Wrapper' können wir jetzt beispielsweise auf unsere Fakultätsfunktion anwenden:
+
+```python
+fak = check_args_nonnegative(fak) # wir speichern die neue Funktion wieder unter dem selben Namen
+fak(5) # ok
+fak(3) # ok
+fak(0) # ok 
+fak(-1) # ValueError!
+```
