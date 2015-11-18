@@ -64,7 +64,9 @@ Angenommen, wir haben nicht nur eine Datei für Input und Output, sondern noch e
 
 Ganz ähnlich wie zuvor wollen wir nun die Funktionen read_file und write_file importieren.
 Um das tun zu können, müssen wir es Python jedoch möglich machen, den Ordner _input_output_ als Modul zu erkennen.
-Das tun wir, indem wir eine leere Datei mit dem Namen *__init__.py* im Ordner _input_output_ anlegen. 
+Das tun wir, indem wir eine leere Datei mit dem Namen *\_\_init\_\_.py* im Ordner _input_output_ anlegen. 
+Wir können unseren Code in beliebig tief geschachtelten Ordnerstrukturen vergraben, solange wir nur daran denken, in jedem Ordner eine *\_\_init\_\_.py* Datei anzulegen.
+
 
 Danach können wir, wenn wir uns außerhalb des Ordners befinden, per
 
