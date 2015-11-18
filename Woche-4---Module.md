@@ -121,8 +121,9 @@ Windows-User können folgendes ausprobieren:
 
 In die Datei autoexec.bat wird folgende Zeile geschrieben:
 
+```
 set PYTHONPATH=%PYTHONPATH%;C:\Pfad/zu/meinem/Modul
-
+```
 
 
 
