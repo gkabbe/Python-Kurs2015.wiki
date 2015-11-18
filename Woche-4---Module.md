@@ -127,7 +127,9 @@ set PYTHONPATH=%PYTHONPATH%;C:\Pfad/zu/meinem/Modul
 
 ## Die Python Standard Library ##
 
-Netterweise kommt Python schon mit einer Menge [eigener Module](https://docs.python.org/2/library/index.html) daher. 
+Netterweise kommt Python schon mit einer Menge [eigener Module](https://docs.python.org/2/library/index.html) daher. Die wichtigsten werden hier kurz vorgestellt:
+
+### 
 
 
 
