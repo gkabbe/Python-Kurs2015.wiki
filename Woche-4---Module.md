@@ -170,7 +170,7 @@ Hilfreich sind vor allem
 * __sys.exit()__: Diese Funktion beendet das Skript sofort. 
 
 
-### collections ###
+### [collections](https://docs.python.org/2/library/collections.html) ###
 
 In diesem Modul sind diverse nützliche Container-Datentypen, die teilweise Erweiterungen der Standard-Container dict, list und tuple sind.
 
@@ -184,4 +184,39 @@ In diesem Modul sind diverse nützliche Container-Datentypen, die teilweise Erwe
   print c.most_common(10) # gibt die 10 häufigsten Wörter in text aus
   ```
 
+* __deque__: Eine Art Liste, bei der sich effizient an beiden Enden Elemente hinzufügen oder entfernen lassen.
+
+* __defaultdict__: Ähnlich wie dict, aber legt für einen Key, der bisher nicht gespeichert war, automatisch einen entsprechenden Default-Value an.
+
+  Beispiel:
+  ```python
+  from collections import defaultdict
+
+
+  int_dict = defaultdict(int)
+  print int_dict["blub"] # gibt den Defaultwert 0 aus
+
+  list_dict = defaultdict(list):
+  print list_dict["irgendwas"] # gibt eine leere Liste aus
+  ```
+
+* __OrderedDict__: Ein Dictionary, das sich die Reihenfolge der eingefügten Elemente merkt
+
+### types ###
+
+Hilfreiches Modul, falls man doch mal gezwungen ist, Datentypen zu prüfen.
+
+Beispiel:
+
+```python
+import types
+
+x = 3
+y = 1.23
+z = True
+
+print type(x) is types.IntType # True
+print type(y) is types.FloatType 
+print type(z) is types.BooleanType
+```
 
