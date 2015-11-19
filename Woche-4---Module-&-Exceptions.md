@@ -1,13 +1,3 @@
-# Einstiegs-Quiz #
-
-Was gibt folgender Code aus? 
-Warum?
-
-```python
-def 
-
-
-
 # Module #
 
 Nachdem wir in der letzten Woche gelernt haben, wie man den selbstgeschriebenen Code besser organisieren kann durch Einsatz von Funktionen und Klassen, wird heute gezeigt, wie man nun Dateien mit Code als sogenannte Module speichern kann.
