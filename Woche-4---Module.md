@@ -129,7 +129,37 @@ set PYTHONPATH=%PYTHONPATH%;C:\Pfad/zu/meinem/Modul
 
 Netterweise kommt Python schon mit einer Menge [eigener Module](https://docs.python.org/2/library/index.html) daher. Die wichtigsten werden hier kurz vorgestellt:
 
-### 
+### sys ###
+
+Das Modul [sys](https://docs.python.org/2/library/sys.html) enthält vor allem Variablen, die vom Python-Interpreter benutzt werden oder mit ihm interagieren.
+
+Hilfreich sind vor allem
+
+* __sys.argv__: Diese Variable speichert die Kommandozeilenargumente, mit denen ein Programm aufgerufen wurde. 
+
+  Folgendes Programm sei unter dem Namen main.py gespeichert:
+  
+  ```python
+  import sys
+ 
+  print "ich wurde aufgerufen mit:", sys.argv
+  ````
+
+  Starten wir dieses Skript folgendermaßen:
+
+  ```bash
+  python main.py hier ganz viele kommandozeilen argumente 1 2 3 4 5
+  ```
+
+  so ist die Ausgabe:
+
+  ```
+  ich wurde aufgerufen mit: ['test.py', 'hier', 'ganz', 'viele', 'kommandozeilen', 'argumente', '1', '2', '3', '4', '5']
+  ```
+
+  Alle Argumente werden also als Strings in einer Liste gespeichert.
+
+
 
 
 
