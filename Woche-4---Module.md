@@ -169,7 +169,7 @@ Hilfreich sind vor allem
 
 * __sys.exit()__: Diese Funktion beendet das Skript sofort. 
 
-### pickle ###
+### [pickle](https://docs.python.org/2/library/pickle.html) ###
 
 Erlaubt es, Python-Objekte zu serialisieren, d.h. sie als Datei zu speichern.
 
