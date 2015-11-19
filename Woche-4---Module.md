@@ -169,6 +169,35 @@ Hilfreich sind vor allem
 
 * __sys.exit()__: Diese Funktion beendet das Skript sofort. 
 
+### pickle ###
+
+Erlaubt es, Python-Objekte zu serialisieren, d.h. sie als Datei zu speichern.
+
+Beispiel:
+
+```python
+import pickle
+
+class MeineKlasse:
+    def __init__(self):
+        self.x = 1
+        self.y = 2
+
+mk = MeineKlasse()
+
+with open("meine_klasse.pickle", "w") as f:
+    pickle.dump(mk, f)
+```
+
+Das gespeicherte Objekt kann anschließend folgendermaßen geladen werden:
+
+```python
+with open("meine_klasse.pickle", "r") as f:
+    pickle.load(f)
+```
+  
+
+
 
 ### [collections](https://docs.python.org/2/library/collections.html) ###
 
@@ -252,4 +281,8 @@ random() # erzeugt eine gleichverteilte Pseudozufallszahl zwischen 0 und 1 (ohne
 uniform(3.4, 7.8) # erzeugt eine gleichverteilte Pseudozufallszahl (float) zwischen den gegebenen Grenzen
 
 def wuerfel():
-    return randint(0, 6) # erzeugt zufällig (und gleichverteilt) einen Integer zwischen 0 und 6 (einschließlich 6)
+    return randint(1, 6) # erzeugt zufällig (und gleichverteilt) einen Integer zwischen 1 und 6 (einschließlich 6)
+
+l = [1, 2, 3, 4, 5]
+shuffle(l) # vertauscht die Elemente von l zufällig
+choice(l) # zieht zufällig ein Element aus l
