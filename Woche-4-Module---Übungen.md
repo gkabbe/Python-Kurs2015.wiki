@@ -20,4 +20,4 @@ Wenn Sie beim ersten Mal 6 richtige haben (und der Dozent überprüfen konnte, d
 
 ## Type Checking ##
 
-* Benutzen Sie das types-Modul, und schreiben Sie einen Decorator check_if_number, der prüft, ob alle Argumente einer Funktion vom Typ Integer oder Float sind
+* Benutzen Sie das types-Modul, und schreiben Sie einen Decorator check_if_number, der prüft, ob alle Argumente einer Funktion vom Typ Integer oder Float sind. Falls nicht, soll ein ValueError auftreten
