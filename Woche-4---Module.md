@@ -127,7 +127,7 @@ set PYTHONPATH=%PYTHONPATH%;C:\Pfad/zu/meinem/Modul
 
 ## Die Python Standard Library ##
 
-Netterweise kommt Python schon mit einer Menge [eigener Module](https://docs.python.org/2/library/index.html) daher. Die wichtigsten werden hier kurz vorgestellt:
+Netterweise kommt Python schon mit einer Menge [eigener Module](https://docs.python.org/2/library/index.html) daher. Die wichtigsten (persönliche Meinung des Dozenten) werden hier kurz vorgestellt:
 
 ### sys ###
 
@@ -170,8 +170,18 @@ Hilfreich sind vor allem
 * __sys.exit()__: Diese Funktion beendet das Skript sofort. 
 
 
+### collections ###
+
+In diesem Modul sind diverse nützliche Container-Datentypen, die teilweise Erweiterungen der Standard-Container dict, list und tuple sind.
+
+* __Counter__: Damit lassen sich Elemente sehr einfach zählen. Beispiel mit dem Text aus der Übung _word_counter_:
+
+  ```python
+  from collections import Counter
 
 
-
+  c = Counter(text.split()) 
+  print c.most_common(10) # gibt die 10 häufigsten Wörter in text aus
+  ```
 
 
