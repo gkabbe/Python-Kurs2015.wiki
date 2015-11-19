@@ -202,7 +202,7 @@ In diesem Modul sind diverse nützliche Container-Datentypen, die teilweise Erwe
 
 * __OrderedDict__: Ein Dictionary, das sich die Reihenfolge der eingefügten Elemente merkt
 
-### types ###
+### [types](https://docs.python.org/2/library/types.html) ###
 
 Hilfreiches Modul, falls man doch mal gezwungen ist, Datentypen zu prüfen.
 
