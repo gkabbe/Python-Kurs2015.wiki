@@ -304,6 +304,45 @@ time.sleep(5) # Das Programm stoppt für 5 Sekunden
 Für Datumsberechnungen ist darüberhinaus das Modul [datetime](https://docs.python.org/2/library/datetime.html) hilfreich.
 
 
+### [argparse](https://docs.python.org/2/library/argparse.html) ###
+
+Möchte man ein Programm mit mehreren Parametern von der Kommandozeile aufrufen, wird es recht bald komplex, die Eingaben des Users auf Korrektheit zu prüfen und richtig zu parsen.
+
+Hier hilft das Modul argparse.
+
+Beispiel:
+
+```python
+import argparse
+
+parser = argparse.ArgumentParser()
+parser.add_argument("argument") # hier wird festgelegt, dass es genau ein notwendiges Argument gibt
+args = parser.parse_args()
+```
+
+Im obigen Beispiel haben wir festgelegt, dass das Programm mit genau einem Parameter aufgerufen werden muss. Nicht mer und nicht weniger ist möglich.
+
+Manchmal ist es aber auch hilfreich, optionale Parameter festzulegen. Das geht so:
+
+```python
+import argparse
+
+parser = argparse.ArgumentParser()
+parser.add_argument("--argument") # hier wird festgelegt, dass es genau ein notwendiges Argument gibt
+args = parser.parse_args()
+
+if args.argument:
+    print args.argument
+else:
+    print "Kein Argument angegeben"
+```
+
+Dieses Mal können wir das Programm entweder ohne jeglichen Parameter aufrufen, oder wir rufen es folgendermaßen auf (unter der Annahme, dass die Datei main.py heißt):
+
+```bash
+python main.py --argument irgendwas
+```
+
 ## Weitere Module installieren ##
 
 Es gibt noch unzählige weitere Module für Python, die sich leicht nachinstallieren lassen. 
