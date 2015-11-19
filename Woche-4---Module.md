@@ -268,7 +268,7 @@ log(1)
 ```
 
 
-### random ###
+### [random](https://docs.python.org/2/library/random.html) ###
 
 Modul zur Erzeugung von Zufallszahlen
 
@@ -288,7 +288,7 @@ shuffle(l) # vertauscht die Elemente von l zufällig
 choice(l) # zieht zufällig ein Element aus l
 ```
 
-### time ###
+### [time](https://docs.python.org/2/library/time.html) ###
 
 Dieses Modul beinhaltet diverse Funktionen, die für Zeitmessungen benutzt werden können. 
 
