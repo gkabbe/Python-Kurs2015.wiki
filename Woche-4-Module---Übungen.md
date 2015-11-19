@@ -12,7 +12,7 @@
 
 * Spielen Sie Lotto! (aber nur am Computer...) Schreiben Sie ein Programm, das 6 Kugeln aus 49 zieht. 
 
-Wenn Sie beim ersten Mal 6 richtige haben, dürfen Sie hier aufhören. Andernfalls bearbeiten Sie auch noch folgende Aufgaben:
+Wenn Sie beim ersten Mal 6 richtige haben (und der Dozent überprüfen konnte, dass ihr Code korrekt ist..), dürfen Sie hier aufhören. Andernfalls bearbeiten Sie auch noch folgende Aufgaben:
 
 * Schreiben Sie das Programm, das eine Million mal Lotto spielt.
 
