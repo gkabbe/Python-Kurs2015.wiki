@@ -224,3 +224,10 @@ print type(z) is types.BooleanType
 print type(f) is types.FunctionType
 ```
 
+### [math](https://docs.python.org/2/library/math.html) ###
+
+Dieses Modul enthält die wichtigsten mathematischen Operationen
+Für Berechnungen komplexer Zahlen, benutze man [cmath](https://docs.python.org/2/library/cmath.html)
+
+
+###  ###
