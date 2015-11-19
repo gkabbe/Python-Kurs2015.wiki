@@ -286,3 +286,18 @@ def wuerfel():
 l = [1, 2, 3, 4, 5]
 shuffle(l) # vertauscht die Elemente von l zufällig
 choice(l) # zieht zufällig ein Element aus l
+
+
+### time ###
+
+Dieses Modul beinhaltet diverse Funktionen, die für Zeitmessungen benutzt werden können. 
+
+Beispiel:
+
+```python
+import time
+
+print time.time() # Gibt die Sekunden an, die seit dem 1. Januar 1970 vergangen sind
+time.sleep(5) # Das Programm stoppt für 5 Sekunden
+```
+
