@@ -239,4 +239,15 @@ log(1)
 ```
 
 
-###  ###
+### random ###
+
+Modul zur Erzeugung von Zufallszahlen
+
+Die wichtigsten Funktionen im Überblick:
+
+```python
+from random import random, uniform, randint, shuffle, choice
+
+random() # erzeugt eine gleichverteilte Zufallszahl zwischen 0 und 1 (ohne die 1).
+uniform(3.4, 7.8) # erzeugt eine gleichverteilte Zufallszahl (float) zwischen den gegebenen Grenzen
+randint(0, 6) # erzeugt zufällig einen Integer zwischen 0 und 6 (einschließlich 6)
