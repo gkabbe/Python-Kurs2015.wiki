@@ -14,6 +14,10 @@
 
 Wenn Sie beim ersten Mal 6 richtige haben (und der Dozent überprüfen konnte, dass ihr Code korrekt ist..), dürfen Sie hier aufhören. Andernfalls bearbeiten Sie auch noch folgende Aufgaben:
 
-* Schreiben Sie das Programm, das eine Million mal Lotto spielt.
+* Schreiben Sie ein Programm, das eine Million mal Lotto spielt.
 
-* Speichern Sie in einem Histogramm, wie oft das Programm null richtige, einen richtigen, ..., sechs richtige zieht
+* Speichern Sie in einem Histogramm, wie oft das Programm null richtige, einen richtigen, ..., sechs richtige zieht. Benutzen Sie dafür die Klasse Counter aus dem Modul collections
+
+## Type Checking ##
+
+* Benutzen Sie das types-Modul, und schreiben Sie einen Decorator check_if_number, der prüft, ob alle Argumente einer Funktion vom Typ Integer oder Float sind
