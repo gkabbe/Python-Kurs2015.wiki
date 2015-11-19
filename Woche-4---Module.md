@@ -301,3 +301,4 @@ print time.time() # Gibt die Sekunden an, die seit dem 1. Januar 1970 vergangen 
 time.sleep(5) # Das Programm stoppt für 5 Sekunden
 ```
 
+Für Datumsberechnungen ist darüberhinaus das Modul [datetime](https://docs.python.org/2/library/datetime.html) hilfreich.
