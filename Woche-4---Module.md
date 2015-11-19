@@ -215,8 +215,12 @@ x = 3
 y = 1.23
 z = True
 
+def f():
+    print "hello world"
+
 print type(x) is types.IntType # True
 print type(y) is types.FloatType 
 print type(z) is types.BooleanType
+print type(f) is types.FunctionType
 ```
 
