@@ -343,6 +343,31 @@ Dieses Mal können wir das Programm entweder ohne jeglichen Parameter aufrufen, 
 python main.py --argument irgendwas
 ```
 
+### [pdb](https://docs.python.org/2/library/pdb.html) ###
+
+pdb ist der Python Debugger. Er ist ein sehr hilfreiches Tool, um Fehler im eigenen Python-Code zu finden.
+
+Typischerweise ruft man den Debugger auf, indem man an der Stelle seines Codes, an der man etwas inspizieren will, folgende Zeile schreibt:
+
+```python
+pdb.set_trace()
+```
+An dieser Stelle hält der Debugger das Programm an und wechselt in den interaktiven Modus, in dem man sich die Werte aller Variablen anschauen kann, aber auch neue Variablen definieren oder Funktionen ausführen kann.
+
+Mit folgenden Befehlen kann man weiter durch den Code navigieren:
+
+* _next_ führt die nächste Zeile des Programms aus und pausiert dann wieder. Enthält die nächste Zeile einen Funktionsaufruf, wird die komplette Funktion ausgeführt, ohne dass in ihr gestoppt wird
+
+* _step_ ist wie _next, "betritt" aber auch Funktionen wenn sie aufgerufen werden
+
+* Befindet man sich in einer Funktion, sorgt _return_ dafür, dass das Programm erst wieder angehalten wird, wenn das return statement der Funktion erreicht wird.
+
+* _until_ führt den Code weiter aus
+
+* _until_ führt den Code weiter aus, bis die angegebene Zeilennummer erreicht wird
+
+* _jump_ erlaubt schließlich noch das direkte Springen zu einer beliebigen Zeilennummer
+
 ## Weitere Module installieren ##
 
 Es gibt noch unzählige weitere Module für Python, die sich leicht nachinstallieren lassen. 
