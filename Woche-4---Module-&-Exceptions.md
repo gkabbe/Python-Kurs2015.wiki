@@ -302,3 +302,64 @@ time.sleep(5) # Das Programm stoppt für 5 Sekunden
 ```
 
 Für Datumsberechnungen ist darüberhinaus das Modul [datetime](https://docs.python.org/2/library/datetime.html) hilfreich.
+
+
+# Exceptions #
+
+Bisher gingen wir immer davon aus, dass unsere Programme fehlerfrei laufen, oder haben Fehlermeldungen erstmal ignoriert.. Hier wird nun gezeigt, wie man seinen Code so schreiben kann, dass er auf Fehler direkt reagiert.
+
+Beispiel:
+
+```python
+zahl = float(raw_input("Bitte Zahl eingeben: "))
+```
+Führen wir dieses Zahl aus und geben brav eine Zahl ein, kommt es zu keinen Problemen. Hat der Anwender jedoch nicht aufgepasst und gibt z.B. "Hallo" ein, wird er von folgender Meldung überrascht:
+
+```
+ValueError: could not convert string to float: Hallo
+```
+
+Ganz logisch, float() kann den String "Hallo" nicht in eine Zahl umwandeln, daher erscheint ein sogenannter ValueError.
+
+Nun möchten wir aber gerne ein anderes Verhalten unseres Codes. Wir möchten, dass er den User so lange nach einer Zahl fragt, bis er sie bekommt. Die Lösung könnte so aussehen:
+
+```python
+while True:
+    try:
+        zahl = float(raw_input("Bitte Zahl eingeben: "))
+        print 5 / zahl
+        break
+    except ValueError:
+        print "Hey, das war gar keine Zahl!"
+```
+
+Damit hätten wir schonmal das Problem der falschen Benutzereingabe gelöst. Allerdings gibt es immer noch eine Möglichkeit, das Programm zum Absturz zu bringen: Gibt der User 0 ein, grüßt ihn der __ZeroDivisionError__!
+
+Also fangen wir auch den ab:
+
+```python
+while True:
+    try:
+        zahl = float(raw_input("Bitte Zahl eingeben: "))
+        print 5 / zahl
+        break
+    except ValueError:
+        print "Hey, das war gar keine Zahl!"
+    except ZeroDivisionError:
+        print "Null ist keine gute Idee..."
+```
+
+Damit haben wir uns erstmal gegen alle Gefahren abgesichert. Eine Liste der möglichen Exceptions gibt es [hier](https://docs.python.org/2/library/exceptions.html).
+
+Doch damit nicht genug, wir können auch selbst Exceptions "raisen", d.h. Code auf Probleme mit einer Exception reagieren lassen:
+
+```python
+import types
+def add_integers(a, b):
+    if type(a) != types.IntType or type(b) != types.IntType:
+        raise ValueError("So nicht, mein Freund!")
+    else:
+        return a + b
+```
+
+Diese Funktion beschwert sich beispielsweise lautstark mit einem ValueError, sobald wir ihr ein Argument liefern, das kein Integer ist.
