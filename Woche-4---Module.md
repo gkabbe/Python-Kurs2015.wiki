@@ -229,5 +229,14 @@ print type(f) is types.FunctionType
 Dieses Modul enthält die wichtigsten mathematischen Operationen
 Für Berechnungen komplexer Zahlen, benutze man [cmath](https://docs.python.org/2/library/cmath.html)
 
+```python
+from math import sin, cos, exp, log, pi
+
+sin(pi)**2 + cos(pi)**2 
+exp(0)
+log(1)
+# usw.
+```
+
 
 ###  ###
