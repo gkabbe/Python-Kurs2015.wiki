@@ -1,3 +1,13 @@
+# Einstiegs-Quiz #
+
+Was gibt folgender Code aus? 
+Warum?
+
+```python
+def 
+
+
+
 # Module #
 
 Nachdem wir in der letzten Woche gelernt haben, wie man den selbstgeschriebenen Code besser organisieren kann durch Einsatz von Funktionen und Klassen, wird heute gezeigt, wie man nun Dateien mit Code als sogenannte Module speichern kann.
@@ -302,6 +312,35 @@ time.sleep(5) # Das Programm stoppt für 5 Sekunden
 ```
 
 Für Datumsberechnungen ist darüberhinaus das Modul [datetime](https://docs.python.org/2/library/datetime.html) hilfreich.
+
+
+## Weitere Module installieren ##
+
+Es gibt noch unzählige weitere Module für Python, die sich leicht nachinstallieren lassen. 
+
+Ubuntu- und Debian-User mit Administratorrechten finden viele Pakete in ihrem Paketmanager, z.B. python-numpy, python-scipy, ...
+
+Alternativ ist es möglich eine sogenannte virtualenv zu benutzen. Diese kopiert den Python-Interpreter, der oftmals in einem geschützten Pfad liegt, in das Home-Verzeichnis des Benutzers. Das erleichtert die Modul-Installation deutlich.
+
+Alle mit Linux können folgendes tun:
+
+```bash
+cd ~
+mkdir virtualenvs
+virtualenv virtualenvs/pythonkurs
+source virtualenvs/pythonkurs/bin/activate
+```
+
+Nach diesen vier Schritten wird der Python-Interpreter benutzt der im Verzeichnis ~/virtualenvs/pythonkurs/bin/ liegt, benutzt.
+
+Nun kann man Module mittels _pip_ installieren:
+
+```bash
+pip install <Modulname>
+```
+
+
+
 
 
 # Exceptions #
