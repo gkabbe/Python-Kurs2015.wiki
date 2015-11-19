@@ -165,6 +165,12 @@ Hilfreich sind vor allem
   sys.path.append("/mein/neuer/pfad")
   ``` 
 
+  Der neu hinzugefügte Pfad verschwindet allerdings wieder aus sys.path wenn das Skript endet!
+
+* __sys.exit()__: Diese Funktion beendet das Skript sofort. 
+
+
+
 
 
 
