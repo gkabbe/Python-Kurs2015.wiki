@@ -7,3 +7,13 @@
 * Schreiben Sie eine Wrapper-Funktion _timeit_, die die Laufzeit beliebiger Funktionen misst.
 
 * Benutzen Sie sie als Decorator
+
+## Lotto ##
+
+* Spielen Sie Lotto! (aber nur am Computer...) Schreiben Sie ein Programm, das 6 Kugeln aus 49 zieht. 
+
+Wenn Sie beim ersten Mal 6 richtige haben, dürfen Sie hier aufhören. Andernfalls bearbeiten Sie auch noch folgende Aufgaben:
+
+* Schreiben Sie das Programm, das eine Million mal Lotto spielt.
+
+* Speichern Sie in einem Histogramm, wie oft das Programm null richtige, einen richtigen, ..., sechs richtige zieht
