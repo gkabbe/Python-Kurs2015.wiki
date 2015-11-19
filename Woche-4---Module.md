@@ -286,7 +286,7 @@ def wuerfel():
 l = [1, 2, 3, 4, 5]
 shuffle(l) # vertauscht die Elemente von l zufällig
 choice(l) # zieht zufällig ein Element aus l
-
+```
 
 ### time ###
 
