@@ -159,6 +159,12 @@ Hilfreich sind vor allem
 
   Alle Argumente werden also als Strings in einer Liste gespeichert.
 
+* __sys.path__: In dieser Variablen werden alle Pfade gespeichert, in denen der Interpreter nach nutzbaren Python-Modulen sucht. Möchte man einen weiteren Pfad hinzufügen, tut man das einfach per
+
+  ```python
+  sys.path.append("/mein/neuer/pfad")
+  ``` 
+
 
 
 
