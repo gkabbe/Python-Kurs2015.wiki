@@ -98,7 +98,7 @@ iof.read_file("bla")
 
 auf die Funktionen zugreifen.
 
-## Selbstgeschrieben Module für den Python-Interpreter sichtbar machen ##
+## Selbstgeschriebene Module für den Python-Interpreter sichtbar machen ##
 
 Haben wir nun ein selbsterstelltes Modul irgendwo auf unserer Festplatte liegen, müssen wir nun Python noch sagen, wo es sich befindet. Das machen wir, indem wir den Speicherort zum _Pythonpath_ hinzufügen.
 
