@@ -31,3 +31,7 @@ Das Problem bei der momentanen Lösung ist, dass Zeilen die vorher schonmal bere
 
 * Schreiben Sie nun eine Wrapper-Funktion _memoize_, die eine andere Funktion f als Argument erwartet. Die memoize Funktion beinhaltet ein Dictionary d. Definieren Sie in der memoize Funktion eine weitere Funktion f_extended(x). Diese prüft, ob x schon in d enthalten ist. Wenn nicht, setzt sie d[x] auf f(x). Anschließend gibt sie den unter d[x] gespeicherten Wert zurück. Die memoize Funktion muss schließlich noch f_extended zurückgeben.
 Benutzen Sie memoize als Decorator und versuchen Sie nochmals die Berechnung von 15 Zeilen des Pascalschen Dreiecks 
+
+## rot-n ##
+
+Schreiben Sie eine Funktion, die einen Parameter n annimmt und eine Funktion zurückgibt, die einen String per Cäsar-Code verschlüsselt. Der Parameter n legt dabei fest, um wieviel Buchstaben die Funktion die Buchstaben der Eingabewörter verschiebt
