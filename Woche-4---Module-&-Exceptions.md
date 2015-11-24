@@ -456,3 +456,4 @@ def add_integers(a, b):
 ```
 
 Diese Funktion beschwert sich beispielsweise lautstark mit einem ValueError, sobald wir ihr ein Argument liefern, das kein Integer ist.
+Die Wahl der Exception ist dabei uns überlassen
