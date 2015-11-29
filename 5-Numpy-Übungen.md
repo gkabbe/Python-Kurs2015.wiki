@@ -1,6 +1,6 @@
 ## Inverse einer Matrix ##
 
-* Schreiben Sie eine Funktion, die das Inverse einer 2D Matrix berechnet.
+* Schreiben Sie eine Funktion, die die Inverse einer 2D Matrix berechnet.
 
 * Schreiben Sie eine Funktion, die die Adjunkte einer beliebigen (quadratischen) Matrix bestimmt
 
