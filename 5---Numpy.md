@@ -122,6 +122,22 @@ print arr.dtype
 Ebenso funktioniert das bei den anderen Funktionen zur Erzeugung eines Arrays.
 
 
+## IO mit Numpy ##
+
+Numpy macht es uns sehr einfach, numerische Daten einzulesen. In der Regel (bei gut formatierten Dateien) reicht die Funktion _loadtxt_ aus:
+
+```python
+data = np.loadtxt("dateiname")
+```
+
+Genauso kann man _savetxt_ benutzen, um Daten auf die Fesplatte zu schreiben:
+
+```python
+arr1 = np.random.randint(10, size=(25, 25))
+np.savetxt("random_data", arr1)
+```
+
+
 ## Rechnen mit Arrays ##
 
 Wir fangen in einer Dimension an:
@@ -295,10 +311,52 @@ arr2 = np.array([2, 1, 0, 3])
 mat = arr1 * arr2
 ```
 
+## Indexing und Slicing ##
+
+Indexing und Slicing funktioniert mit Numpy-Objekten ganz ähnlich wie mit Listen. Der Unterschied ist nun aber, dass auch höhere Dimensionen berücksichtigt werden müssen. 
+
+```python
+mat = np.array([[1, 2, 3, 4], [5, 6, 7, 8], [9, 10, 11, 12]])
+
+print mat[0, 0]
+print mat[-1, 2]
+```
+
+Hier wird also für jede Dimension ein Index angegeben.
+
+Alternativ kann man auch für jede Dimension eine Liste mit Indizes angeben:
+
+```python
+print mat[[0, 0, 2], [-1, 0, 2]]
+```
+
+Ausgabe:
+
+```
+[ 4  1 11]
+```
 
 
+Damit konstruieren wir einen neuen Array mit den Werten mat[0, -1], mat[0, 0] und mat[2, 2]
 
 
+## Boolsche Operationen mit Numpy-Arrays ##
+
+Auch boolsche Operationen werden elementweise angewandt.
+
+```python
+arr1 = np.array([[1, 2, 3], [4, 5, 6], [7, 8, 9]])
+print arr1 < 5
+```
+
+Ausgabe:
+
+```
+[[ True  True  True]
+ [ True False False]
+ [False False False]]
+```
+Das Ergebnis ist also wieder ein zweidimensionaler Array.
 
 
 
