@@ -315,6 +315,8 @@ mat = arr1 * arr2
 
 Indexing und Slicing funktioniert mit Numpy-Objekten ganz ähnlich wie mit Listen. Der Unterschied ist nun aber, dass auch höhere Dimensionen berücksichtigt werden müssen. 
 
+### Indexing ###
+
 ```python
 mat = np.array([[1, 2, 3, 4], [5, 6, 7, 8], [9, 10, 11, 12]])
 
@@ -338,6 +340,26 @@ Ausgabe:
 
 
 Damit konstruieren wir einen neuen Array mit den Werten mat[0, -1], mat[0, 0] und mat[2, 2]
+
+### Slicing ###
+
+
+
+```python
+mat = np.array([[1, 2, 3, 4], [5, 6, 7, 8], [9, 10, 11, 12]])
+print mat[:, 0] # erste Spalte für jede Zeile
+print ""
+print mat[:2, :3] # die ersten beiden Zeilen, und davon jeweils die ersten 3 Spalten
+```
+
+Ausgabe:
+
+```
+[1 5 9]
+
+[[1 2 3]
+ [5 6 7]]
+```
 
 
 ## Boolsche Operationen mit Numpy-Arrays ##
