@@ -1,0 +1,304 @@
+Geht es um numerische Problemstellungen aller Art, ist das Modul Numpy in Python die erste Wahl.
+Es erlaubt Matrix- und Vektorberechnungen, und ist damit gerade bei größeren Datenmengen ein gutes Stück schneller als handgeschriebener Python-Code.
+
+# Erste Schritte #
+
+## Erstellen von Numpy-Arrays ##
+
+Die meiste Zeit arbeitet man in Numpy mit den sogenannten Numpy-Arrays. Diese verhalten sich ähnlich wie Listen, es lassen sich aber nachträglich keine neuen Elemente hinzufügen.
+
+### Erzeugen eines Arrays aus einer Liste ###
+
+Ein Numpy-Array lässt sich leicht aus einer Liste erstellen:
+
+```python
+import numpy as np
+
+arr = np.array([1, 2, 3, 4, 5])
+print type(arr)
+```
+
+Ausgabe:
+
+```
+numpy.ndarray
+```
+
+### Shape - Die Dimensionen eines Arrays ###
+
+Wir haben im obigen Beispiel gesehen, dass das erzeugte Objekt vom Typ ndarray ist.
+Ein ndarray kann, wie gezeigt, eine Dimension haben (entspricht einer einfache Liste), durch Schachtelung von Listen können wir aber auch höherdimensionierte Arrays erhalten
+
+```python
+import numpy as np
+
+arr_2d = np.array([[1, 2, 3, 4], [5, 6, 7, 8], [9.0, 10, 11, 12]]) # Liste von Listen -> 2 Dimensionen
+shape = arr_2d.shape # 
+print shape
+print "Anzahl Dimensionen:", len(shape)
+for i, dim_len in enumerate(shape):
+    print "Dimension", i, "hat Länge", dim_len
+```
+
+Ausgabe:
+```
+(3, 4)
+Anzahl Dimensionen: 2
+Dimension 0 hat Länge 3
+Dimension 1 hat Länge 4
+```
+
+Die Ausgabe der Methode shape kann uns für ndarrays anzeigen, wieviele Dimensionen es gibt.
+
+Zu beachten ist übrigens immer, dass alle Listen einer Dimension die selbe Länge haben müssen!
+
+### Erzeugen eines mit Nullen gefüllten Arrays ###
+
+Um einen mit Nullen gefüllten Array zu erstellen, benutzen wir die Funktion _zeros_:
+
+```python
+shape = (3, 4, 5)
+arr_zeros = np.zeros(shape)
+```
+
+### Erzeugen eines mit Einsen gefüllten Arrays ###
+
+```python
+shape = (4, 5, 6)
+arr_ones = np.ones(shape)
+```
+
+### Erzeugen von zufälligen Arrays ###
+
+Für Integers benutzt man:
+
+```python
+start = 10
+end = 25 # Achtung, end ist nicht enthalten!
+shape = (5, 5)
+np.random.randint(start, end, size=shape)
+```
+
+Für Float:
+
+```python
+start = 3.7
+end = 10.0 # nicht enthalten!
+shape = (3, 4)
+np.random.uniform(size=shape)
+```
+
+
+
+### Datentyp eines Arrays ###
+
+Bisher haben wir Numpy-Arrays erzeugt, ohne uns Gedanken darüber zu machen, welchen Datentyp sie eigentlich besitzen.
+
+Den Datentyp können wir uns ansehen, wenn wir das Attribut _dtype_ eines Arrays aufrufen
+
+```python
+print arr.dtype
+print arr_2d.dtype
+print arr_zeros.dtype
+```
+
+Ausgabe:
+
+```
+int64
+float64
+float64
+```
+
+Der Grund für diese Ausgabe: im ersten Beispiel wurde ein Array aus einer Liste mit Integers erzeugt. Daher ist auch der resultierende Datentyp vom Typ Integer. Im zweiten Beispiel enthält die zweite Liste am Anfang einen Float, daher bekommt der gesamte Array den Typ Float (die 64 steht dabei für 64 bit, der Größe eines einzelnen Elements des Arrays). Und auch _zeros_ erstellt standardmäßig einen Array vom Typen Float.
+
+Möchten wir dieses Verhalten beeinflussen, können wir einfach beim erstellen des Arrays das Keyword _dtype_=<gewünschter Datentyp> mitgeben:
+
+```python
+arr = np.array([1, 2, 3, 4, 5], dtype=float)
+print arr.dtype
+``` 
+
+Ebenso funktioniert das bei den anderen Funktionen zur Erzeugung eines Arrays.
+
+
+## Rechnen mit Arrays ##
+
+Wir fangen in einer Dimension an:
+
+### Addition ###
+
+```python
+arr1 = np.array([1, 2, 3])
+arr2 = np.array([4, 5, 6], dtype=float)
+
+result = arr1 + arr2
+print result
+print result.dtype
+```
+
+Ausgabe:
+
+```
+[ 5.  7.  9.]
+float64
+```
+
+Hier sehen wir, dass die Addition zweier Arrays zu einer elementweisen Addition führt. Da arr2 vom Type float64 ist, ist auch der Array _result_ vom Typ float64.
+
+
+### Multiplikation ###
+
+Was passiert wenn wir die beiden Arrays multiplizieren?
+
+```python
+result = arr1 * arr2
+print result
+```
+
+Ausgabe:
+
+```
+[  4.  10.  18.]
+```
+
+Man sieht, dass auch hier wieder elementweise multipliziert wurde!
+Wollen wir stattdessen das Skalarprodukt berechnen, müssen wir auf die Funktion _dot_ zurückgreifen:
+
+```python
+result = np.dot(arr1, arr2)
+print result
+```
+
+Ausgabe:
+
+```
+32.0
+```
+
+### Weitere elementweise Operationen ###
+
+Alle bekannten Funktionen wie cos, sin, exp, ... lassen sich auch in Numpy elementweise auf einen Array anwenden:
+
+```python
+arr = np.array([[1, 2, 3], [4, 5, 6], [7, 8, 9]])
+print np.sin(arr)
+print np.exp(arr)
+print np.sqrt(arr)
+```
+
+Ausgabe:
+
+viele Zahlen
+
+
+### Höhere Dimensionen ###
+
+Arbeiten wir mit Arrays in höheren Dimensionen, funktioniert bei elementweisen Operationen alles wie in einer Dimension. 
+
+Die Funktion _dot_ ermöglicht für zwei Dimensionen Matrix-Multiplikation. Bei Kombination von 2D- und 1D-Arrays wird Matrix-Vektor-Multiplikation angewandt.
+
+
+### [Broadcasting](http://docs.scipy.org/doc/numpy/user/basics.broadcasting.html) ###
+
+Was passiert wenn wir versuchen, zwei Arrays unterschiedlicher Dimensionen miteinander zu addieren/multiplizieren?
+
+Der einfachste Fall ist, wenn ein Array nur ein einziges Element enthält:
+
+```python
+arr1 = np.array([[1, 2, 3], [4, 5, 6]])
+arr2 = np.array([2])
+
+print arr1 * arr2
+```
+
+Ausgabe:
+
+```
+[[ 2  4  6]
+ [ 8 10 12]]
+```
+
+Hier wird jedes Element von arr1 mit 2 multipliziert. Wir können uns vorstellen, dass arr2 auf die Dimension von arr1 vergrößert wurde, um dann schließlich eine Multiplikation zweier Arrays mit gleichen Dimensionen durchzuführen.
+
+
+arr2 kann aber auch eine komplexere shape haben:
+
+```python
+arr1 = np.array([[1, 2, 3], [4, 5, 6]])
+arr2 = np.array([[3, 4, 5]])
+print arr1.shape
+print arr2.shape
+print arr1*arr2
+```
+
+Ausgabe:
+
+```
+(2, 3)
+(1, 3)
+[[ 3  8 15]
+ [12 20 30]]
+
+```
+
+Was ist hier passiert? Wir sehen, dass beide Arrays zwei Dimensionen haben, wobei die letzten Dimensionen beide die Länge 3 haben. Die nullten Dimensionen haben jedoch unterschiedliche Größen. Numpy kopiert nun einfach die nullte Dimension von arr2 einmal, so dass arr2 identisch ist zu
+
+```python
+np.array([[3, 4, 5], [3, 4, 5]])
+```
+
+Nun kann wieder elementweise gerechnet werden.
+
+Hinweis:
+
+Wir haben arr2 schon direkt mit zwei Dimensionen (zwei geschachtelte Klammern) initialisiert:
+
+```python
+arr2 = np.array([[3, 4, 5]])
+```
+
+Tatsächlich wäre das gar nicht notwendig. Es reicht auch nur eine Dimension:
+
+```python 
+arr2 = np.array([3, 4, 5])
+```
+
+Numpy kann dann immer noch broadcasten. Es fügt einfach solange neue Dimensionen (der Länge 1) hinzu, bis die Anzahl der Dimensionen der beiden Arrays gleich ist. 
+
+
+__Allgemein__:
+Damit zwei Arrays gebroadcastet werden können, muss folgendes gelten (man fängt dabei an, die Dimensionen von hinten paarweise zu vergleichen): beide Dimensionen haben jeweils die selbe Länge oder eine davon hat die Länge 1.
+
+Beispiel
+
+arr1 hat shape (2, 3, 4, 1, 7, 5)
+arr2 hat shape (1, 3, 4, 8, 7, 1)
+
+Diese beiden Arrays können gebroadcastet werden. Der resultierende Array hat dann die Shape (2, 3, 4, 8, 7, 5).
+
+Folgendes Beispiel funktioniert aber nicht:
+
+arr1 hat shape (2, 3, 4, 1, 7, 5)
+arr2 hat shape (1, 3, 4, 8, 7, 3)
+
+da die letzten Dimensionen (3 und 5) nicht miteinander kompatibel sind.
+
+### Praktisches Beispiel ###
+
+Eine Anwendung ist z.B. das dyadische Produkt (= Produkt aus Spalten- und Zeilenvektor, bei dem eine Matrix entsteht):
+
+```python
+arr1 = np.array([[1], [3], [2]])
+arr2 = np.array([2, 1, 0, 3])
+
+mat = arr1 * arr2
+```
+
+
+
+
+
+
+
+
