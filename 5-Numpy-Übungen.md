@@ -1,4 +1,4 @@
-## Inverses einer Matrix ##
+## Inverse einer Matrix ##
 
 * Schreiben Sie eine Funktion, die das Inverse einer 2D Matrix berechnet.
 
