@@ -1,8 +1,3 @@
-# WICHTIG! #
-
-Bitte nächste Woche auf jeden Fall den eigenen Laptop mitbringen! Numpy lässt sich nicht auf den Rechnern des Computer-Pools ausführen!
-
-
 # Module #
 
 Nachdem wir in der letzten Woche gelernt haben, wie man den selbstgeschriebenen Code besser organisieren kann durch Einsatz von Funktionen und Klassen, wird heute gezeigt, wie man nun Dateien mit Code als sogenannte Module speichern kann.
