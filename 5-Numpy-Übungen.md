@@ -29,5 +29,7 @@ Je nachdem wie man c wählt, bleibt diese Folge beschränkt (d.h. der Betrag der
     
     ````python
     real = np.linspace(-2, 2, 100)
-    image = np.linspace(-1, 1, 50)
+    imag = np.linspace(-1, 1, 50)
     ```
+    
+    
