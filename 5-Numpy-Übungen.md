@@ -26,7 +26,8 @@ Je nachdem wie man c wählt, bleibt diese Folge beschränkt (d.h. der Betrag der
 * Erstellen Sie einen komplexen 2D-Array c, der die komplexe Ebene darstellen soll. Der Realteil soll dabei von -2 bis 2 verlaufen, der Imaginärteil von -i bis i.
  Dies erreichen Sie durch folgende Schritte:
   * Erstellen Sie einen Float-Array für den Realteil und einen für den Imaginärteil:
-    ```python
+    
+    ````python
     real = np.linspace(-2, 2, 100)
     image = np.linspace(-1, 1, 50)
     ```
