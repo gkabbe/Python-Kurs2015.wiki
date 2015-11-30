@@ -31,5 +31,17 @@ Je nachdem wie man c wählt, bleibt diese Folge beschränkt (d.h. der Betrag der
     real = np.linspace(-2, 2, 100)
     imag = np.linspace(-1, 1, 50)
     ```
+
+  * Mit folgendem Befehl machen Sie aus dem imag Array einen Spaltenvektor:
+    
+    ```python
+    imag = imag[:, np.newaxis]
+    ```
+
+    Addieren Sie nun die beiden Vektoren, und Sie sollten einen zweidimensionalen Array erhalten, der Punkte der komplexen Ebene zwischen -2-1j und 2+2j enthält.
+
+  * Erstellen Sie einen komplexen Array z, der die selbe shape wie c hat.
+
+  * 
     
     
