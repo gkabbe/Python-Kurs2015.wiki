@@ -40,8 +40,24 @@ Je nachdem wie man c wählt, bleibt diese Folge beschränkt (d.h. der Betrag der
 
     Addieren Sie nun die beiden Vektoren, und Sie sollten einen zweidimensionalen Array erhalten, der Punkte der komplexen Ebene zwischen -2-1j und 2+2j enthält.
 
-  * Erstellen Sie einen komplexen Array z, der die selbe shape wie c hat.
+  * Erstellen Sie einen komplexen Array z, sowie einen Integer Array counter, die beide die selbe shape wie c haben
 
-  * 
+  * Nun beginnt die Hauptschleife: berechnen Sie in 100 Schritten die Werte z_1 bis z_100, indem Sie ihren Array z immer wieder neu berechnen. Überprüfen Sie nach jeder Rechnung, welche Elemente des z-Arrays noch einen Betrag (np.abs) kleiner 10 haben (-> den resultierenden Boolschen Array können Sie zu counter hinzuaddieren. True wird dann als Wert 1, und False als Wert 0 aufgefasst).
+
+  * Zum Schluss können Sie sich ein Bild des Counters ausgeben lassen. Dazu müssen Sie zu Beginn des Skripts folgendes Paket importieren:
     
+    ```python
+    from PIL import Image
+    ```
+
+    anschließend können Sie mit folgenden 3 Zeilen ein Bild speichern:
+
+    ```python
+    counter = np.array(counter/100. * 255, dtype=np.uint8)
+    img = Image.fromarray(counter)
+    img.save("test.png") 
+    ```
+
+   * Experimentieren Sie auch mit anderen Grenzen des Arrays c. Sie können so weiter in das Apfelmännchen "zoomen".
+
     
