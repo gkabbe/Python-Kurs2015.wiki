@@ -1,5 +1,7 @@
 # Übersicht #
 
+## NEU NEU NEU [Installations-Anleitung auf den Uni-Rechnern](https://github.com/gkabbe/Python-Kurs2015/wiki/Installations-Howto) NEU NEU NEU ##
+
 ### [Grundlagen](https://github.com/gkabbe/Python-Kurs2015/wiki/1----Grundlagen) ###
 
 ### [Datentypen](https://github.com/gkabbe/Python-Kurs2015/wiki/2---Datentypen) ###
