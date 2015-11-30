@@ -72,7 +72,7 @@ arr_ones = np.ones(shape)
 
 Um einen Floatarray zu erzeugen, der zwischen Start- und Endpunkt Werte in regelmäßigen Abständen voneinander enthält, benutzt man _linspace_:
 
-´´´
+´´´python
 start, end = 0, 2*np.pi 
 size = 100
 arr = np.linspace(start, end, size)
