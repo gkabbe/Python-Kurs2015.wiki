@@ -55,7 +55,7 @@ Je nachdem wie man c wählt, bleibt diese Folge beschränkt (d.h. der Betrag der
     ```python
     counter = np.array(counter/100. * 255, dtype=np.uint8)
     img = Image.fromarray(counter)
-    img.save("test.png") 
+    img.save("mandelbrot.png") 
     ```
 
    * Experimentieren Sie auch mit anderen Grenzen des Arrays c. Sie können so weiter in das Apfelmännchen "zoomen".
