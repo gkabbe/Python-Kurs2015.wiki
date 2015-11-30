@@ -11,3 +11,22 @@ Hinweise:
 * np.linalg.det berechnet die Determinante einer Matrix
 
 
+## Apfel-Männchen ##
+
+Gegeben ist eine rekursive Folge für komplexe Zahlen
+
+```
+z_{i+1} = z_i**2 + c 
+```
+
+mit z_0 = 0
+
+Je nachdem wie man c wählt, bleibt diese Folge beschränkt (d.h. der Betrag der komplexen Zahl (np.abs) bleibt unter einer gewissen Grenze), oder sie divergiert.
+
+* Erstellen Sie einen komplexen 2D-Array c, der die komplexe Ebene darstellen soll. Der Realteil soll dabei von -2 bis 2 verlaufen, der Imaginärteil von -i bis i.
+ Dies erreichen Sie durch folgende Schritte:
+  * Erstellen Sie einen Float-Array für den Realteil und einen für den Imaginärteil:
+    ```python
+    real = np.linspace(-2, 2, 100)
+    image = np.linspace(-1, 1, 50)
+    ```
