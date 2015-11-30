@@ -10,4 +10,4 @@ Hinweise:
 
 * np.linalg.det berechnet die Determinante einer Matrix
 
-## 
+
