@@ -1,0 +1,3 @@
+# Installation von Python 2.7.10 auf den Uni-Rechnern #
+
+Unter https://github.com/gkabbe/Python-Kurs2015/tree/master/scripts gibt es zwei neue Skripte: ein install.sh Skript und ein update.sh Skript. Beide Skripte einfach ins Home-Verzeichnis kopieren und dann das install.sh Skript ausführen. Anschließend das update.sh Skript ausführen. Es werden ein paar Module installiert, die wir bald brauchen werden. 
