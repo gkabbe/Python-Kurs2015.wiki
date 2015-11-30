@@ -4,6 +4,6 @@
 
 ### [Datentypen](https://github.com/gkabbe/Python-Kurs2015/wiki/2---Datentypen) ###
 
-### [Woche 3 - Funktionen, Klassen und Objekte](https://github.com/gkabbe/Python-Kurs2015/wiki/Woche-3---Funktionen,-Klassen-und-Objekte) ###
+### [Funktionen, Klassen und Objekte](https://github.com/gkabbe/Python-Kurs2015/wiki/3-Funktionen,-Klassen-und-Objekte) ###
 
 ### [Woche 4 - Module und Exceptions](https://github.com/gkabbe/Python-Kurs2015/wiki/Woche-4---Module-&-Exceptions) ###
