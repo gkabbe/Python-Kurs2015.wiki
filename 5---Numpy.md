@@ -355,6 +355,7 @@ arr2 hat shape (1, 3, 4, 8, 7, 3)
 
 da die letzten Dimensionen (3 und 5) nicht miteinander kompatibel sind.
 
+
 ### Praktisches Beispiel ###
 
 Eine Anwendung ist z.B. das dyadische Produkt (= Produkt aus Spalten- und Zeilenvektor, bei dem eine Matrix entsteht):
@@ -365,6 +366,93 @@ arr2 = np.array([2, 1, 0, 3])
 
 mat = arr1 * arr2
 ```
+
+Was passiert genau? Schauen wir uns die shapes an:
+
+arr1.shape -> (3, 1)
+arr2.shape -> (4,)
+
+1. Numpy betrachtet die letzten Dimensionen der beiden Arrays. arr1 hat als letzte Dimensionsgröße 1, arr2 hat 4.
+   Numpy macht daraus:
+   arr1: (3, 4) # kopiere die letzte Dimension 4 mal
+   ->  arr1 wird zu 
+   ```python
+   np.array([[1, 1, 1, 1], [3, 3, 3, 3], [2, 2, 2, 2]])
+   ```
+
+2. Numpy betrachtet die nächste Dimension:
+   arr1 hat als vorletzte Dimensionsgröße 3, arr2 hat keine weitere Dimension.
+   -> Numpy erweitert die shape von arr2 zu (1, 4)
+   Jetzt können die Werte wieder kopiert werden
+   -> arr2 wird zu 
+   ```python
+   np.array([[2, 1, 0, 3], [2, 1, 0, 3], [2, 1, 0, 3]])
+   ```
+
+3. Jetzt wo beide Arrays die selbe shape haben, kann einfach elementweise multipliziert werden:
+
+``` 
+array([[2, 1, 0, 3],
+       [6, 3, 0, 9],
+       [4, 2, 0, 6]])
+```
+  
+### Neue Dimensionen zu einem Array hinzufügen ###
+
+Wie wir gesehen haben, fügt Numpy beim Broadcasten oft neue Dimensionen ein, so dass elementweise Rechenoperationen ausgeführt werden können. In manchen Fällen müssen zusätzliche Dimensionen jedoch auch manuell eingefügt werden. Dazu folgendes Beispiel:
+
+```python
+atoms = np.array([[0, 4, 8],
+                  [6, 0, 2],
+                  [3, 0, 8]])
+masses = np.array([1.0, 1.5, 2.5])
+```
+
+Wir haben einen Array, in dem zeilenweise die Koordinaten von 3 Atomen gespeichert sind, sowie einen Array, der ihre Massen speichert. Da wir den Schwerpunkt berechnen wollen, wollen wir erst jede Atomkoordinate mit dem jeweiligen Gewicht des Atoms multiplizieren und anschließend durch die Gesamtmasse teilen.
+Berechnen wir jetzt aber naiv atoms*masses, tut Numpy leider nicht das, was wir wollen. Es multipliziert nun die x-Koordinaten mit der Masse von Atom 1, die y-Koordinaten mit der Masse von Atom 2 und die z-Koordinaten mit der Masse von Atom 3. 
+
+
+Der Grund: masses und atoms werden falsch gebroadcastet. 
+
+Shape-Betrachtung:
+
+atoms:  (3, 3)
+masses: (3,)
+
+Daraus wird:
+
+atoms:  (3, 3)
+masses: (1, 3) # Numpy fügt eine Dimension am Anfang ein!
+
+Und nun wird der Inhalt der hinteren Dimension von masses dreimal kopiert:
+
+```python
+masses = np.array([[1.0, 1.5, 2.5],
+                   [1.0, 1.5, 2.5],
+                   [1.0, 1.5, 2.5]])
+```
+
+Um das zu verhindern, machen wir folgendes: Wir fügen eine zusätzliche Dimension hinten an masses an:
+
+```python
+masses = masses[:, np.newaxis] 
+print masses
+```
+
+masses sieht dann so aus:
+
+```
+array([[ 1. ],
+       [ 1.5],
+       [ 2.5]])
+```
+
+Wir haben einen Spaltenvektor daraus gemacht!
+
+Und diesmal broadcastet Numpy dann auch richtig: jede Atomkoordinate wird mit der entprechenden Atommasse multipliziert.
+
+
+
 
 ## Indexing und Slicing ##
 
