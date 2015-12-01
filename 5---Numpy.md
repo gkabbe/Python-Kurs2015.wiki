@@ -225,6 +225,50 @@ Arbeiten wir mit Arrays in höheren Dimensionen, funktioniert bei elementweisen 
 
 Die Funktion _dot_ ermöglicht für zwei Dimensionen Matrix-Multiplikation. Bei Kombination von 2D- und 1D-Arrays wird Matrix-Vektor-Multiplikation angewandt.
 
+### sum, mean und var ###
+
+Numpy bringt eigene Methoden mit, um über Arrays zu summieren (sum), sie zu mitteln (mean), oder die Varianz auszurechnen (var).
+
+Einfachstes Beispiel:
+
+```python
+arr = np.array([1, 2, 3])
+print arr.sum()
+print arr.mean()
+print arr.var()
+```
+mit der Ausgabe
+
+```
+6
+2.0
+0.666666666667
+```
+
+Liegt der Array in höheren Dimensionen vor, so wird standardmäßig über alle Elemente summiert/gemittelt/die Varianz gebildet. 
+
+In manchen Fällen ist das jedoch nicht das, was wir möchten. Wenn wir beispielsweise einen Array mit mehreren 3D-Koordinaten haben, und davon den geometrischen Schwerpunkt berechnen wollen, so müssen wir die x-, y- und z-Koordinaten aller Atome separat mitteln.
+
+```python
+atoms = np.array([[5, 9, 4],
+                  [8, 8, 8],
+                  [3, 0, 4],
+                  [1, 7, 8]])
+```
+
+Dafür geben wir der mean-Methode noch den zusätzlichen Parameter _axis_ mit. In diesem Fall wäre das die 0. Dimension. 
+
+```python
+geometric_center = atoms.mean(axis=0)
+print geometric_center
+```
+
+Damit erhalten wir aus dem Array atoms mit der shape (4, 3) einen neuen eindimensionalen Array der shape (3,).
+
+```
+array([ 4.25,  6.  ,  6.  ])
+```
+
 
 ### [Broadcasting](http://docs.scipy.org/doc/numpy/user/basics.broadcasting.html) ###
 
