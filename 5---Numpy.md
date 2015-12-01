@@ -96,7 +96,7 @@ Für Float:
 start = 3.7
 end = 10.0 # nicht enthalten!
 shape = (3, 4)
-np.random.uniform(size=shape)
+np.random.uniform(start, end, size=shape)
 ```
 
 
