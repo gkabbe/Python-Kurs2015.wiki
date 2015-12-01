@@ -1,3 +1,26 @@
+## Broadcasting ##
+
+Gegeben sind die Positionen von 3 Atomen:
+
+```python
+import numpy as np
+
+atoms = np.array([[0., 0., 0.],
+                  [3., 3., 3.],
+                  [2., 8., 7.]]
+                 )
+```
+
+sowie ihre Massen:
+
+```python
+masses = np.array([1., 1., 5.])
+```
+
+* Verschieben Sie die Positionen aller 3 Atome um [1., 2., 3.]
+
+* Berechnen Sie den Schwerpunkt der 3 Atome
+
 ## Inverse einer Matrix ##
 
 * Schreiben Sie eine Funktion, die die Inverse einer 2D Matrix berechnet.
