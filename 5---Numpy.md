@@ -48,7 +48,7 @@ Dimension 0 hat Länge 3
 Dimension 1 hat Länge 4
 ```
 
-Die Ausgabe der Methode shape kann uns für ndarrays anzeigen, wieviele Dimensionen es gibt.
+Der Tupel shape kann uns für ndarrays anzeigen, wieviele Dimensionen es gibt.
 
 Zu beachten ist übrigens immer, dass alle Listen einer Dimension die selbe Länge haben müssen!
 
