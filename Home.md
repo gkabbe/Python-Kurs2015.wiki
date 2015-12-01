@@ -9,3 +9,5 @@
 ### [Funktionen, Klassen und Objekte](https://github.com/gkabbe/Python-Kurs2015/wiki/3-Funktionen,-Klassen-und-Objekte) ###
 
 ### [Module und Exceptions](https://github.com/gkabbe/Python-Kurs2015/wiki/4-Module-&-Exceptions) ###
+
+### [Numpy](https://github.com/gkabbe/Python-Kurs2015/wiki/5---Numpy)
