@@ -269,6 +269,12 @@ Damit erhalten wir aus dem Array atoms mit der shape (4, 3) einen neuen eindimen
 array([ 4.25,  6.  ,  6.  ])
 ```
 
+Für axis=1 würde dementsprechend über alle Spalten jeder Zeile gemittelt:
+
+```
+array([ 6.        ,  8.        ,  2.33333333,  5.33333333])
+```
+
 
 ### [Broadcasting](http://docs.scipy.org/doc/numpy/user/basics.broadcasting.html) ###
 
