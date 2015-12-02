@@ -558,3 +558,6 @@ black_white = np.array(black_white, dtype=np.uint8) # Um den Array umwandeln zu 
 bw_image = Image.fromarray(black_white)
 bw_image.save("bw_img.jpg")
 ```
+
+<img src="https://raw.githubusercontent.com/gkabbe/Python-Kurs2015/master/images/blume_bw.jpg" alt="Blume" width="400" height="300"/>
+
