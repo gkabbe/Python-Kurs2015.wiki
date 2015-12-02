@@ -411,6 +411,7 @@ mat = arr1 * arr2
 Was passiert genau? Schauen wir uns die shapes an:
 
 arr1.shape -> (3, 1)
+
 arr2.shape -> (4,)
 
 1. Numpy betrachtet die letzten Dimensionen der beiden Arrays. arr1 hat als letzte Dimensionsgröße 1, arr2 hat 4.
@@ -458,11 +459,13 @@ Der Grund: masses und atoms werden falsch gebroadcastet.
 Shape-Betrachtung:
 
 atoms:  (3, 3)
+
 masses: (3,)
 
 Daraus wird:
 
 atoms:  (3, 3)
+
 masses: (1, 3) # Numpy fügt eine Dimension am Anfang ein!
 
 Und nun wird der Inhalt der hinteren Dimension von masses dreimal kopiert:
