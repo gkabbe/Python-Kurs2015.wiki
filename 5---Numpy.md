@@ -533,10 +533,12 @@ Das Ergebnis ist also wieder ein zweidimensionaler Array.
 
 Das Modul PIL erlaubt uns, Bilder einzulesen, und als Numpy-Array zu bearbeiten.
 
+<img src="https://raw.githubusercontent.com/gkabbe/Python-Kurs2015/master/images/blume.JPG" alt="Blume" width="400" height="300"/>
+
 ```python
 from PIL import Image
 
-pic_array = np.array(Image.open("bild.jpg")) # andere Dateiformate funktionieren auch
+pic_array = np.array(Image.open("blume.JPG")) # andere Dateiformate funktionieren auch
 ```
 
 pic_array ist ein Numpy-Array mit den Dimensionen (höhe, breite, farbkanäle). Bei einem Farbbild haben wir dann 3 Farbkanäle: rot, grün und blau.
