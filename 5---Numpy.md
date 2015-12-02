@@ -294,6 +294,8 @@ print bool_array.any() # True, weil es Einträge im gesamten Array gibt, die Tru
 print bool_array.all() # False, weil es Einträge gibt, die False sind
 print bool_array.any(axis=0) # any wird auf jede Spalte angewendet
 print bool_array.any(axis=1) # any wird auf jede Zeile angewendet
+print bool_array.all(axis=0) # all wird auf jede Spalte angewendet
+print bool_array.all(axis=1) # all wird auf jede Zeile angewendet
 ```
 
 Ausgabe:
@@ -303,6 +305,8 @@ True
 False
 [ True  True  True]
 [ True  True False]
+[False False False]
+[False  True False]
 ```
 
 
