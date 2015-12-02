@@ -615,14 +615,10 @@ Wir machen also folgendes: wir suchen nach all den Pixeln, deren Rot- und Gelbwe
 2. Durchschnitts-RGB-Werte berechnen:
 
    ```python
-   mean_rgb = img_arr.mean(axis=1).mean(axis=0)
+   mean_rgb = img_arr.mean(axis=(0, 1))
    ```
 
-   Die Berechnung der Mittelwerte ist hier etwas trickreich. 
-
-   Im ersten Schritt mitteln wir über die Breite des Bild-Arrays (axis=1). Das Ergebnis ist dann ein Array mit der Shape (600, 3). D.h. für jede Zeile unseres Bildes haben wir einen mittleren Rot-, Grün- und Blauwert erhalten. Da wir aber ein Mittel über das gesamte Bild haben wollen, mitteln wir nun auch noch über die Höhe unseres teilweise gemittelten Arrays (axis=0). Das Resultat ist ein Array der shape (3,), der einen mittleren RGB-Wert des gesamten Bildes enthält.
-
-Anmerkung: wir hätten natürlich auch erst über die Höhe, und dann über die Breite des Bildes mitteln können.
+   Hier mitteln wir die RGB-Werte über alle Bildpunkte, d.h. über die 0. und 1. Dimension. Das Resultat ist ein Array der shape (3,), der einen mittleren RGB-Wert des gesamten Bildes enthält.
 
 3. Alle Bildpunkte finden, deren Rot- und Grünwerte über den Durchschnittswerten liegen.
 
@@ -635,5 +631,68 @@ Anmerkung: wir hätten natürlich auch erst über die Höhe, und dann über die 
    ```
 
    bekommen wir einen Array mit boolschen Werten zurück (shape: (600, 800, 2)). Diese sind über all dort True, wo entweder der Rot- __oder__ der Grünwert über dem Durchschnittswert liegen. Das ist aber nicht was wir wollen! Wir möchten alle Pixel finden, bei denen sowohl Rot- als auch Grünwert über dem Durchschnitt liegen. Anders gesagt suchen wir in dem oberen boolschen Array alle Pixel, bei denen in der letzten Dimension nur Trues vorkommen.
-   Das erreichen wir, indem wir die Numpy-Methode _all_ verwenden. Dieser kann man eine Dimension mitgeben (mittels _axis_), und sie reduziert diese D
+   
+   Daher:
 
+   ```python
+   where_is_yellow = (img_arr[:, :, :2] > mean_rgb[:2]).all(axis=2)
+   ```
+
+   Der resultierende boolsche Array mit der Shape (600, 800) sagt uns, an welchen Stellen des Bildes die Rot- und Grünwerte über dem Mittel liegen. 
+
+   Darüberhinaus wollen wir aber auch nur die Stellen, bei denen der Blauwert nicht über dem Durchschnitt liegt.
+
+   Das können wir so ausdrücken:
+
+   ```python
+   only_little_blue = img_arr[:, :, 2] < mean_rgb[2]
+   ```
+
+   Was uns jetzt noch fehlt ist eine komponentenweise _and_ Verknüpfung, um nämlich einen Array zurückzubekommen, der uns für jeden Pixel sagt, ob es dort Gelb gibt __und__ ob dort wenig blau vorkommt. 
+
+   Selbstverständlich gibt es diese Funktion in numpy. Sie heißt dort _logical_and_:
+
+   ```python
+   yellow_and_little_blue = np.logical_and(where_is_yellow, only_little_blue)
+   ```
+   
+Nun sind wir fast fertig. Mittels _np.where_ lassen wir uns die Indizes des obigen Arrays ausgeben, wo True gespeichert ist.
+
+```python
+indices = np.where(yellow_and_little_blue)
+```
+
+und ändern die RGB Werte an diesen Stellen zu [255, 0, 0] (was der Farbe Rot entspricht).
+
+```python
+img_arr[indices] = [255, 0, 0]
+```
+
+Schließlich speichern wir noch alles: 
+
+```python
+Image.fromarray(img_arr).save("blume_rot.jpg")
+```
+   
+Und das Ergebnis ist...
+
+
+<img src="https://raw.githubusercontent.com/gkabbe/Python-Kurs2015/master/images/blume_halbrot.jpg" alt="Blume" width="400" height="300"/>
+
+... noch nicht ganz das, was wir uns erhofft hatten. Hier kommt nun ein bisschen Heuristik ins Spiel. Wenn wir die Zeile
+
+```python
+where_is_yellow = (img_arr[:, :, :2] > mean_rgb[:2]).all(axis=2)
+```
+
+umändern zu
+
+```python
+where_is_yellow = (img_arr[:, :, :2] > 0.6*mean_rgb[:2]).all(axis=2)
+```
+
+Sieht das Ergebnis...
+
+<img src="https://raw.githubusercontent.com/gkabbe/Python-Kurs2015/master/images/blume_rot.jpg" alt="Blume" width="400" height="300"/>
+
+...schon wesentlich besser aus. 
