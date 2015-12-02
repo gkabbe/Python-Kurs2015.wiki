@@ -458,8 +458,6 @@ Wir haben einen Spaltenvektor daraus gemacht!
 Und diesmal broadcastet Numpy dann auch richtig: jede Atomkoordinate wird mit der entprechenden Atommasse multipliziert.
 
 
-
-
 ## Indexing und Slicing ##
 
 Indexing und Slicing funktioniert mit Numpy-Objekten ganz ähnlich wie mit Listen. Der Unterschied ist nun aber, dass auch höhere Dimensionen berücksichtigt werden müssen. 
@@ -560,4 +558,35 @@ bw_image.save("bw_img.jpg")
 ```
 
 <img src="https://raw.githubusercontent.com/gkabbe/Python-Kurs2015/master/images/blume_bw.jpg" alt="Blume" width="400" height="300"/>
+
+## Fortgeschrittenes Beispiel: Blume umfärben ##
+
+In diesem etwas schwierigeren Beispiel wollen wir jetzt die Blume umfärben. Nämlich von gelb zu rot. Als erstes müssen wir dazu die gelben Stellen im Bild finden. Eine kurze <beliebige Suchmaschine>-Suche wird uns zeigen, dass Gelb im RGB-Raum den Wert (255, 255, 0) hat. Wir bekommen also Gelb wenn wir Rot und Grün mischen. Es reicht nun aber nicht, den Bild-Array nur nach Pixeln zu durchsuchen, die hohe Rot- und Gelbwerte haben. Denn dann wäre auch Weiß dabei (255, 255, 255). 
+
+Wir machen also folgendes: wir suchen nach all den Pixeln, deren Rot- und Gelbwerte über dem Durchschnitt liegen, deren Weißwerte aber unter dem Durchschnitt liegen.
+
+1. Array aus Bild erzeugen:
+   
+   ```python   
+   from PIL import Image
+   import numpy as np
+   import ipdb
+
+
+   img_arr = np.array(Image.open("blume.JPG"))
+   ```
+
+   Unser Array hat die shape (600, 800, 3). D.h. er ist 600 Pixel hoch und 800 Pixel breit. Und jeder Pixel hat 3 Farbwerte.
+
+2. Durchschnitts-RGB-Werte berechnen:
+
+   ```python
+   mean_values = img_arr.mean(axis=1).mean(axis=0)
+   ```
+
+   Die Berechnung der Mittelwerte ist hier etwas trickreich. 
+
+   Im ersten Schritt mitteln wir über die Breite des Arrays (axis=1). Das Ergebnis ist dann ein Array mit der Shape (600, 3). D.h. für jede Zeile unseres Bildes haben wir einen mittleren Rot-, Grün- und Blauwert erhalten. Da wir aber ein Mittel über das gesamte Bild haben wollen, mitteln wir nun auch noch über die Höhe unseres teilweise gemittelten Arrays (axis=0). Das Resultat ist ein Array der shape (3,), der einen mittleren RGB-Wert des gesamten Bildes enthält.
+
+3. 
 
