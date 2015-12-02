@@ -275,6 +275,37 @@ Für axis=1 würde dementsprechend über alle Spalten jeder Zeile gemittelt:
 array([ 6.        ,  8.        ,  2.33333333,  5.33333333])
 ```
 
+## all und any ##
+
+Ähnlich wie sum, mean und var, gibt es für boolsche Arrays die Methoden all und any.
+Dabei gibt all True zurück wenn alle Einträge des Arrays True sind.
+Any gibt True zurück, falls einer der Einträge True ist.
+
+Auch hier können wir wieder das keyword axis angeben, was zur Folge hat, dass in der angegebenen Dimension überprüft wird, ob alle Einträge/mindestens ein Eintrag True sind, und die Dimension dann auf True oder False reduziert wird.
+
+Beispiel:
+
+```python
+bool_array = np.array([[True, False, False], 
+                       [True, True, True], 
+                       [False, False, False]])
+
+print bool_array.any() # True, weil es Einträge im gesamten Array gibt, die True sind
+print bool_array.all() # False, weil es Einträge gibt, die False sind
+print bool_array.any(axis=0) # any wird auf jede Spalte angewendet
+print bool_array.any(axis=1) # any wird auf jede Zeile angewendet
+```
+
+Ausgabe:
+
+```
+True
+False
+[ True  True  True]
+[ True  True False]
+```
+
+
 
 ### [Broadcasting](http://docs.scipy.org/doc/numpy/user/basics.broadcasting.html) ###
 
@@ -561,7 +592,7 @@ bw_image.save("bw_img.jpg")
 
 ## Fortgeschrittenes Beispiel: Blume umfärben ##
 
-In diesem etwas schwierigeren Beispiel wollen wir jetzt die Blume umfärben. Nämlich von gelb zu rot. Als erstes müssen wir dazu die gelben Stellen im Bild finden. Eine kurze <beliebige Suchmaschine>-Suche wird uns zeigen, dass Gelb im RGB-Raum den Wert (255, 255, 0) hat. Wir bekommen also Gelb wenn wir Rot und Grün mischen. Es reicht nun aber nicht, den Bild-Array nur nach Pixeln zu durchsuchen, die hohe Rot- und Gelbwerte haben. Denn dann wäre auch Weiß dabei (255, 255, 255). 
+In diesem etwas schwierigeren Beispiel wollen wir jetzt die Blume umfärben. Nämlich von gelb zu rot. Als erstes müssen wir dazu die gelben Stellen im Bild finden. Eine kurze \<beliebige Suchmaschine\>-Suche wird uns zeigen, dass Gelb im RGB-Raum den Wert (255, 255, 0) hat. Wir bekommen also Gelb wenn wir Rot und Grün mischen. Es reicht nun aber nicht, den Bild-Array nur nach Pixeln zu durchsuchen, die hohe Rot- und Gelbwerte haben. Denn dann wäre auch Weiß dabei (255, 255, 255). 
 
 Wir machen also folgendes: wir suchen nach all den Pixeln, deren Rot- und Gelbwerte über dem Durchschnitt liegen, deren Weißwerte aber unter dem Durchschnitt liegen.
 
@@ -570,23 +601,35 @@ Wir machen also folgendes: wir suchen nach all den Pixeln, deren Rot- und Gelbwe
    ```python   
    from PIL import Image
    import numpy as np
-   import ipdb
 
 
    img_arr = np.array(Image.open("blume.JPG"))
    ```
 
-   Unser Array hat die shape (600, 800, 3). D.h. er ist 600 Pixel hoch und 800 Pixel breit. Und jeder Pixel hat 3 Farbwerte.
+   Unser Array hat die shape (600, 800, 3), denn das Bild ist 600 Pixel hoch und 800 Pixel breit, und jeder Pixel hat 3 Farbwerte.
 
 2. Durchschnitts-RGB-Werte berechnen:
 
    ```python
-   mean_values = img_arr.mean(axis=1).mean(axis=0)
+   mean_rgb = img_arr.mean(axis=1).mean(axis=0)
    ```
 
    Die Berechnung der Mittelwerte ist hier etwas trickreich. 
 
-   Im ersten Schritt mitteln wir über die Breite des Arrays (axis=1). Das Ergebnis ist dann ein Array mit der Shape (600, 3). D.h. für jede Zeile unseres Bildes haben wir einen mittleren Rot-, Grün- und Blauwert erhalten. Da wir aber ein Mittel über das gesamte Bild haben wollen, mitteln wir nun auch noch über die Höhe unseres teilweise gemittelten Arrays (axis=0). Das Resultat ist ein Array der shape (3,), der einen mittleren RGB-Wert des gesamten Bildes enthält.
+   Im ersten Schritt mitteln wir über die Breite des Bild-Arrays (axis=1). Das Ergebnis ist dann ein Array mit der Shape (600, 3). D.h. für jede Zeile unseres Bildes haben wir einen mittleren Rot-, Grün- und Blauwert erhalten. Da wir aber ein Mittel über das gesamte Bild haben wollen, mitteln wir nun auch noch über die Höhe unseres teilweise gemittelten Arrays (axis=0). Das Resultat ist ein Array der shape (3,), der einen mittleren RGB-Wert des gesamten Bildes enthält.
 
-3. 
+Anmerkung: wir hätten natürlich auch erst über die Höhe, und dann über die Breite des Bildes mitteln können.
+
+3. Alle Bildpunkte finden, deren Rot- und Grünwerte über den Durchschnittswerten liegen.
+
+   Da wir nur an den Rot- und Grünwerten interessiert sind, müssen wir nur den Teilarray img_arr[:, :, :2] betrachten. D.h. in diesem Array fehlen die Blauwerte. 
+
+   Schreiben wir nun 
+
+   ```python
+   img_arr[:, :, :2] > mean_rgb[:2]
+   ```
+
+   bekommen wir einen Array mit boolschen Werten zurück (shape: (600, 800, 2)). Diese sind über all dort True, wo entweder der Rot- __oder__ der Grünwert über dem Durchschnittswert liegen. Das ist aber nicht was wir wollen! Wir möchten alle Pixel finden, bei denen sowohl Rot- als auch Grünwert über dem Durchschnitt liegen. Anders gesagt suchen wir in dem oberen boolschen Array alle Pixel, bei denen in der letzten Dimension nur Trues vorkommen.
+   Das erreichen wir, indem wir die Numpy-Methode _all_ verwenden. Dieser kann man eine Dimension mitgeben (mittels _axis_), und sie reduziert diese D
 
