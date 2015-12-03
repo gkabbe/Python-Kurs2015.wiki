@@ -605,6 +605,8 @@ pic_array = 255 - pic_array
 Image.fromarray(pic_array).save("komplementär.jpg")
 ```
 
+<img src="https://raw.githubusercontent.com/gkabbe/Python-Kurs2015/master/images/blume_kompl.jpg" alt="Blume" width="400" height="300"/>
+
 ## Fortgeschrittenes Beispiel: Blume umfärben ##
 
 In diesem etwas schwierigeren Beispiel wollen wir jetzt die Blume umfärben. Nämlich von gelb zu rot. Als erstes müssen wir dazu die gelben Stellen im Bild finden. Eine kurze \<beliebige Suchmaschine\>-Suche wird uns zeigen, dass Gelb im RGB-Raum den Wert (255, 255, 0) hat. Wir bekommen also Gelb wenn wir Rot und Grün mischen. Es reicht nun aber nicht, den Bild-Array nur nach Pixeln zu durchsuchen, die hohe Rot- und Gelbwerte haben. Denn dann wäre auch Weiß dabei (255, 255, 255). 
