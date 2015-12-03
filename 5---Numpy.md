@@ -563,7 +563,7 @@ Ausgabe:
  [ True False False]
  [False False False]]
 ```
-Das Ergebnis ist also wieder ein zweidimensionaler Array.
+Das Ergebnis ist in diesem Beispiel also wieder ein zweidimensionaler Array.
 
 ## Praktisches Beispiel: Bildbearbeitung ##
 
