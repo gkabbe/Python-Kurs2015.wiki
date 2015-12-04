@@ -101,7 +101,7 @@ np.random.uniform(start, end, size=shape)
 
 
 
-### Datentyp eines Arrays ###
+## Datentyp eines Arrays ##
 
 Bisher haben wir Numpy-Arrays erzeugt, ohne uns Gedanken darüber zu machen, welchen Datentyp sie eigentlich besitzen.
 
@@ -202,6 +202,27 @@ Ausgabe:
 ```
 32.0
 ```
+
+### Boolsche Operationen mit Numpy-Arrays ###
+
+Auch boolsche Operationen werden elementweise angewandt.
+
+```python
+arr1 = np.array([[1, 2, 3], [4, 5, 6], [7, 8, 9]])
+arr2 = np.array([[2, 3, 4], [4, 5, 6], [9, 8, 7]])
+
+print arr2 > arr1
+```
+
+Ausgabe:
+
+```
+[[ True  True  True]
+ [False False False]
+ [ True False False]]
+```
+Das Ergebnis ist in diesem Beispiel also wieder ein zweidimensionaler Array.
+
 
 ### Weitere elementweise Operationen ###
 
@@ -311,7 +332,7 @@ False
 
 
 
-### [Broadcasting](http://docs.scipy.org/doc/numpy/user/basics.broadcasting.html) ###
+## [Broadcasting](http://docs.scipy.org/doc/numpy/user/basics.broadcasting.html) ##
 
 Was passiert wenn wir versuchen, zwei Arrays unterschiedlicher Dimensionen miteinander zu addieren/multiplizieren?
 
@@ -439,7 +460,7 @@ array([[2, 1, 0, 3],
        [4, 2, 0, 6]])
 ```
   
-### Neue Dimensionen zu einem Array hinzufügen ###
+## Neue Dimensionen zu einem Array hinzufügen ##
 
 Wie wir gesehen haben, fügt Numpy beim Broadcasten oft neue Dimensionen ein, so dass elementweise Rechenoperationen ausgeführt werden können. In manchen Fällen müssen zusätzliche Dimensionen jedoch auch manuell eingefügt werden. Dazu folgendes Beispiel:
 
@@ -546,24 +567,6 @@ Ausgabe:
  [5 6 7]]
 ```
 
-
-## Boolsche Operationen mit Numpy-Arrays ##
-
-Auch boolsche Operationen werden elementweise angewandt.
-
-```python
-arr1 = np.array([[1, 2, 3], [4, 5, 6], [7, 8, 9]])
-print arr1 < 5
-```
-
-Ausgabe:
-
-```
-[[ True  True  True]
- [ True False False]
- [False False False]]
-```
-Das Ergebnis ist in diesem Beispiel also wieder ein zweidimensionaler Array.
 
 ## Praktisches Beispiel: Bildbearbeitung ##
 
