@@ -544,6 +544,14 @@ Ausgabe:
 [ 4  1 11]
 ```
 
+Diese Operation könnten wir auch in mehreren einzelnen Schritten ausführen:
+
+```python
+print mat[0, -1],
+print mat[0, 0],
+print mat[2, 2]
+```
+
 
 Damit konstruieren wir einen neuen Array mit den Werten mat[0, -1], mat[0, 0] und mat[2, 2]
 
