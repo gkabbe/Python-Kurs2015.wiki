@@ -121,6 +121,11 @@ plt.ylabel("velocity / ms$^{-1}$")
 plt.show()
 ```
 
+Ergebnis:
+
+<img src="https://raw.githubusercontent.com/gkabbe/Python-Kurs2015/master/images/matplotlib/subplot.png" alt="Linie" width="400" height="300"/>
+
+
 Die Argumente, die wir subplot mitgeben sind die Anzahl der Zeilne und die Anzahl der Spalten der subplot-Matrix, sowie die Nummer des aktuellen subplots, den wir bearbeiten.
 In unserem Beispiel kreieren wir zwei subplots in einer Spalte (daher 2, 1).
 
