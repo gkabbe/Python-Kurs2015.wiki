@@ -2,6 +2,8 @@
 
 ## 1D-Plots ##
 
+Siehe auch [offizielles Tutorial von der matplotlib-Seite](http://matplotlib.org/users/pyplot_tutorial.html#pyplot-tutorial)## 
+
 ### Simples Beispiel ###
 
 ```python
@@ -89,6 +91,42 @@ plt.ylabel("Amplitude / meters")
 plt.plot(x, y)
 plt.show()
 ```
+
+Wer Latex beherrscht, kann Latex-Formeln einbinden, indem er/sie sie zwischen zwei Dollar-Zeichen schreibt.
+
+### Subplots ###
+
+Manchmal kann es hilfreich sein, ein paar Schaubilder gleich in einem Plot unterzubringen.
+Wenn wir uns z.B. die Schwingung eines Pendels anschauen, ist es hilfreich, ein Schaubild für die momentane Position des Pendels, und ein weiteres für seine Geschwindigkeit zu plotten.
+Mithilfe des Befehls subplot können wir matplotlib mitteilen, wieviele subplots wir neben- und wieviele übereinander wir haben möchten.
+
+```python
+import matplotlib.pylab as plt
+import numpy as np
+
+time = np.linspace(0, 2*np.pi)
+amplitude = np.sin(time)
+velocity = np.cos(time)
+
+plt.subplot(2, 1, 1) 
+plt.plot(time, amplitude)
+plt.xlabel("time / seconds")
+plt.ylabel("amplitude / meters")
+
+plt.subplot(2, 1, 2)
+plt.plot(time, velocity)
+plt.xlabel("time / seconds")
+plt.ylabel("velocity / ms$^{-1}$")
+
+plt.show()
+```
+
+Die Argumente, die wir subplot mitgeben sind die Anzahl der Zeilne und die Anzahl der Spalten der subplot-Matrix, sowie die Nummer des aktuellen subplots, den wir bearbeiten.
+In unserem Beispiel kreieren wir zwei subplots in einer Spalte (daher 2, 1).
+
+Aufgabe:
+
+* kreieren Sie drei Subplots in einer Zeile
 
 # Noch mehr numerische Methoden mit Scipy #
 
