@@ -257,12 +257,17 @@ parameters, covariance_matrix = curve_fit(fit_function, x, y)
 
 m, y_0 = parameters
 
-plt.plot(x, y, x, m*x+y_0)
+plt.plot(x, y, "x", label="Messwerte")
+plt.plot(x, m*x+y_0, label="Fit")
+plt.legend(loc="upper left")
 plt.show()
 ```
 
+Das Ergebnis sieht dann so aus:
+
 <img src="https://raw.githubusercontent.com/gkabbe/Python-Kurs2015/master/images/matplotlib/curve_fit_linear.png" alt="Linie" width="400" height="300"/>
 
+Als kleines Feature wurde jedem Plot noch ein Label mitgegeben, und anschließend eine kleine Legende hinzugefügt.
 
 Ein Blick in die [Dokumentation](http://docs.scipy.org/doc/scipy/reference/):
 
