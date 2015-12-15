@@ -159,6 +159,34 @@ mit dem Ergebnis
 
 Wir sehen also, dass 8 Buchstaben nur ein einziges Mal im Text auftauchen, und es nur einen einzigen Buchstaben gibt, der 12 Mal im Text erscheint.
 
+### Text in Schaubilder einfügen ###
+
+Möchten wir im obigen Beispiel z.B. kenntlich machen, dass der einzelne Buchstabe, der im gesamten Text zwölfmal vorkommt, der Buchstabe "e" ist, können wir das folgendermaßen machen.
+
+Vor plt.show() schreiben wir noch:
+
+
+```python
+plt.text(12, .5, "e", fontdict=dict(color="red", fontsize=25)) 
+```
+
+Mit dem Ergebnis
+
+
+<img src="https://raw.githubusercontent.com/gkabbe/Python-Kurs2015/master/images/matplotlib/histo_text.png" alt="Linie" width="400" height="300"/>
+
+
+Damit wird an die Koordinate 12, 2 in unserem Schaubild der Buchstabe "e" geschrieben.
+
+Möchten wir einen Pfeil benutzen, um auf den zugehörigen Balken zu zeigen benutzen wir statt plt.text plt.annotate:
+
+```python
+plt.annotate("Buchstabe 'e'", xy=(12, 1), xytext=(10, 3.5), 
+             arrowprops=dict(facecolor='black', shrink=0.05))
+```
+
+
+
 # Noch mehr numerische Methoden mit Scipy #
 
 Ein Blick in die [Dokumentation](http://docs.scipy.org/doc/scipy/reference/):
