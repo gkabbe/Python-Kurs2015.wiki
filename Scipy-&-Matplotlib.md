@@ -186,6 +186,24 @@ plt.annotate("Buchstabe 'e'", xy=(12, 1), xytext=(10, 3.5),
 ```
 
 
+<img src="https://raw.githubusercontent.com/gkabbe/Python-Kurs2015/master/images/matplotlib/histo_arrow.png" alt="Linie" width="400" height="300"/>
+
+### Logarithmische Achsen ###
+
+Beim Plotten von exponentiellen Funktionen, sind halblogarithmische Darstellungen sehr hilfreich. In matplotlib lässt sich das mithilfe von xscale oder yscale einstellen.
+
+```python
+x = np.linspace(0, 100)
+y = np.exp(-x)
+
+plt.yscale("log")
+plt.plot(x, y)
+plt.show()
+```
+
+
+<img src="https://raw.githubusercontent.com/gkabbe/Python-Kurs2015/master/images/matplotlib/halblog.png" alt="Linie" width="400" height="300"/>
+
 
 # Noch mehr numerische Methoden mit Scipy #
 
