@@ -242,7 +242,7 @@ Beispiel 1: Lineares Fitten:
 ```python
 import matplotlib.pylab as plt
 import numpy as np
-
+from scipy.optimize import curve_fit
 
 
 x = np.linspace(0, 10)
@@ -259,6 +259,10 @@ m, y_0 = parameters
 
 plt.plot(x, y, x, m*x+y_0)
 plt.show()
+```
+
+<img src="https://raw.githubusercontent.com/gkabbe/Python-Kurs2015/master/images/matplotlib/curve_fit_linear.png" alt="Linie" width="400" height="300"/>
+
 
 Ein Blick in die [Dokumentation](http://docs.scipy.org/doc/scipy/reference/):
 
