@@ -77,6 +77,19 @@ Das Ergebnis ist ein Sinus mit zwei Perioden:
 
 <img src="https://raw.githubusercontent.com/gkabbe/Python-Kurs2015/master/images/matplotlib/sinus.png" alt="Linie" width="400" height="300"/>
 
+### Achsen beschriften ###
+
+Da uns der Professor in regelmäßigen Abständen schon das Protokoll um die Ohren gehauen hat wenn die Achsenbeschriftung fehlte, wollen wir diesmal besonders ordentlich sein.
+
+Achsenbeschriftungen fügen wir hinzu mittels:
+
+```python
+plt.xlabel("Time / seconds")
+plt.ylabel("Amplitude / meters")
+plt.plot(x, y)
+plt.show()
+```
+
 # Noch mehr numerische Methoden mit Scipy #
 
 Ein Blick in die [Dokumentation](http://docs.scipy.org/doc/scipy/reference/):
