@@ -204,9 +204,27 @@ plt.show()
 
 <img src="https://raw.githubusercontent.com/gkabbe/Python-Kurs2015/master/images/matplotlib/halblog.png" alt="Linie" width="400" height="300"/>
 
+### Fehlerbalken ###
 
-# Noch mehr numerische Methoden mit Scipy #
+Haben wir Datenpunkte mit Fehlerintervallen, können wir diese mittels plt.errorbars plotten:
+
+```python
+x = np.linspace(0, 10)
+y = 3*x + np.random.uniform(-3, 3, size=x.shape)
+y_err = 5.0
+plt.errorbar(x, y, y_err)
+plt.show()
+```
+
+Ergebnis
+
+<img src="https://raw.githubusercontent.com/gkabbe/Python-Kurs2015/master/images/matplotlib/errorbars.png" alt="Linie" width="400" height="300"/>
+
+y_err darf auch ein Array mit der gleichen Länge wie x und y sein.
+
+
+# Numerik mit Numpy & Scipy #
 
 Ein Blick in die [Dokumentation](http://docs.scipy.org/doc/scipy/reference/):
 
-* 
+
