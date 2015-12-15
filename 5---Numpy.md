@@ -580,7 +580,7 @@ Ausgabe:
 
 Das Modul PIL erlaubt uns, Bilder einzulesen, und als Numpy-Array zu bearbeiten.
 
-<img src="https://raw.githubusercontent.com/gkabbe/Python-Kurs2015/master/images/blume.JPG" alt="Blume" width="400" height="300"/>
+<img src="https://raw.githubusercontent.com/gkabbe/Python-Kurs2015/master/images/numpy/blume.JPG" alt="Blume" width="400" height="300"/>
 
 ```python
 from PIL import Image
@@ -606,7 +606,7 @@ bw_image = Image.fromarray(black_white)
 bw_image.save("bw_img.jpg")
 ```
 
-<img src="https://raw.githubusercontent.com/gkabbe/Python-Kurs2015/master/images/blume_bw.jpg" alt="Blume" width="400" height="300"/>
+<img src="https://raw.githubusercontent.com/gkabbe/Python-Kurs2015/master/images/numpy/blume_bw.jpg" alt="Blume" width="400" height="300"/>
 
 Ein schöner Effekt kann auch erzielt werden, indem wir die Intensität jedes Farbwertes umdrehen.
 
@@ -616,7 +616,7 @@ pic_array = 255 - pic_array
 Image.fromarray(pic_array).save("komplementär.jpg")
 ```
 
-<img src="https://raw.githubusercontent.com/gkabbe/Python-Kurs2015/master/images/blume_kompl.jpg" alt="Blume" width="400" height="300"/>
+<img src="https://raw.githubusercontent.com/gkabbe/Python-Kurs2015/master/images/numpy/blume_kompl.jpg" alt="Blume" width="400" height="300"/>
 
 ## Fortgeschrittenes Beispiel: Blume umfärben ##
 
@@ -701,7 +701,7 @@ Image.fromarray(img_arr).save("blume_rot.jpg")
 Und das Ergebnis ist...
 
 
-<img src="https://raw.githubusercontent.com/gkabbe/Python-Kurs2015/master/images/blume_halbrot.jpg" alt="Blume" width="400" height="300"/>
+<img src="https://raw.githubusercontent.com/gkabbe/Python-Kurs2015/master/images/numpy/blume_halbrot.jpg" alt="Blume" width="400" height="300"/>
 
 ... noch nicht ganz das, was wir uns erhofft hatten. Hier kommt nun ein bisschen Heuristik ins Spiel. Wenn wir die Zeile
 
@@ -717,6 +717,6 @@ where_is_yellow = (img_arr[:, :, :2] > 0.6*mean_rgb[:2]).all(axis=2)
 
 Sieht das Ergebnis...
 
-<img src="https://raw.githubusercontent.com/gkabbe/Python-Kurs2015/master/images/blume_rot.jpg" alt="Blume" width="400" height="300"/>
+<img src="https://raw.githubusercontent.com/gkabbe/Python-Kurs2015/master/images/numpy/blume_rot.jpg" alt="Blume" width="400" height="300"/>
 
 ...schon wesentlich besser aus. Durch das Heruntersetzen des benötigten Gelbwertes werden nun zwar auch die Schatten rot gefärbt, aber das kann auch als Feature statt als Bug betrachtet werden...
