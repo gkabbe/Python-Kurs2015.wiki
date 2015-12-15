@@ -19,7 +19,7 @@ plt.show()
 Resultat ist dann diese Linie:
 
 
-<img src="https://raw.githubusercontent.com/gkabbe/Python-Kurs2015/master/images/matplotlib/figure_1.png" alt="Linie" width="400" height="300"/>
+<img src="https://raw.githubusercontent.com/gkabbe/Python-Kurs2015/master/images/matplotlib/figure_1.png" alt="Linie" width="600" height="450"/>
 
 Möchten wir, dass Matplotlib keine durchgezogene Linie zeichnet, geben wir der plot-Funktion noch folgendes Argument mit:
 
@@ -29,7 +29,7 @@ plt.plot(x, y, 'o')
 
 Dann plottet Matplotlib nur die einzelnen Datenpunkte, ohne sie miteinander zu verbinden:
 
-<img src="https://raw.githubusercontent.com/gkabbe/Python-Kurs2015/master/images/matplotlib/figure_1_dots.png" alt="Linie" width="400" height="300"/>
+<img src="https://raw.githubusercontent.com/gkabbe/Python-Kurs2015/master/images/matplotlib/figure_1_dots.png" alt="Linie" width="600" height="450"/>
 
 Das letzte Argument ist der Formatstring. Mit diesem können wir Farbe, Punkt- und Linienstil bestimmen.
 
@@ -77,7 +77,7 @@ plt.show()
 
 Das Ergebnis ist ein Sinus mit zwei Perioden:
 
-<img src="https://raw.githubusercontent.com/gkabbe/Python-Kurs2015/master/images/matplotlib/sinus.png" alt="Linie" width="400" height="300"/>
+<img src="https://raw.githubusercontent.com/gkabbe/Python-Kurs2015/master/images/matplotlib/sinus.png" alt="Linie" width="600" height="450"/>
 
 ### Achsen beschriften ###
 
@@ -123,7 +123,7 @@ plt.show()
 
 Ergebnis:
 
-<img src="https://raw.githubusercontent.com/gkabbe/Python-Kurs2015/master/images/matplotlib/subplot.png" alt="Linie" width="400" height="300"/>
+<img src="https://raw.githubusercontent.com/gkabbe/Python-Kurs2015/master/images/matplotlib/subplot.png" alt="Linie" width="600" height="450"/>
 
 
 Die Argumente, die wir subplot mitgeben sind die Anzahl der Zeilne und die Anzahl der Spalten der subplot-Matrix, sowie die Nummer des aktuellen subplots, den wir bearbeiten.
@@ -155,7 +155,7 @@ plt.show()
 
 mit dem Ergebnis
 
-<img src="https://raw.githubusercontent.com/gkabbe/Python-Kurs2015/master/images/matplotlib/histogram.png" alt="Linie" width="400" height="300"/>
+<img src="https://raw.githubusercontent.com/gkabbe/Python-Kurs2015/master/images/matplotlib/histogram.png" alt="Linie" width="600" height="450"/>
 
 Wir sehen also, dass 8 Buchstaben nur ein einziges Mal im Text auftauchen, und es nur einen einzigen Buchstaben gibt, der 12 Mal im Text erscheint.
 
@@ -173,7 +173,7 @@ plt.text(12, .5, "e", fontdict=dict(color="red", fontsize=25))
 Mit dem Ergebnis
 
 
-<img src="https://raw.githubusercontent.com/gkabbe/Python-Kurs2015/master/images/matplotlib/histo_text.png" alt="Linie" width="400" height="300"/>
+<img src="https://raw.githubusercontent.com/gkabbe/Python-Kurs2015/master/images/matplotlib/histo_text.png" alt="Linie" width="600" height="450"/>
 
 
 Damit wird an die Koordinate 12, 2 in unserem Schaubild der Buchstabe "e" geschrieben.
@@ -186,7 +186,7 @@ plt.annotate("Buchstabe 'e'", xy=(12, 1), xytext=(10, 3.5),
 ```
 
 
-<img src="https://raw.githubusercontent.com/gkabbe/Python-Kurs2015/master/images/matplotlib/histo_arrow.png" alt="Linie" width="400" height="300"/>
+<img src="https://raw.githubusercontent.com/gkabbe/Python-Kurs2015/master/images/matplotlib/histo_arrow.png" alt="Linie" width="600" height="450"/>
 
 ### Logarithmische Achsen ###
 
@@ -202,7 +202,7 @@ plt.show()
 ```
 
 
-<img src="https://raw.githubusercontent.com/gkabbe/Python-Kurs2015/master/images/matplotlib/halblog.png" alt="Linie" width="400" height="300"/>
+<img src="https://raw.githubusercontent.com/gkabbe/Python-Kurs2015/master/images/matplotlib/halblog.png" alt="Linie" width="600" height="450"/>
 
 ### Fehlerbalken ###
 
@@ -218,7 +218,7 @@ plt.show()
 
 Ergebnis:
 
-<img src="https://raw.githubusercontent.com/gkabbe/Python-Kurs2015/master/images/matplotlib/errorbars.png" alt="Linie" width="400" height="300"/>
+<img src="https://raw.githubusercontent.com/gkabbe/Python-Kurs2015/master/images/matplotlib/errorbars.png" alt="Linie" width="600" height="450"/>
 
 y_err darf auch ein Array mit der gleichen Länge wie x und y sein.
 
@@ -265,7 +265,7 @@ plt.show()
 
 Das Ergebnis sieht dann so aus:
 
-<img src="https://raw.githubusercontent.com/gkabbe/Python-Kurs2015/master/images/matplotlib/curve_fit_linear.png" alt="Linie" width="400" height="300"/>
+<img src="https://raw.githubusercontent.com/gkabbe/Python-Kurs2015/master/images/matplotlib/curve_fit_linear.png" alt="Linie" width="600" height="450"/>
 
 Als kleines Feature wurde jedem Plot noch ein Label mitgegeben, und anschließend eine kleine Legende hinzugefügt.
 
