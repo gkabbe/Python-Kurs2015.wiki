@@ -216,7 +216,7 @@ plt.errorbar(x, y, y_err)
 plt.show()
 ```
 
-Ergebnis
+Ergebnis:
 
 <img src="https://raw.githubusercontent.com/gkabbe/Python-Kurs2015/master/images/matplotlib/errorbars.png" alt="Linie" width="400" height="300"/>
 
@@ -224,6 +224,41 @@ y_err darf auch ein Array mit der gleichen Länge wie x und y sein.
 
 
 # Numerik mit Numpy & Scipy #
+
+## Optimierungsprobleme ##
+
+Unter scipy.optimize finden 
+
+### Least-Squares-Fitting ###
+
+Das vermutlich häufigste Optimierungsproblem ist das Fitten einer Funktion an Messpunkte.
+
+Scipy bietet dafür die Funktion _curve_fit_ an.
+
+Als Eingabe erwartet _curve_fit_ die Funktion, die an die Messdaten gefittet werden soll, sowie die Messwerte als x- und y-Werte.
+
+Beispiel 1: Lineares Fitten:
+
+```python
+import matplotlib.pylab as plt
+import numpy as np
+
+
+
+x = np.linspace(0, 10)
+y = 3*x + np.random.uniform(-3, 3, size=x.shape) 
+# wir simulieren uns unsere eigenen Messwerte, indem wir eine lineare Funktion mit leichtem Rauschen versehen
+
+
+def fit_function(x, m, y_0):
+    return m*x + y_0
+
+parameters, covariance_matrix = curve_fit(fit_function, x, y)
+
+m, y_0 = parameters
+
+plt.plot(x, y, x, m*x+y_0)
+plt.show()
 
 Ein Blick in die [Dokumentation](http://docs.scipy.org/doc/scipy/reference/):
 
