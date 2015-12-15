@@ -128,6 +128,32 @@ Aufgabe:
 
 * kreieren Sie drei Subplots in einer Zeile
 
+### Histogramme ###
+
+Auch Histogramme lassen sich sehr komfortabel in matplotlib erstellen.
+Als Beispiel machen wir mal wieder etwas Buchstaben-Statistik:
+
+```python
+import matplotlib.pylab as plt
+import numpy as np
+from collection import Counter
+
+text = "Beliebiger Beispieltext um einige Buchstaben für unser Histogramm zu bekommen"
+c = Counter(text.lower())
+
+counts = c.values()
+plt.hist(counts, bins=np.arange(min(counts)-0.5, max(counts)+1.5))
+plt.xlabel("Vorkommen im Text")
+plt.ylabel("Anzahl Buchstaben")
+plt.show()
+```
+
+mit dem Ergebnis
+
+<img src="https://raw.githubusercontent.com/gkabbe/Python-Kurs2015/master/images/matplotlib/histogram.png" alt="Linie" width="400" height="300"/>
+
+Wir sehen also, dass 8 Buchstaben nur ein einziges Mal im Text auftauchen, und es nur einen einzigen Buchstaben gibt, der 12 Mal im Text erscheint.
+
 # Noch mehr numerische Methoden mit Scipy #
 
 Ein Blick in die [Dokumentation](http://docs.scipy.org/doc/scipy/reference/):
