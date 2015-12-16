@@ -223,6 +223,11 @@ Ergebnis:
 y_err darf auch ein Array mit der gleichen Länge wie x und y sein.
 
 
+### 3D Plots ###
+
+http://matplotlib.org/mpl_toolkits/mplot3d/tutorial.html
+
+
 # Numerik mit Numpy & Scipy #
 
 ## Optimierungsprobleme ##
