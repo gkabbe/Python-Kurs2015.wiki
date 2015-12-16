@@ -71,7 +71,7 @@ Image.fromarray(riddle).save("solution.png")
 
 ## Inverse einer Matrix ##
 
-* Schreiben Sie eine Funktion, die die Inverse einer 2D Matrix berechnet.
+* Schreiben Sie eine Funktion, die die Inverse einer 2x2 Matrix berechnet.
 
 * Schreiben Sie eine Funktion, die die Adjunkte einer beliebigen (quadratischen) Matrix bestimmt
 
