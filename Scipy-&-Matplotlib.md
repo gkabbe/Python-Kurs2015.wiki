@@ -269,6 +269,30 @@ Das Ergebnis sieht dann so aus:
 
 Als kleines Feature wurde jedem Plot noch ein Label mitgegeben, und anschließend eine kleine Legende hinzugefügt.
 
+
+Auch kompliziertere, nichtlineare Funktionen lassen sich fitten:
+In diesem Beispiel erzeugen wir leicht verrauschte Sinus-Pseudomessdaten und versuchen per Fit die Parameter zu bestimmen.
+
+```python
+x = np.linspace(-2*np.pi, 2*np.pi)
+y = 3.5 * np.sin(1.7*x) + np.random.uniform(-1, 1, size=x.shape)
+
+def fit_func(x, a, omega):
+    return a*np.sin(omega*x)
+
+(a, omega), _ = curve_fit(fit_func, x, y, p0=[1, 1])
+plt.plot(x, y, 'x')
+plt.plot(x, fit_func(x, a, omega))
+plt.show()
+print a, omega
+```
+
+Das Resultat lässt leider noch zu wünschen übrig:
+
+
+<img src="https://raw.githubusercontent.com/gkabbe/Python-Kurs2015/master/images/matplotlib/curve_fit_nonlinear.png" alt="Linie" width="600" height="450"/>
+
+
 Ein Blick in die [Dokumentation](http://docs.scipy.org/doc/scipy/reference/):
 
 
