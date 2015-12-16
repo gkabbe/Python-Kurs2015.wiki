@@ -280,7 +280,7 @@ y = 3.5 * np.sin(1.7*x) + np.random.uniform(-1, 1, size=x.shape)
 def fit_func(x, a, omega):
     return a*np.sin(omega*x)
 
-(a, omega), _ = curve_fit(fit_func, x, y, p0=[1, 1])
+(a, omega), _ = curve_fit(fit_func, x, y)
 plt.plot(x, y, 'x')
 plt.plot(x, fit_func(x, a, omega))
 plt.show()
@@ -291,6 +291,20 @@ Das Resultat lässt leider noch zu wünschen übrig:
 
 
 <img src="https://raw.githubusercontent.com/gkabbe/Python-Kurs2015/master/images/matplotlib/curve_fit_nonlinear.png" alt="Linie" width="600" height="450"/>
+
+und unsere erhaltenen Parameter sind a = -0.736183524681 und omega = 1.03897143312.
+
+Die Resultate von nichtlinearen Fits hängen leider oft stark von den "initial guesses" der Parameter ab!
+
+Wenn wir aber der curve_fit Funktion mittels _p0_ noch bessere Startparameter mitgeben:
+
+```python
+(a, omega), _ = curve_fit(fit_func, x, y, p0=[3.0, 1.3])
+```
+
+schafft es der Algorithmus besser, das Minimum der Summe der Fehlerquadrate zu finden, und wir erhalten die Parameter a = 3.54570144344 und omega = 1.6905459317.
+
+<img src="https://raw.githubusercontent.com/gkabbe/Python-Kurs2015/master/images/matplotlib/curve_fit_nonlinear_better.png" alt="Linie" width="600" height="450"/>
 
 
 Ein Blick in die [Dokumentation](http://docs.scipy.org/doc/scipy/reference/):
