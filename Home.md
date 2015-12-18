@@ -11,3 +11,5 @@
 ### [Module und Exceptions](https://github.com/gkabbe/Python-Kurs2015/wiki/4-Module-&-Exceptions) ###
 
 ### [Numpy](https://github.com/gkabbe/Python-Kurs2015/wiki/5---Numpy)
+
+### [Matplotlib & Scipy](https://github.com/gkabbe/Python-Kurs2015/wiki/Scipy-&-Matplotlib)
