@@ -11,7 +11,7 @@ Um etwas Übung im _Data-Crunching_ zu bekommen, analysieren wir heute diverse W
 ### FTP und Zip ###
 
 Die Daten werden vom Deutschen Wetterdienst über ftp (file transfer protocol) angeboten. Der einfachste Weg ist in diesem Fall, sie mithilfe des Browsers zu suchen, herunterzuladen und zu entpacken. 
-Sie liegen unter ftp://ftp-cdc.dwd.de/pub/CDC/observations_germany/climate/monthly/kl/historical/monatswerte_01957_19510101_20141231_hist.zip zum Download bereit.
+Sie liegen unter ftp://ftp-cdc.dwd.de/pub/CDC/observations_germany/climate/daily/kl/historical/tageswerte_01957_19510101_20141231_hist.zip zum Download bereit.
 
 Für Interessierte wird hier aber auch gezeigt, wie das ganze in Python bewerkstelligt werden kann.
 
@@ -30,15 +30,15 @@ ftp.login()
 Nun wechseln wir in das Verzeichnis, in der die gesuchten Messdaten liegen:
 
 ```python
-filepath = "/pub/CDC/observations_germany/climate/monthly/kl/historical/"
+filepath = "/pub/CDC/observations_germany/climate/daily/kl/historical/"
 ftp.cwd(filepath)
 ```
 
 und laden sie auf unseren Rechner:
 
 ```python
-filename = "monatswerte_01957_19510101_20141231_hist.zip"
-with open("daten.zip", "wb") as f:
+filename = "tageswerte_01957_19510101_20141231_hist.zip"
+with open(filename, "wb") as f:
     ftp.retrbinary("RETR " + filename, f.write)
 ```
 
@@ -56,7 +56,7 @@ Achtung, dabei werden die Daten direkt in das Verzeichnis entpackt, von dem der 
 
 Pandas ist ein Modul, das viel Hilfsfunktionalität bringt, um diverse Datenformate auszuwerten. Auch für Zeitserien ist es sehr hilfreich.
 
-* Öffnen Sie die Datei "produkt_monat_Monatswerte_19510101_20141231_01957.txt" mithilfe von Pandas unter dem Namen _data_. Benutzen Sie dafür die Methode pandas.read_csv. Denken Sie daran, den Delimiter festzulegen!
+* Öffnen Sie die Datei "produkt_klima_Tageswerte_19510101_20141231_01957.txt" mithilfe von Pandas unter dem Namen _data_. Benutzen Sie dafür die Methode pandas.read_csv. Denken Sie daran, den Delimiter festzulegen!
 
 * Betrachten Sie nun die diversen Methoden und Attribute des neu erzeugten Objekts _data_. Betrachten Sie data.columns und vergleichen Sie mit den Spalten der csv Datei.
 
@@ -70,4 +70,16 @@ Pandas ist ein Modul, das viel Hilfsfunktionalität bringt, um diverse Datenform
 
   ```python
   data.Spaltenname
+  ```
+
+  Betrachten Sie die Spalte LUFTTEMPERATUR. Beim Plotten der Werte wird Ihnen auffallen, dass einige davon fehlerhaft sind. Suchen Sie nach den fehlerhaften Werten mittels
+
+  ```python
+  bad_data = data.LUFTTEMPERATUR <= -500
+  ```
+
+  Die Syntax ist ähnlich zu der in Numpy. bad_data ist eine Serie (Instanz einer Panda-Klasse ähnlich zu einer Liste) mit boolschen Werten. Um auf alle Reihen von data zuzugreifen, für die die Lufttemperatur kleiner als -500 ist, schreiben wir dann
+
+  ```python
+  data[bad_data]
   ```
