@@ -50,3 +50,24 @@ with zipfile.ZipFile(filename) as zf:
 ```
 
 Achtung, dabei werden die Daten direkt in das Verzeichnis entpackt, von dem der Python-Interpreter gestartet wurde!
+
+
+## Auswertung mit Pandas ##
+
+Pandas ist ein Modul, das viel Hilfsfunktionalität bringt, um diverse Datenformate auszuwerten. Auch für Zeitserien ist es sehr hilfreich.
+
+* Öffnen Sie die Datei "produkt_monat_Monatswerte_19510101_20141231_01957.txt" mithilfe von Pandas unter dem Namen _data_. Benutzen Sie dafür die Methode pandas.read_csv. Denken Sie daran, den Delimiter festzulegen!
+
+* Betrachten Sie nun die diversen Methoden und Attribute des neu erzeugten Objekts _data_. Betrachten Sie data.columns und vergleichen Sie mit den Spalten der csv Datei.
+
+* Sie können auf einzelne Spalten über den Namen zugreifen. Das geht entweder mittels
+  
+  ```python
+  data["Spaltenname"]
+  ```
+
+  oder
+
+  ```python
+  data.Spaltenname
+  ```
