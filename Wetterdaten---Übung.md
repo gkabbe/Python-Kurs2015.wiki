@@ -41,3 +41,12 @@ filename = "monatswerte_01957_19510101_20141231_hist.zip"
 with open("daten.zip", "wb") as f:
     ftp.retrbinary("RETR " + filename, f.write)
 ```
+
+Um die Daten nun noch aus dem Zip-Archiv zu extrahieren, benutzen wir
+
+```python
+with zipfile.ZipFile(filename) as zf:
+    zf.extractall()
+```
+
+Achtung, dabei werden die Daten direkt in das Verzeichnis entpackt, von dem der Python-Interpreter gestartet wurde!
