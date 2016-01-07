@@ -78,8 +78,12 @@ Pandas ist ein Modul, das viel Hilfsfunktionalität bringt, um diverse Datenform
   bad_data = data.LUFTTEMPERATUR <= -500
   ```
 
-  Die Syntax ist ähnlich zu der in Numpy. bad_data ist eine Serie (Instanz einer Panda-Klasse ähnlich zu einer Liste) mit boolschen Werten. Um auf alle Reihen von data zuzugreifen, für die die Lufttemperatur kleiner als -500 ist, schreiben wir dann
+  Die Syntax ist ähnlich zu der in Numpy. bad_data ist eine Serie (Instanz einer Panda-Klasse ähnlich zu einer Liste) mit boolschen Werten. Um auf alle Reihen von data zuzugreifen, für die die Lufttemperatur größer als -500 ist, schreiben wir dann
 
   ```python
-  data[bad_data]
+  good_data = data[data.LUFTTEMPERATUR > -500]
   ```
+
+  * Testen Sie, ob Sie tatsächlich die richtigen Werte herausgefiltert haben, indem Sie die Lufttemperaturwerte plotten. Es sollten nun keine Ausreißer nach -999 vorhanden sein
+
+  * Um als x-Achse das Messdatum verwenden zu können, benutzen Sie die Funktion pandas.to_datetime, die Sie auf die Spalte "MESS_DATUM" anwenden. Mittels data.MESS_DATUM = pandas.to_datetime.... können Sie so aus den Integerwerten Datum-Objekte erstellen, die Matplotlib dann korrekt plotten kann.
