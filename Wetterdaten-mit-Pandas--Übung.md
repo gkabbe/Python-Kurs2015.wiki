@@ -84,6 +84,6 @@ Pandas ist ein Modul, das viel Hilfsfunktionalität bringt, um diverse Datenform
   good_data = data[data.LUFTTEMPERATUR > -500]
   ```
 
-  * Testen Sie, ob Sie tatsächlich die richtigen Werte herausgefiltert haben, indem Sie die Lufttemperaturwerte plotten. Es sollten nun keine Ausreißer nach -999 vorhanden sein
+* Testen Sie, ob Sie tatsächlich die richtigen Werte herausgefiltert haben, indem Sie die Lufttemperaturwerte plotten. Es sollten nun keine Ausreißer nach -999 vorhanden sein
 
-  * Um als x-Achse das Messdatum verwenden zu können, benutzen Sie die Funktion pandas.to_datetime, die Sie auf die Spalte "MESS_DATUM" anwenden. Mittels data.MESS_DATUM = pandas.to_datetime.... können Sie so aus den Integerwerten Datum-Objekte erstellen, die Matplotlib dann korrekt plotten kann.
+* Um als x-Achse das Messdatum verwenden zu können, benutzen Sie die Funktion pandas.to_datetime, die Sie auf die Spalte "MESS_DATUM" anwenden. Mittels data.MESS_DATUM = pandas.to_datetime.... können Sie so aus den Integerwerten Datum-Objekte erstellen, die Matplotlib dann korrekt plotten kann.
