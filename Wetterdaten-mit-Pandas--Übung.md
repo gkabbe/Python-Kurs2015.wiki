@@ -89,3 +89,11 @@ Pandas ist ein Modul, das viel Hilfsfunktionalität bringt, um diverse Datenform
 * Um als x-Achse das Messdatum verwenden zu können, benutzen Sie die Funktion pandas.to_datetime, die Sie auf die Spalte "MESS_DATUM" anwenden. Mittels data.MESS_DATUM = pandas.to_datetime.... können Sie so aus den Integerwerten Datum-Objekte erstellen, die Matplotlib dann korrekt plotten kann.
 
 * Benutzen Sie scipy.optimize.curve_fit, um einen Temperaturtrend zu fitten. Um wieviel Grad nimmt die Temperatur pro Jahrzehnt in etwa zu?
+
+* In welchen Jahren hat es im Februar nicht geschneit? Sie können data.itertuples() benutzen, um über die Zeilen zu iterieren
+
+* Bestimmen Sie die Höchsttemperaturen im August für alle Jahre
+
+* Bestimmen Sie die Tiefsttemperatur jedes Januars
+
+* In welchem Jahr war die Differenz zwischen Höchst- und Tiefsttemperatur am größten?
