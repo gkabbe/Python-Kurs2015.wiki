@@ -2,7 +2,7 @@
 
 ## 1D-Plots ##
 
-Siehe auch [offizielles Tutorial von der matplotlib-Seite](http://matplotlib.org/users/pyplot_tutorial.html#pyplot-tutorial)## 
+Siehe auch [offizielles Tutorial von der matplotlib-Seite](http://matplotlib.org/users/pyplot_tutorial.html#pyplot-tutorial)
 
 ### Simples Beispiel ###
 
