@@ -97,3 +97,11 @@ Pandas ist ein Modul, das viel Hilfsfunktionalität bringt, um diverse Datenform
 * Bestimmen Sie die Tiefsttemperatur jedes Januars
 
 * In welchem Jahr war die Differenz zwischen Höchst- und Tiefsttemperatur am größten?
+
+* In welchem Monat regnet es im Durchschnitt am meisten?
+
+* In welchem Monat scheint durchschnittlich am längsten die Sonne
+
+* An welchem Tag regnet es durchschnittlich am meisten?
+
+* Schreiben Sie ein Skript, das für zwei Städtenamen die Daten vom Deutschen Wetterdienst herunterlädt und überprüft, in welcher Stadt der Niederschlag im Durchschnitt höher ist
