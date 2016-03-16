@@ -214,6 +214,65 @@ Ausgabe:
 * Was gibt die Funktion _polynom_creator_ zurück?
 * Was gibt die Funktion _polynom_ zurück?
 
+## Scope -- Der Geltungsbereich von Variablen ##
+
+Was passiert in folgendem Beispiel?
+
+```python
+x = 0
+
+def f():
+    x = 7
+    print "x wurde gesetzt auf", x
+
+print "vor Ausführung von f: x =", x
+f()
+print "nach Ausführung von f: x =", x
+```
+
+Es sieht so aus, als würde die Funktion f unsere zuvor deklarierte Variable x ändern.
+Tatsächlich ist die Ausgabe aber 
+
+```
+vor Ausführung von f: x = 0
+x wurde gesetzt auf 7
+nach Ausführung von f: x = 0
+```
+
+Der Grund für dieses Verhalten ist, dass Python dafür sorgt, dass Funktionen nicht aus Versehen globale Variablen (d.h. Variablen, die auf oberster Ebene definiert wurden) ändert.
+Damit die globale Variable x nicht überschrieben wird, legt Python eine weitere Variable x an, die nur innerhalb der Funktion f Gültigkeit hat. Nach Verlassen der Funktion existiert diese nicht mehr, und es existiert nur noch das globale x.
+
+
+Ein anderes Beispiel:
+
+```python
+x = 0
+
+def f():
+    print "x hat den Wert:", x
+
+f()
+```
+
+In diesem Beispiel haben wir innerhalb von f keine Variable x definiert. Dennoch funktioniert der Code. Python merkt in diesem Fall nämlich, dass keine lokale Variable x existiert und schaut deshalb nach, ob es eine globale Variable gibt.
+
+
+Aber Vorsicht: sobald irgendwo in der Funktion auch eine Variable x auftaucht, existiert diese lokal, und Python wird nicht mehr im globalen Scope nach x suchen:
+
+```python
+x = 0
+
+def f():
+    if False:
+        x = 7
+    print "x hat den Wert:", x
+
+f()
+```
+
+Obwohl der Code nach der if-Bedingung niemals ausgeführt wird, sorgt er dafür, dass x nun lokal existiert.
+Allerdings wird dem lokalen x nie ein Wert zugewiesen, weshalb das obige Beispiel mit einer Fehlermeldung endet.
+
 ## Funktions-Wrapper ##
 
 Dass wir Funktionen wie Objekte anderen Funktionen übergeben dürfen, eröffnet uns nun ganz neue Möglichkeiten.
