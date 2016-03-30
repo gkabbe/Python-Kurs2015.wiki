@@ -23,3 +23,27 @@ ausgeben.
 
 Das Linux-Dateisystem besteht aus Dateien und Ordnern. Ganz ähnlich wie man das auch von Windows kennt.
 
+Um nun per Kommandozeile Dateien und Ordner anzulegen oder zu betrachten, gibt es diverse Befehle:
+
+## Wo bin ich? ##
+
+Starten wir die Kommandozeile, befinden wir uns an einem ganz bestimmten Ordnerpfad. Diesen können wir sehen wenn wir den Befehl
+```
+pwd
+````
+eingeben. Es sollte dann soetwas wie
+
+```
+/home/<username>/
+```
+erscheinen (wobei statt <username> der jeweilige Accountname zu sehen ist).
+
+## Inhalt eines Ordners betrachten ##
+
+
+
+## Ordner erstellen ##
+
+Ein Ordner lässt sich mithilfe von
+
+
