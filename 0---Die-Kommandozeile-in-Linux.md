@@ -37,13 +37,44 @@ eingeben. Es sollte dann soetwas wie
 /home/<username>/
 ```
 erscheinen (wobei statt <username> der jeweilige Accountname zu sehen ist).
+pwd steht übrigens für "print working directory", was soviel heißt wie: "gib den Namen des aktuellen Verzeichnisses aus".
 
 ## Inhalt eines Ordners betrachten ##
 
+Um zu sehen, was in einem Ordner enthalten ist, benutzen wir den Befehl
 
+```
+ls
+```
+
+Damit werden alle Ordner und Dateien aufgelistet, die im aktuellen Verzeichnis enthalten sind.
 
 ## Ordner erstellen ##
 
 Ein Ordner lässt sich mithilfe von
+
+```
+mkdir <Ordnername>
+```
+
+erstellen. <Ordnername> sollte dabei mit einem geeigneteren Namen ersetzt werden.
+
+## In ein anderes Verzeichnis wechseln ##
+
+Um den Ordner zu wechseln, in dem wir uns gerade befinden, benutzen wir den Befehl __cd__ (change directory).
+
+### Kleines Beispiel ###
+
+Wir befinden uns in unserem Home-Verzeichnis (um uns zu vergewissern, dass so ist, benutzen wir gleich noch einmal __pwd__), erstellen einen Ordner mit dem Namen Python-SoSe2016, und "bewegen uns" in diesen.
+Dann benutzen wir noch einmal __pwd__, um festzustellen, wo wir nun sind.
+
+```
+pwd
+mkdir Python-SoSe2016
+cd Python-SoSe2016
+pwd
+````
+
+
 
 
