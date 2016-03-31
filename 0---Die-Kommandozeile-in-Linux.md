@@ -57,7 +57,7 @@ Ein Ordner lässt sich mithilfe von
 mkdir <Ordnername>
 ```
 
-erstellen. <Ordnername> sollte dabei mit einem geeigneteren Namen ersetzt werden.
+erstellen. < Ordnername > sollte dabei mit einem geeigneteren Namen ersetzt werden.
 
 ## In ein anderes Verzeichnis wechseln ##
 
