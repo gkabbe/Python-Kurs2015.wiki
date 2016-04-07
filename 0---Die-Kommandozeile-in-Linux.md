@@ -100,7 +100,7 @@ Mit dem obigen Befehl wird der Inhalt der Textdatei \<Dateiname\> in der Konsole
 Handelt es sich um einen längeren Text, der zu groß für das Terminal ist, können wir __less__ benutzen
 
 ```
-less \<Dateiname\>
+less <Dateiname>
 ```
 
 Wieder wird uns der Text angezeigt, aber diesmal können wir mithilfe der Pfeiltasten hoch- und runterscrollen.
