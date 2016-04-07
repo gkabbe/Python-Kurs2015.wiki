@@ -37,7 +37,7 @@ eingeben. Es sollte dann soetwas wie
 ```
 /home/<username>/
 ```
-erscheinen (wobei statt <username> der jeweilige Accountname zu sehen ist).
+erscheinen (wobei statt \<username\> der jeweilige Accountname zu sehen ist).
 pwd steht übrigens für "print working directory", was soviel heißt wie: "gib den Namen des aktuellen Verzeichnisses aus".
 
 ## Inhalt eines Ordners betrachten ##
