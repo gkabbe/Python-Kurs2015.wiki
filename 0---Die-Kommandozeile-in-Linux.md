@@ -7,6 +7,7 @@ Alle Befehle, die wir dem Computer mitteilen werden, werden über die sogenannte
 Um sie zu öffnen, klicken wir auf das Startmenü und suchen nach "Terminal". Wenn wir den Eintrag mit der Maus anklicken, sollte sich ein Fenster öffnen. Das ist unsere Kommandozeile.
 
 Nun können wir dem Computer ein paar einfache Befehle geben.
+
 Schreiben wir
 
 ````
