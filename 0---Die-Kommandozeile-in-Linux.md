@@ -90,6 +90,22 @@ pwd
 
 ## Dateien lesen ##
 
+Möchten wir den Inhalt einer einfachen Textdatei betrachten, hilft uns das Programm __cat__.
+
+```
+cat <Dateiname>
+```
+
+Mit dem obigen Befehl wird der Inhalt der Textdatei \<Dateiname\> in der Konsole ausgegeben.
+Handelt es sich um einen längeren Text, der zu groß für das Terminal ist, können wir __less__ benutzen
+
+```
+less \<Dateiname\>
+```
+
+Wieder wird uns der Text angezeigt, aber diesmal können wir mithilfe der Pfeiltasten hoch- und runterscrollen.
+Indem wir __q__ drücken, beenden wir das Programm wieder.
+
 
 
 
