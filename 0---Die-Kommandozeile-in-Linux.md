@@ -64,6 +64,16 @@ erstellen. < Ordnername > sollte dabei mit einem geeigneteren Namen ersetzt werd
 
 Um den Ordner zu wechseln, in dem wir uns gerade befinden, benutzen wir den Befehl __cd__ (change directory).
 
+```
+cd <Ordnername>
+```
+
+Befinden wir uns in einem Ordner und möchten in den darüberliegenden Ordner wechseln, machen wir das mittels
+
+```
+cd ..
+```
+
 ### Kleines Beispiel ###
 
 Wir befinden uns in unserem Home-Verzeichnis (um uns zu vergewissern, dass so ist, benutzen wir gleich noch einmal __pwd__), erstellen einen Ordner mit dem Namen Python-SoSe2016, und "bewegen uns" in diesen.
@@ -73,6 +83,8 @@ Dann benutzen wir noch einmal __pwd__, um festzustellen, wo wir nun sind.
 pwd
 mkdir Python-SoSe2016
 cd Python-SoSe2016
+pwd
+cd ..
 pwd
 ````
 
