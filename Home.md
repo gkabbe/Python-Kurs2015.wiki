@@ -1,5 +1,7 @@
 # Übersicht #
 
+### [Linux-Basics](https://github.com/gkabbe/Python-Kurs2015/wiki/0---Die-Kommandozeile-in-Linux)
+
 ### [Grundlagen](https://github.com/gkabbe/Python-Kurs2015/wiki/1----Grundlagen) ###
 
 ### [Datentypen](https://github.com/gkabbe/Python-Kurs2015/wiki/2---Datentypen) ###
