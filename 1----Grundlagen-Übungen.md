@@ -28,7 +28,7 @@
   * Welchen Datentyp hat die Variable _var3_, die folgendermaßen erstellt wird: 
     
       ```python
-      var3 = var1 * var2 ?
+      var3 = var1 * var2
 
       ```
   * Erhöhen Sie den Wert der Variablen _var1_ um 0.3. Welchen Datentyp hat sie jetzt?
