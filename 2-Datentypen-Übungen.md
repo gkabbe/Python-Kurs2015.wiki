@@ -47,6 +47,12 @@
     * Wieviele Sauerstoffatome in der Nähe jedes Phosphoratoms (P) sitzen 
 
 
+* Daten einlesen:
+    * Schreiben Sie eine Datei "Daten", in die Sie ein paar numerische Werte eintragen (am einfachsten ist es, wenn Sie pro Zeile einen Wert schreiben)
+    * Schreiben Sie nun ein Programm, das die Datei "Daten" öffnet und die Zahlen in einer Liste speichert
+    * Berechnen Sie die Summe und den Mittelwert der Daten
+  
+
 ### Mengen ###
 
 Sie und ein(e) Bekannte(r) waren shoppen. 
