@@ -76,6 +76,8 @@ mat = [[1, 0, 0],
         def f_innen():
             print x
         return f_innen
+
+    f_innen = f_aussen()
     f_innen()
     ```
 
