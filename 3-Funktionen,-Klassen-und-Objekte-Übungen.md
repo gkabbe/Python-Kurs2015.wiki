@@ -1,3 +1,41 @@
+### Aufgabe max ###
+
+* Schreiben Sie eine Funktion die für zwei gegebene Zahlen die größere zurückgibt
+* Schreiben Sie eine Funktion, die für eine Liste von Zahlen die größte zurückgibt
+
+### Aufgabe Palindrom ###
+
+Schreiben Sie eine Funktion _palindrom_, die überprüft, ob ein String ein Palindrom ist (also vorwärts und rückwärts gelesen das gleiche ergibt).
+
+Implementieren Sie diese Funktion sowohl iterativ, als auch rekursiv!
+
+### read_file ###
+
+Schreiben Sie eine Funktion _read_file_, die einen Dateinamen als Argument erwartet und eine Liste mit den Zeilen der ausgelesenen Datei zurückgibt
+
+### write_file ###
+
+Schreiben Sie eine Funktion _write_file_, die als Argumente einen Dateinamen, sowie eine Liste mit Strings erwartet und diese in eine Datei schreibt.
+
+### Zahlen von 1 bis n ###
+
+Schreiben Sie eine Funktion, die bei Eingabe einer natürlichen Zahl n die Zahlen von 1 bis n ausgibt.
+Jedoch ohne eine Schleife zu benutzen!
+
+### Matrix Multiplikation ###
+
+Schreiben Sie eine Funktion mat_mul(matrix_a, matrix_b), die zwei Matrizen als Eingabe nimmt und ihr Produkt ausgibt.
+
+Hinweis:
+
+Eine Matrix können Sie als Liste von Listen speichern:
+
+```python
+mat = [[1, 0, 0],
+       [0, 1, 0],
+       [0, 0, 1]]
+```
+
 ### Sichtbarkeit und Lebensdauer von Variablen in Funktionen ###
 
 * Was gibt folgender Code aus?
@@ -56,44 +94,6 @@
 
 Versuchen Sie, die Resultate der einzelnen Code-Fragmente zu erklären!        
 
-
-### Aufgabe max ###
-
-* Schreiben Sie eine Funktion die für zwei gegebene Zahlen die größere zurückgibt
-* Schreiben Sie eine Funktion, die für eine Liste von Zahlen die größte zurückgibt
-
-### Aufgabe Palindrom ###
-
-Schreiben Sie eine Funktion _palindrom_, die überprüft, ob ein String ein Palindrom ist (also vorwärts und rückwärts gelesen das gleiche ergibt).
-
-Implementieren Sie diese Funktion sowohl iterativ, als auch rekursiv!
-
-### read_file ###
-
-Schreiben Sie eine Funktion _read_file_, die einen Dateinamen als Argument erwartet und eine Liste mit den Zeilen der ausgelesenen Datei zurückgibt
-
-### write_file ###
-
-Schreiben Sie eine Funktion _write_file_, die als Argumente einen Dateinamen, sowie eine Liste mit Strings erwartet und diese in eine Datei schreibt.
-
-### Zahlen von 1 bis n ###
-
-Schreiben Sie eine Funktion, die bei Eingabe einer natürlichen Zahl n die Zahlen von 1 bis n ausgibt.
-Jedoch ohne eine Schleife zu benutzen!
-
-### Matrix Multiplikation ###
-
-Schreiben Sie eine Funktion mat_mul(matrix_a, matrix_b), die zwei Matrizen als Eingabe nimmt und ihr Produkt ausgibt.
-
-Hinweis:
-
-Eine Matrix können Sie als Liste von Listen speichern:
-
-```python
-mat = [[1, 0, 0],
-       [0, 1, 0],
-       [0, 0, 1]]
-```
 
 ### Aufgabe Cäsar Verschlüsselung ###
 
