@@ -1,3 +1,27 @@
+# Vorbemerkungen #
+
+```
+ssh-keygen # ein paar mal Enter drücken..
+cd .ssh
+cat id_rsa.pub >> authorized_keys
+gedit config
+```
+
+In die Datei config nun folgendes eintragen:
+```
+Host zeus
+User <fünfstelliger Username>
+HostName nf2-zeus.physik.uni-halle.de
+```
+
+Jetzt können wir uns auf den Zeus-Server einloggen und Python einrichten:
+
+```
+ssh zeus
+```
+
+
+
 # Module #
 
 Nachdem wir in der letzten Woche gelernt haben, wie man den selbstgeschriebenen Code besser organisieren kann durch Einsatz von Funktionen und Klassen, wird heute gezeigt, wie man nun Dateien mit Code als sogenannte Module speichern kann.
