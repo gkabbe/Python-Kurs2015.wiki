@@ -134,4 +134,4 @@ Je nachdem wie man c wählt, bleibt diese Folge beschränkt (d.h. der Betrag der
     
 ## Monte Carlo ##
 
-![PI_Berechnung](https://en.wikipedia.org/wiki/Monte_Carlo_method#/media/File:Pi_30K.gif)
+![PI_Berechnung](https://upload.wikimedia.org/wikipedia/commons/8/84/Pi_30K.gif)
