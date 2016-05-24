@@ -132,3 +132,6 @@ Je nachdem wie man c wählt, bleibt diese Folge beschränkt (d.h. der Betrag der
    * Experimentieren Sie auch mit anderen Grenzen des Arrays c. Sie können so weiter in das Apfelmännchen "zoomen".
 
     
+## Monte Carlo ##
+
+![PI_Berechnung](https://en.wikipedia.org/wiki/Monte_Carlo_method#/media/File:Pi_30K.gif)
