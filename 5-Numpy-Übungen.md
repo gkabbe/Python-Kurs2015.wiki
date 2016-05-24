@@ -135,3 +135,12 @@ Je nachdem wie man c wählt, bleibt diese Folge beschränkt (d.h. der Betrag der
 ## Monte Carlo ##
 
 ![PI_Berechnung](https://upload.wikimedia.org/wikipedia/commons/8/84/Pi_30K.gif)
+
+Quelle: https://en.wikipedia.org/wiki/Monte_Carlo_method
+
+Bestimmen Sie die Kreiszahl Pi, indem Sie zufällig Punkte in einem Koordinatensystem der Länge 1 und Höhe 1 verteilen. 
+Wenn Sie einen Kreis ziehen, dessen Zentrum im Ursprung des Koordinatensystems liegt, ist ein Viertel davon in dem Koordinatensystemausschnitt zu sehen.
+Einige der zufällig gewählten Punkte werden nun innerhalb des Viertelkreises liegen, andere außerhalb. 
+Bestimmen Sie über das Verhältnis \<Anzahl der Punkte im Kreis\>/\<Gesamtanzahl der Punkte\> Pi. 
+
+
