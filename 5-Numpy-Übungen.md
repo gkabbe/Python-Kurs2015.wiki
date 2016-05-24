@@ -143,4 +143,10 @@ Wenn Sie einen Kreis ziehen, dessen Zentrum im Ursprung des Koordinatensystems l
 Einige der zufällig gewählten Punkte werden nun innerhalb des Viertelkreises liegen, andere außerhalb. 
 Bestimmen Sie über das Verhältnis \<Anzahl der Punkte im Kreis\>/\<Gesamtanzahl der Punkte\> Pi. 
 
+Hinweis: 
+Mittels
+```python
+np.random.random(shape)
+```
 
+können Sie einen Array mit Zufallszahlen im Intervall [0, 1) erzeugen.
