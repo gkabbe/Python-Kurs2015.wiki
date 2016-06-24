@@ -13,6 +13,40 @@
   plt.hist2d(...)
   ```
 
+# Mehrdimensionale Funktionen plotten
+
+Gegeben sei eine Funktion f(x, y), z.B.
+
+
+f(x, y) = exp(-x**2) * sin(y)
+
+* Schreiben Sie die Funktion f Numpy-kompatibel in Python
+
+* Kreieren Sie nun einen Array mit den x-Koordinaten und y-Koordinaten, an denen f ausgewertet werden soll.
+  Hierfür bietet sich np.linspace(start, end, length) an.
+
+* Um aus den zwei eindimensionalen Arrays ein zweidimensionales Gitter zu machen, benutzen Sie
+  
+  ```python
+  X, Y = np.meshgrid(x, y)
+  ```
+
+  Wenn x die Länge len_x, und y die Länge len_y hat, erzeugt np.meshgrid zwei 2D-Arrays der shape (len_y, len_x).
+  Jeder Eintrag der Arrays entspricht einem Punkt auf dem Gitter, was durch x und y aufgespannt wird.
+  X enthält alle x-Werte auf der jeweiligen Gitter-Position, Y die entsprechenden y-Werte.
+
+* Werten Sie nun Z = f(X, Y) aus.
+
+  Mittels
+
+  ```python
+  plt.pcolormesh(X, Y, Z)
+  plt.show()
+  ```
+
+  können Sie f(X, Y) zweidimensional grafisch darstellen.
+
+
 
 # Güte eines Fits #
 
