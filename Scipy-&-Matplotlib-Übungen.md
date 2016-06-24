@@ -1,3 +1,5 @@
+Viele Beispiele zu Matplotlib finden Sie auch [hier](http://matplotlib.org/gallery.html).
+
 # 2-Dimensionale Histogramme #
 
 * Erzeugen Sie mithilfe von Numpy normalverteilte Punkte im zweidimensionalen Raum.
