@@ -1,3 +1,19 @@
+# 2-Dimensionale Histogramme #
+
+* Erzeugen Sie mithilfe von Numpy normalverteilte Punkte im zweidimensionalen Raum.
+  
+  Die Punkteverteilung soll ihr Zentrum bei (130, 270) haben und eine Standardabweichung von 10 in x-Richtung, und von 50 in y-Richtung
+
+* Benutzen Sie dazu
+
+  ```python
+  import matplotlib.pylab as plt
+  ...
+
+  plt.hist2d(...)
+  ```
+
+
 # Güte eines Fits #
 
 Haben wir eine Funktion an unsere Messdaten gefittet, ist die nächste wichtige Frage, die wir uns stellen müssen, wie gut unsere Fit-Funktion eigentlich die Daten beschreibt.
