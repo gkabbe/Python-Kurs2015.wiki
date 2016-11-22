@@ -339,7 +339,8 @@ Was passiert wenn wir versuchen, zwei Arrays unterschiedlicher Dimensionen mitei
 Der einfachste Fall ist, wenn ein Array nur ein einziges Element enthält:
 
 ```python
-arr1 = np.array([[1, 2, 3], [4, 5, 6]])
+arr1 = np.array([[1, 2, 3], 
+                 [4, 5, 6]])
 arr2 = np.array([2])
 
 print arr1 * arr2
@@ -358,7 +359,8 @@ Hier wird jedes Element von arr1 mit 2 multipliziert. Wir können uns vorstellen
 arr2 kann aber auch eine komplexere shape haben:
 
 ```python
-arr1 = np.array([[1, 2, 3], [4, 5, 6]])
+arr1 = np.array([[1, 2, 3], 
+                 [4, 5, 6]])
 arr2 = np.array([[3, 4, 5]])
 print arr1.shape
 print arr2.shape
@@ -378,7 +380,8 @@ Ausgabe:
 Was ist hier passiert? Wir sehen, dass beide Arrays zwei Dimensionen haben, wobei die letzten Dimensionen beide die Länge 3 haben. Die nullten Dimensionen haben jedoch unterschiedliche Größen. Numpy kopiert nun einfach die nullte Dimension von arr2 einmal, so dass arr2 identisch ist zu
 
 ```python
-np.array([[3, 4, 5], [3, 4, 5]])
+np.array([[3, 4, 5], 
+          [3, 4, 5]])
 ```
 
 Nun kann wieder elementweise gerechnet werden.
@@ -437,8 +440,11 @@ arr2.shape -> (4,)
 
 1. Numpy betrachtet die letzten Dimensionen der beiden Arrays. arr1 hat als letzte Dimensionsgröße 1, arr2 hat 4.
    Numpy macht daraus:
+
    arr1: (3, 4) # kopiere die letzte Dimension 4 mal
+
    ->  arr1 wird zu 
+
    ```python
    np.array([[1, 1, 1, 1], [3, 3, 3, 3], [2, 2, 2, 2]])
    ```
@@ -449,7 +455,9 @@ arr2.shape -> (4,)
    Jetzt können die Werte wieder kopiert werden
    -> arr2 wird zu 
    ```python
-   np.array([[2, 1, 0, 3], [2, 1, 0, 3], [2, 1, 0, 3]])
+   np.array([[2, 1, 0, 3], 
+             [2, 1, 0, 3], 
+             [2, 1, 0, 3]])
    ```
 
 3. Jetzt wo beide Arrays die selbe shape haben, kann einfach elementweise multipliziert werden:
@@ -524,7 +532,9 @@ Indexing und Slicing funktioniert mit Numpy-Objekten ganz ähnlich wie mit Liste
 ### Indexing ###
 
 ```python
-mat = np.array([[1, 2, 3, 4], [5, 6, 7, 8], [9, 10, 11, 12]])
+mat = np.array([[1, 2, 3, 4], 
+                [5, 6, 7, 8], 
+                [9, 10, 11, 12]])
 
 print mat[0, 0]
 print mat[-1, 2]
@@ -535,7 +545,8 @@ Hier wird also für jede Dimension ein Index angegeben.
 Alternativ kann man auch für jede Dimension eine Liste mit Indizes angeben:
 
 ```python
-print mat[[0, 0, 2], [-1, 0, 2]]
+print mat[[0, 0, 2], 
+          [-1, 0, 2]]
 ```
 
 Ausgabe:
@@ -560,7 +571,10 @@ Damit konstruieren wir einen neuen Array mit den Werten mat[0, -1], mat[0, 0] un
 
 
 ```python
-mat = np.array([[1, 2, 3, 4], [5, 6, 7, 8], [9, 10, 11, 12]])
+mat = np.array([[1, 2, 3, 4], 
+                [5, 6, 7, 8], 
+                [9, 10, 11, 12]])
+
 print mat[:, 0] # erste Spalte für jede Zeile
 print ""
 print mat[:2, :3] # die ersten beiden Zeilen, und davon jeweils die ersten 3 Spalten
