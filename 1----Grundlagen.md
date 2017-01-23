@@ -15,18 +15,13 @@ python hello_world.py
 ```
 eingeben.
 
-(Für Python 3 (nicht auf unseren Rechnern verfügbar) ist der Befehl
-```bash
-python3 hello_world.py
-```
-
 # Hello World #
 
 Um einen ersten Eindruck einer Programmiersprache zu geben, beginnen die meisten Tutorials mit einem simplen Programm, das nur die Worte "Hello World" ausgibt. Auch dieses Tutorium macht da keinen Unterschied.
 
 Wir legen eine Textdatei **hello_world.py** mit folgendem Inhalt an:
 ```python
-print "Hello World" # für Python 3: print("Hello World") (mit Klammern!)
+print("Hello World")
 ```
 Das "Hello World" Programm zeigt schon gut, worin Pythons große Stärke liegt: die gute Lesbarkeit des Quellcodes!
 In nur einer Zeile steht alles, was nötig ist, um das Programm auszuführen.
