@@ -7,7 +7,7 @@ Siehe auch [offizielles Tutorial von der matplotlib-Seite](http://matplotlib.org
 ### Simples Beispiel ###
 
 ```python
-import matplotlib.pylab as plt
+import matplotlib.pyplot as plt
 
 x = [1, 2, 3, 4, 5]
 y = [1, 2, 3, 4, 5]
@@ -101,7 +101,7 @@ Wenn wir uns z.B. die Schwingung eines Pendels anschauen, ist es hilfreich, ein 
 Mithilfe des Befehls subplot können wir matplotlib mitteilen, wieviele subplots wir neben- und wieviele übereinander wir haben möchten.
 
 ```python
-import matplotlib.pylab as plt
+import matplotlib.pyplot as plt
 import numpy as np
 
 time = np.linspace(0, 2*np.pi)
@@ -139,7 +139,7 @@ Auch Histogramme lassen sich sehr komfortabel in matplotlib erstellen.
 Als Beispiel machen wir mal wieder etwas Buchstaben-Statistik:
 
 ```python
-import matplotlib.pylab as plt
+import matplotlib.pyplot as plt
 import numpy as np
 from collection import Counter
 
@@ -245,7 +245,7 @@ Als Eingabe erwartet _curve_fit_ die Funktion, die an die Messdaten gefittet wer
 Beispiel 1: Lineares Fitten:
 
 ```python
-import matplotlib.pylab as plt
+import matplotlib.pyplot as plt
 import numpy as np
 from scipy.optimize import curve_fit
 
@@ -289,7 +289,7 @@ def fit_func(x, a, omega):
 plt.plot(x, y, 'x')
 plt.plot(x, fit_func(x, a, omega))
 plt.show()
-print a, omega
+print(a, omega)
 ```
 
 Das Resultat lässt leider noch zu wünschen übrig:

@@ -15,7 +15,7 @@ In dem oberen Beispiel hat die Funktion einen Rückgabewert. Das muss aber auch 
 
 ```python
 def hello_world():
-    print "Hello World"
+    print("Hello World")
 ```
 
 Man kann den Funktionsargumente Defaultwerte geben, die benutzt werden, falls die Funktion ohne Parameter aufgerufen wird:
@@ -24,7 +24,7 @@ Man kann den Funktionsargumente Defaultwerte geben, die benutzt werden, falls di
 def summe(a=0, b=0, c=0):
     return a + b + c
     
-print summe()
+print(summe())
 ```
 
 Ausgabe:
@@ -52,9 +52,9 @@ def summe(*args):
     return total
 
 
-print summe(1)
-print summe(1, 2, 3)
-print summe(1, 2, 3, 4, 5, 6, 7, 8, 9, 10)
+print(summe(1))
+print(summe(1, 2, 3))
+print(summe(1, 2, 3, 4, 5, 6, 7, 8, 9, 10))
 ```
 
 Ausgabe:
@@ -152,8 +152,8 @@ mein_teilchen = Particle(0, 0, 1, 3)  # die Parameter, die wir hier angeben, wer
 print mein_teilchen.x, mein_teilchen.y
 for i in range(10):
     mein_teilchen.move(0.1) # ruft die move Methode mit delta_t = 0.1 auf
-    print mein_teilchen.x, mein_teilchen.y
-```
+    print(mein_teilchen.x, mein_teilchen.y
+```)
 
 In der ersten Zeile haben wir nun ein Objekt der Klasse _Particle_ erstellt und es _mein_teilchen_ genannt. Wir können nun auf die Methoden und Objektvariablen unseres Objekts zugreifen, indem wir hinter dem Objektnamen einen Punkt und dann den Objektvariablennamen bzw. Methodennamen schreiben.  
 Es ist so sogar möglich, neue Objektvariablen auf diese Weise hinzuzufügen nachdem das Objekt schon erstellt wurde.
@@ -170,7 +170,7 @@ def f(x):
 
 def werte_funktionen_aus(irgendeine_funktion):
     for i in range(10):
-        print irgendeine_funktion(i)
+        print(irgendeine_funktion(i))
 
 werte_funktionen_aus(f)
 ```
@@ -198,8 +198,8 @@ zurück.
 ```python
 polynom_dritten_grades = polynom_creator(2) # hier erstellen wir ein Polynom zweiten Grades
 polynom_zweiten_grades = polynom_creator(3) # und hier eins dritten Grades
-print polynom_zweiten_grades(5)
-print polynom_dritten_grades(5)
+print(polynom_zweiten_grades(5))
+print(polynom_dritten_grades(5))
 ```
 
 Ausgabe:
@@ -223,11 +223,11 @@ x = 0
 
 def f():
     x = 7
-    print "x wurde gesetzt auf", x
+    print("x wurde gesetzt auf", x)
 
-print "vor Ausführung von f: x =", x
+print("vor Ausführung von f: x =", x)
 f()
-print "nach Ausführung von f: x =", x
+print("nach Ausführung von f: x =", x)
 ```
 
 Es sieht so aus, als würde die Funktion f unsere zuvor deklarierte Variable x ändern.
@@ -249,7 +249,7 @@ Ein anderes Beispiel:
 x = 0
 
 def f():
-    print "x hat den Wert:", x
+    print("x hat den Wert:", x)
 
 f()
 ```
@@ -265,7 +265,7 @@ x = 0
 def f():
     if False:
         x = 7
-    print "x hat den Wert:", x
+    print("x hat den Wert:", x)
 
 f()
 ```
@@ -283,13 +283,13 @@ Beispiel:
 ```python
 def wrapper(f):
     def f_enhanced():
-        print "Am Anfang..."
+        print("Am Anfang...")
         f()
-        print "und am Ende passiert was neues!"
+        print("und am Ende passiert was neues!")
     return f_enhanced
 
 def f():
-    print "Hallo Welt"
+    print("Hallo Welt")
 
 f()
 f_neu = wrapper(f)

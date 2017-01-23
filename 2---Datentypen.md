@@ -65,7 +65,7 @@ Möchten wir zwei Teillisten zu einer großen Liste machen, so schreiben wir ein
 l1 = [1, 2, 3]
 l2 = ["a", "b", "c"]
 liste_gesamt = l1 + l2
-print liste_gesamt
+print(liste_gesamt)
 ```
 
 mit dem Resultat
@@ -91,14 +91,14 @@ Möchten wir mit den Elementen einer Liste arbeiten, können wir eine for-Schlei
 
 ```python
 for element in bunt_gemischt:
-    print element
+    print(element)
 ```
 
 Möchten wir zusätzlich noch den Index jedes Elements benutzen, bietet sich das _enumerate_ keyword an:
 
 ```python
 for i, element in enumerate(bunt_gemischt):
-    print "Das", i, "te Element meiner Liste ist:", element
+    print("Das", i, "te Element meiner Liste ist:", element)
 ```
 
 Anstatt nur über jedes Element zu iterieren, iterieren wir nun über Wertepaare (genauer gesagt Tupel) von Indices und Elementen.
@@ -137,7 +137,7 @@ Um nun sowohl Zeit, als auch Konzentration zu bekommen, schreiben wir folgenden 
 ```python
 print "Zeit in Sekunden,  Konzentration"
 for index, messwert in enumerate(konzentrationen):
-    print index*20, messwert
+    print(index*20, messwert)
 ```
 
 
@@ -274,13 +274,13 @@ vornamen_liste = ["Daniel", "Dieter", "Elise"]
 noten_liste = [1.0, 2.3, 3.7]
 
 for vn, nn, note in zip(vornamen_liste, nachnamen_liste, noten_liste):
-    print vn, nn, note
+    print(vn, nn, note)
 ```
 
 Um zu sehen, was da genau passiert, schreiben wir
 
 ```python
-print zip(nachnamen_liste, vornamen_liste, noten_liste)
+print(zip(nachnamen_liste, vornamen_liste, noten_liste))
 ```
 
 Die Ausgabe ist dann:
@@ -297,7 +297,7 @@ Eine etwas ausführlichere Schreibweise wäre:
 ```python
 for dreier_tupel in zip(vornamen_liste, nachnamen_liste, noten_liste):
     vn, nn, note = dreier_tupel
-    print vn, nn, note
+    print(vn, nn, note)
 ```
 
 <!-- Noch ein wichtiger Hinweis:
@@ -412,14 +412,14 @@ Eine Menge kann mittels zweier Schreibweisen erstellt werden:
 
 ```python
 menge = set([1, 2, 3, 4, 1, 2])
-print menge
+print(menge)
 ```
 
 oder 
 
 ```python
 menge = {1, 2, 3, 4, 1, 2}
-print menge
+print(menge)
 ```
 
 Da eine Menge jedes Element nur einmal enthält, ist die Ausgabe:
@@ -437,7 +437,7 @@ Mengenoperationen lassen sich folgendermaßen ausführen:
   a = {1, 2, 3, 4}
   b = {1, 4, 6, 7, 8}
   
-  print a & b
+  print(a & b)
   ````
   Ausgabe:
   ````
@@ -448,7 +448,7 @@ Mengenoperationen lassen sich folgendermaßen ausführen:
   a = {1, 2, 3, 4}
   b = {1, 4, 6, 7, 8}
   
-  print a | b
+  print(a | b)
   ````
   Ausgabe:
   ````
@@ -459,8 +459,8 @@ Mengenoperationen lassen sich folgendermaßen ausführen:
   a = {1, 2, 3, 4}
   b = {1, 4, 6, 7, 8}
   
-  print a - b
-  print b - a
+  print(a - b)
+  print(b - a)
   ````
   Ausgabe:
   ````
@@ -472,7 +472,7 @@ Mengenoperationen lassen sich folgendermaßen ausführen:
   a = {1, 2, 3, 4}
   b = {1, 4, 6, 7, 8}
   
-  print a ^ b
+  print(a ^ b)
   ````
 
   Ausgabe:
@@ -482,8 +482,8 @@ Mengenoperationen lassen sich folgendermaßen ausführen:
 
 * Wenn wir testen möchten, ob ein Element in der Menge enthalten ist, schreiben wir
   ```python
-  print 1 in {1, 2, 3}
-  print "a" in {1, 2, 3}
+  print(1 in {1, 2, 3})
+  print("a" in {1, 2, 3})
   ```
   Ausgabe:
   ```
@@ -518,7 +518,7 @@ In allen Fällen wird ein Wörterbuch mit den Schlüsselwörtern "a", "b" und "c
 Schreiben wir nun in eckigen Klammern eines der gespeicherten Keywords hinter den Variablennamen, können wir auf den zugehörigen Wert zugreifen.
 
 ```python
-print my_dict["a"]
+print(my_dict["a"])
 ```
 Ausgabe:
 ```
@@ -531,7 +531,7 @@ Wie bei Listen können wir auch bei Dictionaries eine for-Schleife benutzen, um 
 ```python
 my_dict = dict(a=1, b=2, c=3)
 for key in my_dict:
-    print key
+    print(key)
 ```
 
 Ausgabe:
@@ -545,7 +545,7 @@ Die Ausgabe zeigt zwei Dinge: erstens wird hier nur über die Keys unseres Dicti
 
 ```python
 for key in sorted(my_dict):
-    print key
+    print(key)
 ```
 
 Ausgabe:
@@ -559,7 +559,7 @@ Möchten wir nicht nur auf die Keys, sondern auch auf die Werte zurückgreifen, 
 
 ```python
 for key, value in my_dict.items():
-    print key, ":", value
+    print(key, ":", value)
 ```
 
 Ausgabe:

@@ -1,26 +1,3 @@
-# Vorbemerkungen #
-
-```
-ssh-keygen # ein paar mal Enter drücken..
-cd .ssh
-cat id_rsa.pub >> authorized_keys
-gedit config
-```
-
-In die Datei config nun folgendes eintragen:
-```
-Host zeus
-User <fünfstelliger Username>
-HostName nf2-zeus.physik.uni-halle.de
-```
-
-Jetzt können wir uns auf den Zeus-Server einloggen und Python einrichten:
-
-```
-ssh zeus
-```
-
-
 
 # Module #
 
@@ -166,7 +143,7 @@ Hilfreich sind vor allem
   ```python
   import sys
  
-  print "ich wurde aufgerufen mit:", sys.argv
+  print("ich wurde aufgerufen mit den Argumenten:", sys.argv)
   ````
 
   Starten wir dieses Skript folgendermaßen:
@@ -178,7 +155,7 @@ Hilfreich sind vor allem
   so ist die Ausgabe:
 
   ```
-  ich wurde aufgerufen mit: ['test.py', 'hier', 'ganz', 'viele', 'kommandozeilen', 'argumente', '1', '2', '3', '4', '5']
+  ich wurde aufgerufen mit den Argumenten: ['test.py', 'hier', 'ganz', 'viele', 'kommandozeilen', 'argumente', '1', '2', '3', '4', '5']
   ```
 
   Alle Argumente werden also als Strings in einer Liste gespeichert.
@@ -234,7 +211,7 @@ In diesem Modul sind diverse nützliche Container-Datentypen, die teilweise Erwe
 
 
   c = Counter(text.split()) 
-  print c.most_common(10) # gibt die 10 häufigsten Wörter in text aus
+  print(c.most_common(10)) # gibt die 10 häufigsten Wörter in text aus
   ```
 
 * __deque__: Eine Art Liste, bei der sich effizient an beiden Enden Elemente hinzufügen oder entfernen lassen.
@@ -247,10 +224,10 @@ In diesem Modul sind diverse nützliche Container-Datentypen, die teilweise Erwe
 
 
   int_dict = defaultdict(int)
-  print int_dict["blub"] # gibt den Defaultwert 0 aus
+  print(int_dict["blub"]) # gibt den Defaultwert 0 aus
 
   list_dict = defaultdict(list):
-  print list_dict["irgendwas"] # gibt eine leere Liste aus
+  print(list_dict["irgendwas"]) # gibt eine leere Liste aus
   ```
 
 * __OrderedDict__: Ein Dictionary, das sich die Reihenfolge der eingefügten Elemente merkt
@@ -271,10 +248,10 @@ z = True
 def f():
     print "hello world"
 
-print type(x) is types.IntType # True
-print type(y) is types.FloatType 
-print type(z) is types.BooleanType
-print type(f) is types.FunctionType
+print(type(x) is types.IntType # True)
+print(type(y) is types.FloatType )
+print(type(z) is types.BooleanType)
+print(type(f) is types.FunctionType)
 ```
 
 ### [math](https://docs.python.org/2/library/math.html) ###
@@ -321,7 +298,7 @@ Beispiel:
 ```python
 import time
 
-print time.time() # Gibt die Sekunden an, die seit dem 1. Januar 1970 vergangen sind
+print(time.time()) # Gibt die Sekunden an, die seit dem 1. Januar 1970 vergangen sind
 time.sleep(5) # Das Programm stoppt für 5 Sekunden
 ```
 
@@ -356,9 +333,9 @@ parser.add_argument("--argument") # hier wird festgelegt, dass es genau ein notw
 args = parser.parse_args()
 
 if args.argument:
-    print args.argument
+    print(args.argument)
 else:
-    print "Kein Argument angegeben"
+    print("Kein Argument angegeben")
 ```
 
 Dieses Mal können wir das Programm entweder ohne jeglichen Parameter aufrufen, oder wir rufen es folgendermaßen auf (unter der Annahme, dass die Datei main.py heißt):
@@ -444,10 +421,10 @@ Nun möchten wir aber gerne ein anderes Verhalten unseres Codes. Wir möchten, d
 while True:
     try:
         zahl = float(raw_input("Bitte Zahl eingeben: "))
-        print 5 / zahl
+        print(5 / zahl)
         break
     except ValueError:
-        print "Hey, das war gar keine Zahl!"
+        print("Hey, das war gar keine Zahl!")
 ```
 
 Damit hätten wir schonmal das Problem der falschen Benutzereingabe gelöst. Allerdings gibt es immer noch eine Möglichkeit, das Programm zum Absturz zu bringen: Gibt der User 0 ein, grüßt ihn der __ZeroDivisionError__!
@@ -461,9 +438,9 @@ while True:
         print 5 / zahl
         break
     except ValueError:
-        print "Hey, das war gar keine Zahl!"
+        print("Hey, das war gar keine Zahl!")
     except ZeroDivisionError:
-        print "Null ist keine gute Idee..."
+        print("Null ist keine gute Idee...")
 ```
 
 Damit haben wir uns erstmal gegen alle Gefahren abgesichert. Eine Liste der möglichen Exceptions gibt es [hier](https://docs.python.org/2/library/exceptions.html).

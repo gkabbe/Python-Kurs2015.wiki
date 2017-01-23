@@ -15,7 +15,7 @@ Ein Numpy-Array lässt sich leicht aus einer Liste erstellen:
 import numpy as np
 
 arr = np.array([1, 2, 3, 4, 5])
-print type(arr)
+print(type(arr))
 ```
 
 Ausgabe:
@@ -34,10 +34,10 @@ import numpy as np
 
 arr_2d = np.array([[1, 2, 3, 4], [5, 6, 7, 8], [9.0, 10, 11, 12]]) # Liste von Listen -> 2 Dimensionen
 shape = arr_2d.shape # 
-print shape
-print "Anzahl Dimensionen:", len(shape)
+print(shape)
+print("Anzahl Dimensionen:", len(shape))
 for i, dim_len in enumerate(shape):
-    print "Dimension", i, "hat Länge", dim_len
+    print("Dimension", i, "hat Länge", dim_len)
 ```
 
 Ausgabe:
@@ -76,7 +76,7 @@ Um einen Floatarray zu erzeugen, der zwischen Start- und Endpunkt Werte in regel
 start, end = 0, 2*np.pi 
 size = 100
 arr = np.linspace(start, end, size)
-print arr
+print(arr)
 ```
 
 ### Erzeugen von zufälligen Arrays ###
@@ -108,9 +108,9 @@ Bisher haben wir Numpy-Arrays erzeugt, ohne uns Gedanken darüber zu machen, wel
 Den Datentyp können wir uns ansehen, wenn wir das Attribut _dtype_ eines Arrays aufrufen
 
 ```python
-print arr.dtype
-print arr_2d.dtype
-print arr_zeros.dtype
+print(arr.dtype)
+print(arr_2d.dtype)
+print(arr_zeros.dtype)
 ```
 
 Ausgabe:
@@ -121,13 +121,15 @@ float64
 float64
 ```
 
-Der Grund für diese Ausgabe: im ersten Beispiel wurde ein Array aus einer Liste mit Integers erzeugt. Daher ist auch der resultierende Datentyp vom Typ Integer. Im zweiten Beispiel enthält die zweite Liste am Anfang einen Float, daher bekommt der gesamte Array den Typ Float (die 64 steht dabei für 64 bit, der Größe eines einzelnen Elements des Arrays). Und auch _zeros_ erstellt standardmäßig einen Array vom Typen Float.
+Der Grund für diese Ausgabe: im ersten Beispiel wurde ein Array aus einer Liste mit Integers erzeugt. Daher ist auch der resultierende Datentyp vom Typ Integer. 
+Im zweiten Beispiel enthält die zweite Liste am Anfang einen Float, daher bekommt der gesamte Array den Typ Float (die 64 steht dabei für 64 bit, 
+der Größe eines einzelnen Elements des Arrays). Und auch _zeros_ erstellt standardmäßig einen Array vom Typen Float.
 
 Möchten wir dieses Verhalten beeinflussen, können wir einfach beim erstellen des Arrays das Keyword _dtype_=<gewünschter Datentyp> mitgeben:
 
 ```python
 arr = np.array([1, 2, 3, 4, 5], dtype=float)
-print arr.dtype
+print(arr.dtype)
 ``` 
 
 Ebenso funktioniert das bei den anderen Funktionen zur Erzeugung eines Arrays.
@@ -160,8 +162,8 @@ arr1 = np.array([1, 2, 3])
 arr2 = np.array([4, 5, 6], dtype=float)
 
 result = arr1 + arr2
-print result
-print result.dtype
+print(result)
+print(result.dtype)
 ```
 
 Ausgabe:
@@ -180,7 +182,7 @@ Was passiert wenn wir die beiden Arrays multiplizieren?
 
 ```python
 result = arr1 * arr2
-print result
+print(result)
 ```
 
 Ausgabe:
@@ -194,7 +196,7 @@ Wollen wir stattdessen das Skalarprodukt berechnen, müssen wir auf die Funktion
 
 ```python
 result = np.dot(arr1, arr2)
-print result
+print(result)
 ```
 
 Ausgabe:
@@ -211,7 +213,7 @@ Auch boolsche Operationen werden elementweise angewandt.
 arr1 = np.array([[1, 2, 3], [4, 5, 6], [7, 8, 9]])
 arr2 = np.array([[2, 3, 4], [4, 5, 6], [9, 8, 7]])
 
-print arr2 > arr1
+print(arr2 > arr1)
 ```
 
 Ausgabe:
@@ -230,9 +232,9 @@ Alle bekannten Funktionen wie cos, sin, exp, ... lassen sich auch in Numpy eleme
 
 ```python
 arr = np.array([[1, 2, 3], [4, 5, 6], [7, 8, 9]])
-print np.sin(arr)
-print np.exp(arr)
-print np.sqrt(arr)
+print(np.sin(arr))
+print(np.exp(arr))
+print(np.sqrt(arr))
 ```
 
 Ausgabe:
@@ -254,9 +256,9 @@ Einfachstes Beispiel:
 
 ```python
 arr = np.array([1, 2, 3])
-print arr.sum()
-print arr.mean()
-print arr.var()
+print(arr.sum())
+print(arr.mean())
+print(arr.var())
 ```
 mit der Ausgabe
 
@@ -281,7 +283,7 @@ Dafür geben wir der mean-Methode noch den zusätzlichen Parameter _axis_ mit. I
 
 ```python
 geometric_center = atoms.mean(axis=0)
-print geometric_center
+print(geometric_center)
 ```
 
 Damit erhalten wir aus dem Array atoms mit der shape (4, 3) einen neuen eindimensionalen Array der shape (3,).
@@ -311,12 +313,12 @@ bool_array = np.array([[True, False, False],
                        [True, True, True], 
                        [False, False, False]])
 
-print bool_array.any() # True, weil es Einträge im gesamten Array gibt, die True sind
-print bool_array.all() # False, weil es Einträge gibt, die False sind
-print bool_array.any(axis=0) # any wird auf jede Spalte angewendet
-print bool_array.any(axis=1) # any wird auf jede Zeile angewendet
-print bool_array.all(axis=0) # all wird auf jede Spalte angewendet
-print bool_array.all(axis=1) # all wird auf jede Zeile angewendet
+print (bool_array.any())  # True, weil es Einträge im gesamten Array gibt, die True sind
+print (bool_array.all())  # False, weil es Einträge gibt, die False sind
+print(bool_array.any(axis=0))  # any wird auf jede Spalte angewendet
+print(bool_array.any(axis=1))  # any wird auf jede Zeile angewendet
+print(bool_array.all(axis=0))  # all wird auf jede Spalte angewendet
+print(bool_array.all(axis=1))  # all wird auf jede Zeile angewendet
 ```
 
 Ausgabe:
@@ -343,7 +345,7 @@ arr1 = np.array([[1, 2, 3],
                  [4, 5, 6]])
 arr2 = np.array([2])
 
-print arr1 * arr2
+print(arr1 * arr2)
 ```
 
 Ausgabe:
@@ -362,9 +364,9 @@ arr2 kann aber auch eine komplexere shape haben:
 arr1 = np.array([[1, 2, 3], 
                  [4, 5, 6]])
 arr2 = np.array([[3, 4, 5]])
-print arr1.shape
-print arr2.shape
-print arr1*arr2
+print(arr1.shape)
+print(arr2.shape)
+print(arr1*arr2)
 ```
 
 Ausgabe:
@@ -536,8 +538,8 @@ mat = np.array([[1, 2, 3, 4],
                 [5, 6, 7, 8], 
                 [9, 10, 11, 12]])
 
-print mat[0, 0]
-print mat[-1, 2]
+print(mat[0, 0])
+print(mat[-1, 2])
 ```
 
 Hier wird also für jede Dimension ein Index angegeben.
@@ -545,8 +547,8 @@ Hier wird also für jede Dimension ein Index angegeben.
 Alternativ kann man auch für jede Dimension eine Liste mit Indizes angeben:
 
 ```python
-print mat[[0, 0, 2], 
-          [-1, 0, 2]]
+print(mat[[0, 0, 2], 
+          [-1, 0, 2]])
 ```
 
 Ausgabe:
@@ -558,9 +560,9 @@ Ausgabe:
 Diese Operation könnten wir auch in mehreren einzelnen Schritten ausführen:
 
 ```python
-print mat[0, -1],
-print mat[0, 0],
-print mat[2, 2]
+print(mat[0, -1],)
+print(mat[0, 0],)
+print(mat[2, 2])
 ```
 
 
@@ -575,9 +577,9 @@ mat = np.array([[1, 2, 3, 4],
                 [5, 6, 7, 8], 
                 [9, 10, 11, 12]])
 
-print mat[:, 0] # erste Spalte für jede Zeile
-print ""
-print mat[:2, :3] # die ersten beiden Zeilen, und davon jeweils die ersten 3 Spalten
+print(mat[:, 0])  # erste Spalte für jede Zeile
+print("")
+print(mat[:2, :3])  # die ersten beiden Zeilen, und davon jeweils die ersten 3 Spalten
 ```
 
 Ausgabe:
