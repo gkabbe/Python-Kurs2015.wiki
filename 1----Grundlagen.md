@@ -39,7 +39,7 @@ class Main{
 ```
 # Datentypen und Variablen #
 
-In Python können wir mit folgenden grundlegenden Datentypen arbeiten:
+In Python können wir u.a. mit folgenden grundlegenden Datentypen arbeiten:
 
 * **Integer**: ganzzahlige Zahlen
 * **Float**: Gleitkomma-Zahlen
