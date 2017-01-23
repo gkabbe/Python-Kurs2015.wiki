@@ -64,21 +64,21 @@ Im Gegensatz zu anderen Programmiersprachen erkennt der Interpreter von alleine,
 Um zu sehen, welchen Datentyp unsere Variablen nun haben, schreiben wir
 
 ```python
-print type(ganze_zahl)
-print type(komma_zahl)
-print type(komplexe_zahl)
-print type(string_variable)
-print type(boolsche_variable)
-print type(none_variable)
+print(type(ganze_zahl))
+print(type(komma_zahl))
+print(type(komplexe_zahl))
+print(type(string_variable))
+print(type(boolsche_variable))
+print(type(none_variable))
 ```
 mit den Resultaten
 ```
-<type 'int'>
-<type 'float'>
-<type 'complex'>
-<type 'str'>
-<type 'bool'>
-<type 'NoneType'>
+<class 'int'>
+<class 'float'>
+<class 'complex'>
+<class 'str'>
+<class 'bool'>
+<class 'NoneType'>
 ```  
 Ein kleiner Hinweis zu Variablennamen:
 Grundsätzlich ist es möglich, seine Variablen zu nennen, wie man möchte, solange sie mit einem Buchstaben beginnen. Zahlen am Anfang sind nicht erlaubt. Sonderzeichen dürfen nicht im Variablennamen vorkommen. Darüberhinaus ist es Konvention, Variablennamen klein zu schreiben und mit Unterstrich zu trennen.
