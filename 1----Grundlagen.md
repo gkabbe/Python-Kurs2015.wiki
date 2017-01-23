@@ -89,8 +89,8 @@ Ein weiterer __wichtiger__ Punkt für Programmiersprachen generell, der sich zwa
 Kommentare lassen sich mithilfe des Raute-Zeichens in ein Python-Skript einfügen. Alles was in derselben Zeile hinter der Raute steht, wird nicht vom Python-Interpreter abgearbeitet
 
 ```python
-print 1, 2, 3 # wird ausgeführt, denn die Raute kommt erst nach dem Befehl
-# print 4, 5, 6 wird nicht ausgeführt, da zu Beginn der Zeile eine Raute steht
+print(1, 2, 3) # wird ausgeführt, denn die Raute kommt erst nach dem Befehl
+# print(4, 5, 6) wird nicht ausgeführt, da zu Beginn der Zeile eine Raute steht
 ```
 
 
@@ -110,18 +110,18 @@ Mit Operatoren ist es uns nun möglich, Werte in unseren Programmen miteinander 
 * Arithmetische Operatoren +, -, *, /, %, **  
   Mit diesen Operatoren können wir einfache arithmetische Ausdrücke berechnen.
   ```python
-  print 4*3
-  print 10/5
-  print 10/4
-  print 10+3-11
-  print 14%3
-  print 10**2
+  print(4 * 3)
+  print(10 / 5)
+  print(10 / 4)
+  print(10 + 3 - 11)
+  print(14 % 3)
+  print(10**2)
   ```
   Ausgabe:
   ```
   12
-  2 # in Python 3: 2.0
-  2 # in Python 2: 2.5
+  2.0
+  2.5
   2
   2
   100
@@ -129,26 +129,24 @@ Mit Operatoren ist es uns nun möglich, Werte in unseren Programmen miteinander 
   ```
   Wir können diese natürlich auch mit dem Zuweisungs-Operator kombinieren:
   ```python
-  x = 4*3 + 13/5
+  x = 4 * 3 + 13 / 5
   print(x)
   ```
-  Ausgabe in Python 3:
+  Ausgabe:
   ```
   14.6
   ```
 
-  Aber in Python 2:
-  ```
-  14
-  ```
-  Was ist hier passiert? Während Python 3 uns das erwartete Ergebnis liefert, wendet Python 2 bei 13/5 die sogenannte Integer-Division an. Das Ergebnis ist also auch wieder ein Integer (13 durch 5 ist 2 Rest 3).
+  Hinweis für Python 2: 
+  In Python 2 ist das Ergebnis 14 statt 14.6. Der Grund dafür ist, dass Python 2 bei 13/5 die 
+  sogenannte Integer-Division anwendet. Das Ergebnis ist also auch wieder ein Integer (13 durch 5 ist 2 Rest 3).
 
 
 * Vergleichsoperatoren ==, <, <=, >, >=  
   Diese Operatoren vergleichen zwei Werte miteinander und geben einen booleschen Wert zurück.
   ```python
-  print 4 + 3 == 7
-  print -11 < -13
+  print(4 + 3 == 7)
+  print(-11 < -13)
   ```
   Ausgabe:
   ```
@@ -161,8 +159,8 @@ Mit Operatoren ist es uns nun möglich, Werte in unseren Programmen miteinander 
   Diese Operatoren akzeptieren als Eingabe boolesche Werte und geben einen booleschen Wert zurück.  
   **not** negiert einen booleschen Wert:
   ```python
-  print not False
-  print not True
+  print(not False)
+  print(not True)
   ```
   Ausgabe:
   ```
@@ -171,14 +169,14 @@ Mit Operatoren ist es uns nun möglich, Werte in unseren Programmen miteinander 
   ```
   **and** ergibt _True_ wenn beide Eingabewerte _True_ sind, ansonsten _False_
   ```python
-  print True and True
-  print True and False
-  print False and False
+  print(True and True)
+  print(True and False)
+  print(False and False)
 
-  print 1+2==3 and 4*4==16
-  print 1+2==3 and False
+  print(1+2==3 and 4*4==16)
+  print(1+2==3 and False)
   x = 7
-  print x == 7 and x+3 == 10 and True
+  print(x == 7 and x+3 == 10 and True)
   ```
   Ausgabe
   ```
@@ -191,11 +189,11 @@ Mit Operatoren ist es uns nun möglich, Werte in unseren Programmen miteinander 
   ```
   **or** ergibt _True_ wenn mindestens einer der beiden Eingabewerte _True_ ist.
   ```python
-  print True or True
-  print True or False
-  print False or False
+  print(True or True)
+  print(True or False)
+  print(False or False)
   x = 5
-  print x<5 or x>5
+  print(x<5 or x>5)
   ```
   Ausgabe:
   ```
@@ -217,7 +215,7 @@ Die for-Schleife wird verwendet, wenn man einen Code-Teil eine bestimmte Anzahl 
   
   ```python
   for i in range(10):
-    print i
+    print(i)
   ```
 
   Ausgabe:
@@ -235,7 +233,8 @@ Die for-Schleife wird verwendet, wenn man einen Code-Teil eine bestimmte Anzahl 
   9
   ```
 
-Wichtig ist hierbei die Einrückung nach der for-Anweisung (Konvention sind 4 Leerzeichen pro Einrückung). Alles, was nach der for-Anweisung eingerückt geschrieben wird, wird so oft ausgeführt, wie die for-Schleife durchlaufen wird.
+Wichtig ist hierbei die Einrückung nach der for-Anweisung (Konvention sind 4 Leerzeichen pro Einrückung). Alles, was nach der for-Anweisung eingerückt geschrieben wird, 
+wird so oft ausgeführt, wie die for-Schleife durchlaufen wird.
 
 ## While-Schleife ##
 
@@ -259,7 +258,7 @@ Beispiel:
 
 ```python
 for i in range(10):
-    print i
+    print(i)
     if i == 4:
         break
 ```
@@ -298,13 +297,13 @@ Beispiel:
 x = 7
 
 if 0 <= x <= 5:
-    print "x lässt sich an einer Hand abzählen"
+    print("x lässt sich an einer Hand abzählen")
 elif 6 <= x <= 10:
-    print "x lässt sich an zwei Händen abzählen"
+    print("x lässt sich an zwei Händen abzählen")
 elif x > 10:
-    print "Dieses x ist mir zu groß..."
+    print("Dieses x ist mir zu groß...")
 else:
-    print "Dieses x ist mir zu klein..."
+    print("Dieses x ist mir zu klein...")
 ```
 
 Was passiert in diesem Beispiel? Zuallererst wird in x der Wert 7 gespeichert.  
@@ -333,8 +332,8 @@ Als nächstes möchten wir etwas in unsere gerade geöffnete Datei schreiben.
 Dazu benutzen wir, wie schon im Hello World Programm die print-Funktion:
 
 ```python
-print >> datei, "Dieser Satz steht in der ersten Zeile"
-print >> datei, "Und der hier in der zweiten"
+print("Dieser Satz steht in der ersten Zeile", file=datei)
+print("Und der hier in der zweiten", file=datei)
 ```
 
 Anschließend müssen wir die Datei noch schließen.
@@ -346,7 +345,7 @@ In diesem Beispiel gibt es allerdings ein Problem. Angenommen, etwas unvorherges
 
 ```python
 datei = open("meine_datei", "w")
-print 1/0 # Das wird mit einer Fehlermeldung abbrechen...
+print(1/0) # Das wird mit einer Fehlermeldung abbrechen...
 datei.close() # diese Zeile wird nie ausgeführt werden
 ```
 
@@ -356,8 +355,8 @@ Die sichere Variante sieht wie folgt aus:
 
 ```python
 with open("meine_datei", "w") as datei:
-    print >> datei, "Dieser Satz steht in der ersten Zeile"
-    print >> datei, "Und der hier in der zweiten"
+    print("Dieser Satz steht in der ersten Zeile", file=datei)
+    print("Und der hier in der zweiten", file=datei)
 ```
 
 __Einlesen__:
@@ -367,7 +366,7 @@ Das Einlesen einer Datei funktioniert ähnlich. Hier können wir zum Einlesen al
 ```python
 with open("meine_datei", "r") as datei:
     for line in datei:
-        print line
+        print(line)
 ```
 
 Hier benutzen wir eine for-Schleife, die über alle Zeilen in unserer Datei iteriert.
@@ -379,8 +378,9 @@ Mit dem Handling von Tastatureingaben können wir unsere Programme endlich etwas
 Die Syntax dafür ist wie folgt:
 
 ```python
-user_input = raw_input("Bitte geben Sie etwas ein: ") # Python 3: input statt raw_input
-print "Sie gaben ein:", user_input
+user_input = input("Bitte geben Sie etwas ein: ")
+print("Sie gaben ein:", user_input)
 ```
 
-Zugegeben, das Beispiel ist noch nicht sonderlich spannend, aber wir können nun in Kombination mit if-else Anweisungen Programme schreiben, die auf verschiedene User-Eingaben reagieren können.
+In Kombination mit if-else Anweisungen können wir nun Programme schreiben, 
+die auf verschiedene User-Eingaben reagieren. Mehr dazu in den Übungen.
